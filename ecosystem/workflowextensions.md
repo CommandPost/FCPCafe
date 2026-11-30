@@ -183,6 +183,24 @@ Choose from ChatGPT, CoPilot, Gemini, Claude, Hix, Perplexity, You, or a custom 
 
 ---
 
+### Cliplifter
+
+**Cliplifter** lets your client watch your Final Cut Pro timeline live in a browser, about a second behind, with sound.
+
+Cliplifter appears in Final Cut Pro where external monitors appear, under **Settings > Playback > A/V Output**. Press **Go live** in the Cliplifter workflow extension, play, and the client sees what plays in your viewer. No screen capture, no NDI and no extra hardware. The output is a current macOS system extension that you allow once under Privacy & Security, so there is nothing to switch off in Recovery Mode.
+
+- Live review from the running edit: pause and the frame stays, and the room hears Final Cut only.
+- Guests join from any browser with a link and their name, without an account or an app.
+- Webcams, voice and chat beside the picture, and guests can draw on it.
+- Share your cut to a file, drop it on the Upload tab of the extension and send a review link. Comments carry their timecode and the reviewer's drawing.
+- The same installer covers Premiere Pro, DaVinci Resolve and Avid Media Composer.
+
+Requires Final Cut Pro on macOS 14 or later and a Mac with Apple Silicon.
+
+[!button text="Download from cliplifter.app" target="blank" variant="info"](https://cliplifter.app/download)
+
+---
+
 ### CoreTrim
 
 CoreTrim is a Workflow Extension that exports a Final Cut Pro project with only the media the timeline actually uses, trimmed by stream copy with no re-encoding, and relinked so it imports back into Final Cut identically. Every source must prove it can be trimmed flawlessly before CoreTrim commits to a method, and the finished archive — media and project file alike — is verified again before it ships. Originals are never touched, anything that can't be proven safe is copied in full, and every export includes a report of exactly what was done. Multicam projects can keep all angles or be checkerboarded down to the shots in the cut.

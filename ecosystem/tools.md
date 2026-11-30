@@ -12,6 +12,36 @@ Something missing? Submit your favourite tools! [Learn more here!](/contribute/)
 
 ## A
 
+### AAF Everything
+
+![The AAF Everything workflow extension inside Final Cut Pro](/static/ss-aaf-everything-extension.png)
+
+Final Cut Pro has no AAF export of its own. AAF Everything converts FCP projects for Pro Tools, Nuendo or any other DAW or NLE that reads AAF.
+
+An included workflow extension exports AAF directly, without leaving Final Cut Pro. The standalone app also handles the reverse direction, from AAF back into Final Cut.
+
+![The AAF Everything app: drop a timeline, choose the target format and what to include](/static/ss-aaf-everything.png)
+
+Each channel can be written as a separate mono file, as Pro Tools and Nuendo expect. Media can be linked, collected into a single folder or embedded, with adjustable handles. MXF audio is converted to WAV.
+
+![Media options: collect media, transcode MXF audio, separate combined channels, handles](/static/ss-aaf-everything-media.png)
+
+Final Cut roles become named tracks that can be reordered, renamed, merged or excluded. A preview shows the resulting session before export.
+
+![Roles become named tracks: reorder, rename, merge or leave out](/static/ss-aaf-everything-roles.png)
+
+![Track layout preview of the finished session](/static/ss-aaf-everything-layout.png)
+
+Audio placement is sample-accurate. Crossfades, fades, clip gain, volume and pan automation, markers and colours are carried over. Multicam clips, compound clips and auditions resolve to the active angle or take. Polyphonic field recordings keep their metadata. Tested with Final Cut Pro 13. Each conversion produces a short report.
+
+Requires macOS 13 or later, Apple Silicon or Intel. The free demo covers the first 120 seconds of each timeline, no signup required. US$79, one-time purchase.
+
+[Watch the extension in Final Cut Pro](https://youtu.be/Q2W9cj85Q6U)
+
+[!button text="Visit Website" target="blank" variant="info"](https://aafeverything.app)
+
+---
+
 ### AAFx
 
 Send a Final Cut Pro timeline to Pro Tools without losing a role or a
@@ -871,6 +901,20 @@ You can read a detailed article about Jumper on [FCP Cafe](/news/20241106/).
 ---
 
 ## K
+
+### Kelpie
+
+![The Kelpie window, with a list of Final Cut Pro libraries and the details of the selected library](/static/kelpie.png)
+
+**Kelpie** is a library manager for Final Cut Pro. It finds every library on every drive you own, and shows what is inside each one without opening Final Cut Pro.
+
+It remembers drives that are unplugged, so you can still search library, event, project and media file names, keywords and markers. It compares copies of a library to tell you which one is newer, finds missing media and puts it back, lists the third-party plug-ins a project needs, and frees up space by removing proxy, optimized and render files. Original media is never touched.
+
+There is a free 14-day trial. A licence is a one-time purchase of US$39 (A$59) for two Macs. Requires macOS 14 or later on Apple silicon.
+
+[!button text="Visit Website" target="blank" variant="info"](https://spinifexapps.com/library-manager.html)
+
+---
 
 ### KeyClips
 
