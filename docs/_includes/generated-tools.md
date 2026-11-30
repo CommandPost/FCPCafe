@@ -102,6 +102,10 @@
 
 ---
 
+{{ include "tools/doza-cuts" }}
+
+---
+
 ## E
 
 {{ include "tools/editing-tools-io" }}
