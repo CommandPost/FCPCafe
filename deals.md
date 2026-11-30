@@ -115,13 +115,13 @@ You can learn more on the [FidelityFuze website](https://www.fidelityfuze.com).
 
 ---
 
-### Doza Assist
+### Doza Assist, Doza Assist Studio & Doza Cuts
 
-You can get **USD$50 off** Doza Assist (USD$149 instead of USD$199, one-time, no subscription) with the discount code: `LAUNCH50`.
+You can get **30% off** Doza Assist, Doza Cuts and your first year of Doza Assist Studio with the discount code: `BLACKFRIDAY`, until 1st December.
 
 The code is applied automatically at checkout.
 
-You can learn more on the [Doza Assist website](https://doza.ai/?ref=fcpcafe).
+You can learn more on the [Doza Assist website](https://doza.ai/?ref=fcpcafe) and the [Doza Cuts website](https://doza.ai/cuts/?ref=fcpcafe).
 
 ---
 

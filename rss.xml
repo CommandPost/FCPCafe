@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Sat, 28 Nov 2026 10:49:36 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 00:33:52 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 28 Nov 2026 10:49:35 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 00:33:52 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25508,6 +25508,42 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#28th-november-2026</link>
             <guid isPermaLink="false">28th November 2026</guid>
             <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[30th November 2026]]></title>
+            <description><![CDATA[<p>Happy Monday! 👋</p>
+<p>Oh dear - it's nearly December! Ahhhh! That went far too quickly.</p>
+<p>Not much news to report, however <strong>CommandPost v3</strong> is improving at a rapid pace!</p>
+<p>Here's a sneak peak:</p>
+<p><img src="/static/commandpost-v3-20161130-1.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-2.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-3.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-4.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-5.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-6.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-7.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-8.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-9.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-10.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-11.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-12.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-13.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-14.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-15.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-16.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20161130-17.png" alt=""></p>
+<p>Exciting times!</p>
+<p>In other news...</p>
+<p><img src="/static/doza-assist-studio.jpg" alt=""></p>
+<p><strong>Chris Cardoza</strong> has launched <strong>Doza Assist Studio</strong>, which adds Share to <a href="/ecosystem/tools/#doza-assist">Doza Assist</a>.</p>
+<p>Instead of sending a transcript link to your client or producer and then hunting down every timecode they mention, you send one Studio link. They highlight the moments they want in the transcript, in any browser, and each pick lands in your Doza Assist project as a select with their name on it, ready to go to Final Cut Pro. Collaborators don't need an app or an account, and your video never uploads.</p>
+<p>It's handy for interviews, panels and events where a producer or client wants to read everything. You can watch the <a href="https://vimeo.com/1250832938/136f85a7a4">three minute tutorial</a>, and learn more on the <a href="https://doza.ai/studio/?ref=fcpcafe">Doza Assist website</a>. Studio is <strong>30% off</strong> for the first year until 1st December with the code <code>BLACKFRIDAY</code>.</p>
+<p>Chris also makes <strong>Doza Cuts</strong>, which automatically cuts multicam podcasts and interviews to whoever is talking, and it's now on our <a href="/ecosystem/tools/#doza-cuts">Tools</a> page. It's also <strong>30% off</strong> with the same code.</p>
+<p>That's it for today! Chat later!</p>
+]]></description>
+            <link>https://fcp.cafe/#30th-november-2026</link>
+            <guid isPermaLink="false">30th November 2026</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
