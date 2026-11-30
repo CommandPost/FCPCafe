@@ -1,6 +1,6 @@
 ### Kelpie
 
-![](/static/kelpie.png)
+![The Kelpie window, with a list of Final Cut Pro libraries and the details of the selected library](/static/kelpie.png)
 
 **Kelpie** is a library manager for Final Cut Pro. It finds every library on every drive you own, and shows what is inside each one without opening Final Cut Pro.
 
