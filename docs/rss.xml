@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 13:22:52 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 21:21:52 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 02 Dec 2026 13:22:52 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 21:21:52 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25576,6 +25576,44 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#2nd-december-2026</link>
             <guid isPermaLink="false">2nd December 2026</guid>
             <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[3rd December 2026]]></title>
+            <description><![CDATA[<p>Happy Thursday! 👋</p>
+<p>If you use MovieSlate for your shoot notes, <a href="https://apps.apple.com/app/id1164219162">KeyClips v27.0</a> is out with Final Cut Pro 13 support. It reads FCPXML v1.15 and can now pick up <code>.fcpxmld</code> packages from a watch folder. The update also fixes exports that could fail with an &quot;Invalid edit&quot; error, and gets markers and keywords back where they belong in the cut. It requires macOS 14.6 or later.</p>
+<p><a href="https://apps.apple.com/app/simon-says-transcription/id1441555493">Simon Says Transcription v3.9.92</a> fixes an issue with filenames containing percent signs, improves upload error handling and updates compatibility with current macOS and Final Cut Pro development tools. A small update, but worth knowing about if a batch of clips is refusing to upload.</p>
+<p>And if you jump between Final Cut and Resolve, <a href="https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion">DaVinci Resolve v21.2.1</a> is out. The handy change for shoots with several mics is that Auto Sync Audio now brings across all the audio tracks embedded in a clip. You can also add a volume keyframe from the application menu on the Edit page. <a href="https://lr.linkedin.com/company/blackmagic-design/">Blackmagic’s announcement</a> has the details.</p>
+<p><strong>CommandPost v3.1.3 (8181)</strong> is also out on TestFlight with some REALLY cool things:</p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added pure-Swift <strong>Export Final Cut Pro Timeline to AAF</strong> (<code>AAFKit</code>, zero third-party AAF libraries or Python runtime) for <strong>Pro Tools</strong>, <strong>DaVinci Resolve (Fairlight)</strong>, <strong>Logic Pro</strong> and <strong>Adobe Audition</strong>, supporting embedded 16-bit or 24-bit PCM audio with configurable handles or linked Broadcast Wave files while preserving audio roles, volume automation, fades, crossfades, pan and timeline markers.</li>
+<li>Added <strong>Yamaha CC1 (Direct USB)</strong> native USB CDC-ACM serial driver with direct access to all 12 colour 72x72 LCD keys, 15 RGB button LEDs, 4 rotary encoders, jog wheel, 100 mm touch-gated motorised fader (<strong>Follow</strong>, <strong>Stay</strong> or <strong>Off</strong>) and four Final Cut Pro starter banks with no vendor driver required.</li>
+<li>Added <strong>Smart Trim</strong> actions, 20 new <strong>Command Editor</strong> and <strong>Colour Inspector</strong> actions (single-view switching for Color Wheels, Color Curves and Hue/Saturation Curves, Match Color source read, Apply and Cancel, and Color Mask duplicate, type, softness, colour and onscreen toggle), generic Inspector direct <strong>Reset</strong> and row button presses, and Browser state capture in <strong>Window Layout Snapshots</strong> for Final Cut Pro.</li>
+<li>Added signed-verified DaVinci Resolve Fusion <strong>Step Back One Frame</strong> beside <strong>Step Forward One Frame</strong>.</li>
+<li>Added an <strong>Adobe Premiere Pro 27</strong> C++ Control Surface SDK transport bridge with 17 <code>premiere.transport.*</code> actions and transparent routing of 20 transport key actions with automatic Helper fallback.</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Completed <strong>Razer</strong> (<code>0x00</code>) and <strong>Tangent Element</strong> LED dimming across control surfaces.</li>
+<li>Updated <strong>Blackmagic Micro Color Panel</strong> starter bindings with Jog, Play/Pause, Previous/Next Edit and Play Selection (<a href="https://github.com/CommandPost/CommandPost/issues/3590">#3590</a>), finer tenth-step Color Adjustments (<a href="https://github.com/CommandPost/CommandPost/issues/3592">#3592</a>), smooth coalescing <strong>Temperature</strong> and <strong>Tint</strong> scrubbers (<a href="https://github.com/CommandPost/CommandPost/issues/3588">#3588</a>), ~340 ms <strong>Toggle Color Correction</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3589">#3589</a>) and 0.2 s ring stillness (<a href="https://github.com/CommandPost/CommandPost/issues/3593">#3593</a>).</li>
+<li>Added <code>fcptool</code> XML validation for OpenTimelineIO-to-FCPXML round-trips and completed live verification across DaVinci Resolve Studio 21.2.0.6, Adobe Lightroom Classic 16.0.1, all eight English Apple Creator Studio apps, Jumper, Yamaha CC1 and Korg nanoKONTROL2.</li>
+<li>Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for CommandPost 3.1.3 (8181).</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed Helper updater recovery so stale or interrupted Helper update transactions no longer block permanently with <code>&quot;A different Helper update is awaiting completion&quot;</code>, bypassed cached Info.plist and trust lookups so manual Helper replacement in <code>/Applications</code> is picked up immediately on Check Now, and added clearer Gatekeeper approval guidance for quarantined downloads (<a href="https://github.com/CommandPost/CommandPost/issues/3596">#3596</a>).</li>
+<li>Allowed deleting an active device without stalling or failing (<a href="https://github.com/CommandPost/CommandPost/issues/3586">#3586</a>).</li>
+<li>Fixed <strong>Reset Color Wheels</strong> actions to act on the clip under the playhead without requiring explicit selection first (<a href="https://github.com/CommandPost/CommandPost/issues/3587">#3587</a>).</li>
+<li>Routed Final Cut Pro Audio Inspector volume adjustments through <code>AXValue</code> plus <code>AXConfirm</code> so live-playback volume rides do not pause playback (<a href="https://github.com/CommandPost/CommandPost/issues/3575">#3575</a>), and fixed playhead-clip audio keyframe insertion when Browser rows are selected (<a href="https://github.com/CommandPost/CommandPost/issues/3594">#3594</a>).</li>
+<li>Fixed <strong>Adjust Output Volume</strong> to carry sub-step turns cleanly on quantised CoreAudio devices (<a href="https://github.com/CommandPost/CommandPost/issues/3595">#3595</a>).</li>
+<li>Fixed Final Cut Pro full-screen Space-transition settling and closed-menu pruning for nested custom Camera LUT folders in CommandPost Helper.</li>
+</ul>
+<p>You can learn more on the <a href="https://commandpost.fcp.cafe">CommandPost website</a>.</p>
+<p>Thanks team!</p>
+]]></description>
+            <link>https://fcp.cafe/#3rd-december-2026</link>
+            <guid isPermaLink="false">3rd December 2026</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
