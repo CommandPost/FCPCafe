@@ -28,6 +28,10 @@
 
 ---
 
+{{ include "workflow-extensions/cliplifter" }}
+
+---
+
 {{ include "workflow-extensions/coretrim" }}
 
 ---

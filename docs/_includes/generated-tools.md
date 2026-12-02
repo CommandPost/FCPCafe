@@ -1,5 +1,9 @@
 ## A
 
+{{ include "tools/aaf-everything" }}
+
+---
+
 {{ include "tools/aafx" }}
 
 ---
@@ -191,6 +195,10 @@
 ---
 
 ## K
+
+{{ include "tools/kelpie" }}
+
+---
 
 {{ include "tools/keyclips" }}
 
