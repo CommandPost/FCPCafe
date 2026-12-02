@@ -20,7 +20,7 @@
 - [Camera Formats](https://fcp.cafe/camera-formats.md): This page contains a collection of the latest Final Cut Pro Camera Formats.
 - [Credits](https://fcp.cafe/credits.md): FCP Cafe was thrown together by Chris Hocking at LateNite.
 - [Privacy Policy](https://fcp.cafe/privacy.md): Last Updated: Tuesday 12th December 2023
-- [Contribute](https://fcp.cafe/contribute.md): FCP Cafe is entirely open source and hosted on GitHub & CloudFlare Pages.
+- [Contribute](https://fcp.cafe/contribute.md): Anyone can submit content to FCP Cafe through GitHub. It's fast and easy!
 
 ## News Archive
 
