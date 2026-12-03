@@ -1,3 +1,4 @@
+- [Quick Look in Finder spins forever on a QuickTime reference movie whose media is on an SMB volume (December 3, 2026)](https://github.com/CommandPost/FCPCafe/issues/594)
 - [Final Cut Pro doesn't treat Blackmagic HyperDeck / Cloud Store recordings as growing files (December 2, 2026)](https://github.com/CommandPost/FCPCafe/issues/592)
 - [In Final Cut Pro 13, dragging and dropping a small range selection from the Browser onto the Timeline fails. (November 29, 2026)](https://github.com/CommandPost/FCPCafe/issues/586)
 - [Show/Hide state of duplicate effects instances gets mixed up (November 23, 2026)](https://github.com/CommandPost/FCPCafe/issues/580)
@@ -27,4 +28,3 @@
 - [Audition Audio loses non-FCP Audio Effects when changing Clips (eg macOS AU or Logic AU) (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/447)
 - ["Allow export segmentation" option during export, doesn't export chapter information (February 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/446)
 - [Downscaling within FCPX leaves edge bleed from clips below top one (January 10, 2025)](https://github.com/CommandPost/FCPCafe/issues/443)
-- [Bug with timeline mouse overlay  (January 2, 2025)](https://github.com/CommandPost/FCPCafe/issues/442)

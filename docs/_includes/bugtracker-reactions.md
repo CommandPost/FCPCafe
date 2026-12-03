@@ -1,5 +1,6 @@
 - [FCP Browser Project Creation Date Sort Order Incorrect in Filmstrip Mode (May 2, 2025)](https://github.com/CommandPost/FCPCafe/issues/459)
 - [FCP shows FFmpeg-generated ProRes 4444 alpha as opaque on Sonoma 14.4.1 Apple Silicon; Prores decode errors in log (May 12, 2024)](https://github.com/CommandPost/FCPCafe/issues/359)
+- [Quick Look in Finder spins forever on a QuickTime reference movie whose media is on an SMB volume (December 3, 2026)](https://github.com/CommandPost/FCPCafe/issues/594)
 - [Final Cut Pro doesn't treat Blackmagic HyperDeck / Cloud Store recordings as growing files (December 2, 2026)](https://github.com/CommandPost/FCPCafe/issues/592)
 - [In Final Cut Pro 13, dragging and dropping a small range selection from the Browser onto the Timeline fails. (November 29, 2026)](https://github.com/CommandPost/FCPCafe/issues/586)
 - [Show/Hide state of duplicate effects instances gets mixed up (November 23, 2026)](https://github.com/CommandPost/FCPCafe/issues/580)
@@ -27,4 +28,3 @@
 - [Hard Crash when opening a Project with a complex Audition (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/448)
 - [Audition Audio loses non-FCP Audio Effects when changing Clips (eg macOS AU or Logic AU) (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/447)
 - ["Allow export segmentation" option during export, doesn't export chapter information (February 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/446)
-- [Downscaling within FCPX leaves edge bleed from clips below top one (January 10, 2025)](https://github.com/CommandPost/FCPCafe/issues/443)
