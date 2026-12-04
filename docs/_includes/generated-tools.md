@@ -150,6 +150,10 @@
 
 ---
 
+{{ include "tools/fcp-mcp-server" }}
+
+---
+
 {{ include "tools/fcp2aaf" }}
 
 ---
@@ -239,6 +243,10 @@
 ---
 
 {{ include "tools/openfcpxmlkit" }}
+
+---
+
+{{ include "tools/openolder" }}
 
 ---
 

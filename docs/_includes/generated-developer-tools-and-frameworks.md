@@ -12,6 +12,10 @@
 
 ## F
 
+{{ include "developer-tools-and-frameworks/fcpxml-premiere-xml" }}
+
+---
+
 {{ include "developer-tools-and-frameworks/fxcore" }}
 
 ---
