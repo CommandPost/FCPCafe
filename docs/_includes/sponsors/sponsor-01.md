@@ -1,4 +1,4 @@
-!!!warning Sponsored
+!!!tip Sponsored
 **Jump to the best parts of editing.**\
 A powerful machine learning search engine for your footage.\
 **_No clouds. No uploads. All on device._**\
