@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 21:21:52 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 10:55:49 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 02 Dec 2026 21:21:52 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 10:55:49 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25614,6 +25614,40 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#3rd-december-2026</link>
             <guid isPermaLink="false">3rd December 2026</guid>
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[4th December 2026]]></title>
+            <description><![CDATA[<p>Happy Friday! 👋</p>
+<p><strong>CommandPost v3</strong> continues to bash along.</p>
+<p>I've got some REALLY exciting features in the works which I can't wait to share... soon!</p>
+<p>Alas, I'm still waiting for Apple to review the Mac App though. 😭</p>
+<p><img src="/static/commandpost-waiting.png" alt=""></p>
+<p>On a more positive note, we also have some new toys in the lab:</p>
+<p><img src="/static/commandpost-lab-1.jpg" alt=""></p>
+<p><img src="/static/commandpost-lab-2.jpg" alt=""></p>
+<p><img src="/static/commandpost-lab-3.jpg" alt=""></p>
+<p>...and CommandPost v3 now supports 100 devices! 🤯</p>
+<p><img src="/static/commandpost-v3-20261204-1.png" alt=""></p>
+<p>Here's a sneak peak of some of the new features:</p>
+<p><img src="/static/commandpost-v3-20261204-2.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261204-3.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261204-4.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261204-5.png" alt=""></p>
+<p>In other news...</p>
+<p>Another day, another syncing app! I've just come across <a href="https://weddingzone.ro/wedding-sync/en/">Wedding Sync</a> - which is free.</p>
+<p>I haven't had a chance to test it yet, although I generally just ignore apps that say:</p>
+<blockquote>
+<p>Wedding Sync is an independently developed project and is currently not digitally signed. Windows or macOS may display a security warning during installation or first launch. Please download it directly from the official website.</p>
+</blockquote>
+<p>If you’ve ever had to move a cut between Final Cut Pro and Premiere Pro, the developer of <a href="https://openolder.com/fcpxml-to-xml/">OpenOlder</a> has <a href="https://github.com/CommandPost/FCPCafe/pull/595">submitted their free XML converter to the FCP Cafe directory</a>.</p>
+<p>It works in both directions and runs in your browser without uploading your XML or media.</p>
+<p>Think of it as a way to hand over the cut, not the finish. The developer says it carries clip timing and media references across, but transitions become straight cuts, and things like grades, titles and speed changes don’t carry over.</p>
+<p>The <a href="https://openolder.com/xml-to-fcpxml/">Premiere-to-Final Cut converter</a> writes FCPXML v1.8. Try it on a short duplicate sequence first and check the relink before relying on it for a handoff.</p>
+<p>That's it for today. Chat later!</p>
+]]></description>
+            <link>https://fcp.cafe/#4th-december-2026</link>
+            <guid isPermaLink="false">4th December 2026</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
