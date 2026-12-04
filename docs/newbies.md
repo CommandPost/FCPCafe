@@ -2,6 +2,8 @@
 
 If you're brand new to **Final Cut Pro for Mac** or **Final Cut Pro for iPad** - this is the place for you!
 
+Firstly, yes, [Final Cut Pro is used by professionals](/cut-on-fcp/) and by Apple itself.
+
 Apple makes it SUPER EASY to get access to Final Cut Pro via their **Apple Creator Studio**:
 
 - **New Subscriber:** 1 month free, then USD$19.99 per month or USD$199 per year
