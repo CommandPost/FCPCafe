@@ -4,6 +4,14 @@
 
 ---
 
+{{ include "tools/aaf-look" }}
+
+---
+
+{{ include "tools/aaf-player" }}
+
+---
+
 {{ include "tools/aafx" }}
 
 ---
