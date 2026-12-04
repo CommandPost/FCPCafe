@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849578672751">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849663743197">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -47,11 +47,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849578672751" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849663743197" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849578672751" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849663743197" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849578672751" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849663743197" data-turbo-eval="false" defer></script>
 
     <link rel="alternate" type="application/rss+xml" title="RSS Feed for FCP Cafe" href="https://fcp.cafe/rss.xml" />
     <link rel="apple-touch-icon" href="https://fcp.cafe/static/fcpcafe.png">
@@ -954,6 +954,23 @@ How to do these things in an easy and smart way?</p>
     <span>Visit Website</span>
 </a></p>
 <hr>
+<h3 id="fcp-mcp-server">fcp-mcp-server</h3>
+<p>A free, open source MCP server that lets Claude or another MCP client read, check and edit Final Cut Pro XML.</p>
+<figure class="content-center">
+    <img loading="lazy" src="../../static/ss-fcp-mcp-server.png" alt="The fcp-mcp-server timeline view, showing clips, waveforms and markers" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1440" height="544" />
+    <figcaption class="caption">The fcp-mcp-server timeline view, showing clips, waveforms and markers</figcaption>
+</figure>
+<p>Export your project with <strong>File &gt; Export XML</strong>, then ask for the job: remove silences, add markers, find flash frames and gaps, build a rough cut, edit by transcript (Whisper runs on your Mac) or export for another editor. By default, edits are written to a new file, and Final Cut can import it.</p>
+<ul>
+<li><strong>Free:</strong> MIT license. You bring your own AI plan.</li>
+<li><strong>No patching:</strong> it works through FCPXML and Apple&#x27;s Open Document event.</li>
+<li><strong>Limits:</strong> I found no scripted XML export in Final Cut, so you export it yourself. Setup uses the terminal or a config file; some jobs need ffmpeg or the optional Whisper install. Checked in Final Cut Pro 12.4. On 13.0, tested on a generated test clip: with 0.37.1, a marker and speed change round trip passed, but the speed change reset the clip&#x27;s video quality to Normal. With 0.37.2, frame blending and optical flow came back unchanged after a speed change. 13.0&#x27;s new motion blur mode did not survive one test: Final Cut changed it to nearest neighbor. Camera footage is not yet tested.</li>
+</ul>
+<p>Made by DareDev256. Use version 0.36.1 or later; that release was a security fix. Source and setup on <a href="https://github.com/DareDev256/fcp-mcp-server" class="outbound" target="_blank"><span>GitHub</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</p>
+<p><a href="https://github.com/DareDev256/fcp-mcp-server" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
+    <span>Visit GitHub</span>
+</a></p>
+<hr>
 <h3 id="fcp2aaf">fcp2aaf</h3>
 <p><strong>fcp2aaf</strong> turns a Final Cut Pro timeline into an AAF for the sound team. Drop the <code translate="no" v-pre>.fcpxml</code> or <code translate="no" v-pre>.fcpxmld</code> on the app and the session appears on screen before anything is written, ready to check and to hear.</p>
 <p><img loading="lazy" src="/static/ss-fcp2aaf.png" alt="The fcp2aaf window: a Final Cut Pro project drawn as the AAF session it will become, with the delivery settings beside it" width="720" height="501" class="max-w-full h-auto"></p>
@@ -1337,6 +1354,15 @@ Discover how products we deliver will improve your workflow. Watch hundreds of d
 </ul>
 <p><a href="https://github.com/TheAcharya/OpenFCPXMLKit" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
     <span>View on GitHub</span>
+</a></p>
+<hr>
+<h3 id="openolder-fcpxml-converter">OpenOlder FCPXML Converter</h3>
+<p>OpenOlder&#x27;s FCPXML converter is a free web tool that converts a Final Cut Pro <code translate="no" v-pre>.fcpxml</code> timeline to Final Cut Pro 7 XML (XMEML) for import into Adobe Premiere Pro, and a Premiere Pro XML back to FCPXML (v1.8).</p>
+<p>It keeps the structure of the edit: sequences, frame rate and frame size, start timecode, video and audio tracks, each clip&#x27;s position and in and out points, gaps, connected clips and secondary storylines, compound clips (flattened), multicam clips (active angle) and the links to your media files. Effects, transitions, titles, markers and speed changes are counted and listed, but not converted. For an <code translate="no" v-pre>.fcpxmld</code> bundle, use the <code translate="no" v-pre>Info.fcpxml</code> file inside it.</p>
+<p>The conversion runs entirely in your web browser. Your file is never uploaded and no account is needed. The converter code is open source (MIT).</p>
+<p>OpenOlder is made by an independent developer and is not affiliated with Apple or Adobe.</p>
+<p><a href="https://openolder.com/fcpxml-to-xml/" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
+    <span>Visit Website</span>
 </a></p>
 <hr>
 <h2 id="p">P</h2>
