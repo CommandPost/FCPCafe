@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 10:55:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 22:04:48 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 10:55:49 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 22:04:48 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25648,6 +25648,43 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#4th-december-2026</link>
             <guid isPermaLink="false">4th December 2026</guid>
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[5th December 2026]]></title>
+            <description><![CDATA[<p>Happy Saturday! 👋</p>
+<p>A few interesting things hit my inbox this morning...</p>
+<p><strong>moonpost</strong> writes on the FCP Cafe Discord:</p>
+<blockquote>
+<p>another potential option appears: framerate.tv just sent out an email announcing &quot;Transfers&quot; to send/receive/store files on your account. 15GB included to start, $0.08/gig/month above that. only pay for what you store, unlimited sending and receiving.</p>
+</blockquote>
+<p>You can learn more on the <a href="https://framerate.tv">FrameRate website</a>.</p>
+<p><strong>Lucas Stanus</strong> writes on Facebook:</p>
+<blockquote>
+<p>I built a little Mac/iPhone app to find which drive my footage is on (even unplugged) and clean up render files</p>
+<p>Hey everyone,</p>
+<p>I'm Lucas, I shoot mostly outdoor stuff in the French Alps. Like a lot of you I ended up with a drawer full of T7s, a few LaCies and a NAS, and every time a client asked for an old project it was the same thing: plug in drive after drive until I find it.</p>
+<p>So about a year ago I started building a small app for myself to fix that. It's called Disk Finder. Basically it's a big catalog of all your drives. You plug a drive in once, it indexes everything on it, and after that you can search your files even when the drive is unplugged and sitting on a shelf. You type the name of a project or a clip and it tells you which drive it's on.</p>
+<p>I've used it every day since, and all my friends in production ended up using it too (they're the ones who pushed me to put it out there, honestly). So it's on the App Store now.</p>
+<p>What it does:</p>
+<ul>
+<li>Search all your drives at once, plugged in or not. It also works from Spotlight: cmd+space, type a file name, and you see which drive it's on.</li>
+<li>See how much space is left on every drive, and which one has room for your next project.</li>
+<li>A breakdown of your storage: videos, photos, audio, drives almost full, drives you haven't updated in months, duplicates. It also finds old render files from Final Cut, Premiere and Resolve. On my side it found 180 GB I had completely forgotten about.</li>
+<li>Team libraries: you share a library with your crew, everyone adds their own drives, and everybody can search the whole thing.</li>
+<li>Works with a NAS too, and there's an iPhone/iPad version so you can check from set.</li>
+</ul>
+<p>For context, it tracks 19 drives for me right now, about 65 TB and 90,000 video files.</p>
+<p>It's $9.99 / €9.99, one time, for Mac, iPhone and iPad. No subscription, no account, your catalog stays in your own iCloud.</p>
+<p>I'm a one-person dev (and a video guy first), so if something feels weird or you'd like a feature, tell me, I read everything.</p>
+</blockquote>
+<p>You can learn more on the <a href="https://apps.apple.com/app/disk-finder-offline-catalog/id6834516751">Mac App Store</a>.</p>
+<p>If Final Cut Pro has ever rejected a flattened multicam timeline with a “DTD validation failed” error, <a href="https://apps.apple.com/au/app/multicam-flattener/id6463757987?mt=12">Multicam Flattener v1.2.4</a> is worth a look.</p>
+<p>The update fixes a specific case where Final Cut Pro exports a clip without all its media details. Multicam Flattener now rebuilds those details so the flattened timeline can import back into Final Cut. Handy if you’re committing your angle choices before a turnover and the XML won’t come back in.</p>
+<p>That's it for today. Thanks team!</p>
+]]></description>
+            <link>https://fcp.cafe/#5th-december-2026</link>
+            <guid isPermaLink="false">5th December 2026</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
