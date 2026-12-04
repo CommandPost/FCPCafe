@@ -11,7 +11,7 @@ _This website has been thrown together by [Chris Hocking](/latenite/#chris-hocki
 Read our [current recommendations](/update-guide/).
 !!!
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Advanced Keyframes + Text-based Editing + BRAW + Gyro Stabilisation + Email Comments + iCloud Sharing + MORE!_\
 Get all of the **LateNite** Tools on the [Mac App Store](/latenite/#pro-editor-bundles) today!
 !!!
@@ -71,7 +71,7 @@ That's it for today. Thanks team!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 **Jump to the best parts of editing.**\
 A powerful machine learning search engine for your footage.\
 **_No clouds. No uploads. All on device._**\
@@ -136,7 +136,7 @@ That's it for today. Chat later!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -185,7 +185,7 @@ Thanks team!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -233,7 +233,7 @@ I'm still working on getting CommandPost v3 approved on the Mac App Store - stay
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -306,7 +306,7 @@ That's it for today! Chat later!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -393,7 +393,7 @@ Thanks team! Have a great weekend!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -563,7 +563,7 @@ Thanks team! Chat again soon!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -718,7 +718,7 @@ That's it for today - hopefully I'll have some more CommandPost news tomorrow! T
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -787,7 +787,7 @@ That's is for today. Enjoy the rest of your weekend!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -1047,7 +1047,7 @@ Have a great weekend! 👋
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -1150,7 +1150,7 @@ That's it for today. Chat later! 👋
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -2192,7 +2192,7 @@ Onwards & Upwards!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -2283,7 +2283,7 @@ Chat again tomorrow! 👋
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -2330,7 +2330,7 @@ I'm off to Sydney today for a fast-turnaround edit. Chat later this week!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -2366,7 +2366,7 @@ Thanks team!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -2440,7 +2440,7 @@ That's it for today. Chat later! 👋
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -2511,7 +2511,7 @@ Onwards & Upwards!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -2720,7 +2720,7 @@ That's it for today! Tomorrow I'll be posting stories from Apple's Immersive Eve
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -2842,7 +2842,7 @@ Chat again tomorrow! Thanks team!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -2990,7 +2990,7 @@ Onwards & Upwards!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -3382,7 +3382,7 @@ Onwards & Upwards! Thanks team!
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -3432,7 +3432,7 @@ You can learn more on the [Automatic Duck website](https://automaticduck.com/wat
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -3520,7 +3520,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -3755,7 +3755,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -3930,7 +3930,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -4161,7 +4161,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -4228,7 +4228,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -4275,7 +4275,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -4332,7 +4332,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -4458,7 +4458,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -4635,7 +4635,7 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -4926,7 +4926,7 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -5045,7 +5045,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -5134,7 +5134,7 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -5234,7 +5234,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -5460,7 +5460,7 @@ You can download and learn more on the [SpliceKit Website](https://splicekit.fcp
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -5658,7 +5658,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -5904,7 +5904,7 @@ You can download and learn more on the [Jumper website](https://getjumper.io).
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -6064,7 +6064,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -6152,7 +6152,7 @@ You can download and learn more on the [SpliceKit Website](https://splicekit.fcp
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -6326,7 +6326,7 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -6458,7 +6458,7 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -6611,7 +6611,7 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -6788,7 +6788,7 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -6948,7 +6948,7 @@ You can learn more and download from the [Mac App Store](https://apps.apple.com/
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -7380,7 +7380,7 @@ You can learn more on the [Production's Best Friend website](https://www.intelli
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -7443,7 +7443,7 @@ You can download and learn more on the [BRAW Toolbox website](https://brawtoolbo
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
@@ -7789,7 +7789,7 @@ You can download and learn more on the [SpliceKit Website](https://splicekit.fcp
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Native Blackmagic RAW support in Final Cut Pro.<br />
 [Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
@@ -7918,7 +7918,7 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 
 ---
 
-!!!warning Sponsored
+!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
