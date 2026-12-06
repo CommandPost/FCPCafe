@@ -136,17 +136,17 @@ Below are some of our developer tools:
 
 ### FCPXMLKit
 
-**FCPXMLKit** is a private framework we developed for [Metaburner](#metaburner) & [Capacitor](#capacitor).
+**FCPXMLKit** is a private framework we originally developed for [Metaburner](#metaburner) & [Capacitor](#capacitor).
 
 It was created by David Peterson.
 
-It's also currently used in several of our other applications such as [Keyframe Toolbox](https://keyframetoolbox.fcp.cafe) and [VFX Toolbox](https://vfxtoolbox.fcp.cafe).
+It's also currently used in several of our other applications such as [Keyframe Toolbox](https://keyframetoolbox.fcp.cafe), [VFX Toolbox](https://vfxtoolbox.fcp.cafe) and [CommandPost v3](https://commandpost.fcp.cafe).
 
 FCPXMLKit provides support for parsing, manipulating and exporting of FCPXML files.
 
-It currently fully supports FCPXML `v1.6` to `v1.13` - although we are actively working on supporting older FCPXML versions, and full FCP7 XML support.
+It currently fully supports FCPXML `v1.6` to `v1.15`, as well as legacy FCP 7 XML.
 
-It can be licensed for third party use. If you're interested please get in touch for a quotation and further information.
+It can be **licensed** for third party use. If you're interested please get in touch for a quotation and further information.
 
 ![](/static/fcpxmlkit.png)
 
