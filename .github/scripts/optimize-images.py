@@ -97,7 +97,7 @@ class PageImages(HTMLParser):
         self.edits = []
 
     def handle_starttag(self, tag, attrs):
-        if tag in {"main", "figure", "picture", "a"}:
+        if tag in {"main", "figure", "picture", "a", "p"}:
             self.context.append(tag)
         if tag != "img" or "main" not in self.context:
             return
@@ -106,6 +106,8 @@ class PageImages(HTMLParser):
         raw = self.get_starttag_text()
         updated = raw
         figure = "figure" in self.context
+        # Retype wraps a standalone image in <figure>, except inside a blockquote, where it stays in <p>.
+        block = figure or "p" in self.context
         # Let the browser discover the lead image immediately, including on blog posts with an author avatar.
         lead = not self.seen_image or (figure and not self.seen_figure)
         if not lead and "loading" not in attrs and attrs.get("fetchpriority") != "high":
@@ -114,7 +116,7 @@ class PageImages(HTMLParser):
         if figure:
             self.seen_figure = True
 
-        if figure and "picture" not in self.context and "srcset" not in attrs and attrs.get("src"):
+        if block and "picture" not in self.context and "srcset" not in attrs and attrs.get("src"):
             updated = self.picture(updated, attrs)
         if updated != raw:
             line, column = self.getpos()
