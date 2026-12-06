@@ -10,6 +10,6 @@ With **AutoGhost Studio** you can then add name graphics, your logo, intro, outr
 - Works in English and Arabic, including right-to-left name graphics.
 - Everything runs on your Mac. No uploads.
 
-$19.99 a month, $149.99 a year, or USD$299 once for a Lifetime licence. 7-day free trial.
+USD$19.99 a month, USD$149.99 a year, or USD$299 once for a Lifetime licence. 7-day free trial.
 
 [!button text="Visit Website" target="blank" variant="info"](https://autoghost.studio/?ref=fcpcafe)
