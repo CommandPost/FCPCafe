@@ -40,7 +40,7 @@ He was previously the Post Production Supervisor at Melbourne's award winning ed
 
 He has an incredibly strong and varied technical and business background, ensuring that each production makes use of the best and most relevant technology and workflows.
 
-He is the creator of the open source macOS application, [CommandPost](https://commandpost.fcp.cafe), which has been downloaded well over 277K times - as well as a suite of Final Cut Pro tools on the [Mac App Store](https://fcp.cafe/latenite/).
+He is the creator of [CommandPost](https://commandpost.fcp.cafe), which has been downloaded well over 277K times - as well as a suite of Final Cut Pro tools on the Mac App Store.
 
 His producing credits include the SBS2 series [The Wizards of Aus](https://latenitefilms.com/live-action/the-wizards-of-aus/), the Fairy Tale unit on Foxtel mini series [Lambs of God](https://latenitefilms.com/collaborations/lambs-of-god/), and the ABC ME project [The Legend of Burnout Barry](https://latenitefilms.com/live-action/the-legend-of-burnout-barry/).
 
@@ -66,6 +66,10 @@ You can watch it on [YouTube](https://www.youtube.com/watch?v=WLByY6z1cR4):
 [![](/static/chris-on-natural-genius.jpg)](https://www.youtube.com/watch?v=WLByY6z1cR4)
 
 Or you can also listen to it on [Spotify](https://open.spotify.com/episode/0LdfHsWbaec7WAst52PsOe) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/31-chris-hocking-saying-yes-solving-problems-and/id1866513082?i=1000758937097).
+
+You can also watch Chris on the December 2026, Final Cut Grill on [YouTube](https://www.youtube.com/watch?v=21LyfvTCEUY):
+
+[![](/static/chris-on-fcp-grill-2026.jpg)](https://www.youtube.com/watch?v=21LyfvTCEUY)
 
 Back in 2016, I did a presentation on the Adobe stage at NAB for our show, [The Wizards of Aus](https://latenitefilms.com/live-action/the-wizards-of-aus/).
 
@@ -98,7 +102,11 @@ You can also watch Chris talk about development at these CocoaHeads talks:
 
 If you have a specific post production workflow problem you need to solve or automate, we can help.
 
-We are **experts** in everything Final Cut Pro, FCPXML, FxPlug4, Workflow Extensions and professional post production workflows.
+We are **experts** in everything Final Cut Pro, FCPXML, FxPlug4, Workflow Extensions, Media Extensions and professional post production workflows.
+
+Apple's even promoted our BRAW Toolbox product on their stage!
+
+![](/static/dashwood-immersive.jpg)
 
 We've been active beta testers for Adobe, Avid, BorisFX, CoreMelt, Automatic Duck, Soundly, Maxon and many others.
 
@@ -796,6 +804,40 @@ You can learn more about my involvement via [this FCP Cafe news article](https:/
 
 ---
 
+### Hedge Arctic
+
+Hedge Arctic (previously Final Cut Library Manager) is your single-view source of truth for all your Final Cut Pro libraries, whether they are connected or in a cupboard. Locate media, assets, caches, and clean up what you no longer need.
+
+Chris was the Lead Developer on Hedge's Arctic when it was initially acquired, and also helped out with other Hedge applications such as [EditReady](https://hedge.co/products/editready) - he's no longer involved.
+
+You can learn more [about how this happened](https://blog.hedge.video/a-new-home-for-final-cut-library-manager/).
+
+You can learn more [about Arctic](https://hedge.co/products/arctic).
+
+---
+
+### Studio Malibu Berlin
+
+Chris has provided technical ideas and advice for a lot of Knut Hake's apps at Studio Malibu Berlin.
+
+He also funded the SyncScript Pro icon, designed by the amazing [Matthew Skiles](http://matthewskiles.com).
+
+![](/static/scriptsync-pro-wallpaper.png)
+
+A lot of the Studio Malibu license [FCPXMLKit](/#fcpxmlkit) for FCPXML handling.
+
+---
+
+### BretFX
+
+BretFX is a leading provider of plugins, effects, titles, transitions and templates for Final Cut Pro.
+
+Chris helped Bret throw together a Swift/SwiftUI installer, bringing BretFX to the Apple App Store.
+
+You can check out [BretFX's apps on the Mac App Store](https://apps.apple.com/au/developer/poptop-production-llc/id1744600123).
+
+---
+
 ### FCP Template Manager
 
 The missing template (aka "Plug-Ins" or "Effects") manager for Final Cut Pro. Fast search, favorites, tagging, profiles, missing template repair wizards, and way more. Completely free.
@@ -825,28 +867,6 @@ Features:
 Chris helped Dylan migrate his original Python code-base to Swift/SwiftUI.
 
 You can buy Motion Template Version Fixer on [Dylan's online store](https://fcbplugins.com/b/motiontemplatefixer).
-
----
-
-### Arctic
-
-Arctic (previously Final Cut Library Manager) is your single-view source of truth for all your Final Cut Pro libraries, whether they are connected or in a cupboard. Locate media, assets, caches, and clean up what you no longer need.
-
-Chris is the Lead Developer on Hedge's Arctic, and also helps out with other Hedge applications such as [EditReady](https://hedge.co/products/editready).
-
-You can learn more [about how this happened](https://blog.hedge.video/a-new-home-for-final-cut-library-manager/).
-
-You can learn more [about Arctic](https://hedge.co/products/arctic).
-
----
-
-### BretFX
-
-BretFX is a leading provider of plugins, effects, titles, transitions and templates for Final Cut Pro.
-
-Chris helped Bret throw together a Swift/SwiftUI installer, bringing BretFX to the Apple App Store.
-
-You can check out [BretFX's apps on the Mac App Store](https://apps.apple.com/au/developer/poptop-production-llc/id1744600123).
 
 ---
 
