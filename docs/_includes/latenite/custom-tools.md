@@ -2,7 +2,11 @@
 
 If you have a specific post production workflow problem you need to solve or automate, we can help.
 
-We are **experts** in everything Final Cut Pro, FCPXML, FxPlug4, Workflow Extensions and professional post production workflows.
+We are **experts** in everything Final Cut Pro, FCPXML, FxPlug4, Workflow Extensions, Media Extensions and professional post production workflows.
+
+Apple's even promoted our BRAW Toolbox product on their stage!
+
+![](/static/dashwood-immersive.jpg)
 
 We've been active beta testers for Adobe, Avid, BorisFX, CoreMelt, Automatic Duck, Soundly, Maxon and many others.
 
