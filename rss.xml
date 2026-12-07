@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 22:27:16 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 00:44:16 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 22:27:16 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 00:44:16 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25754,6 +25754,77 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#6th-december-2026</link>
             <guid isPermaLink="false">6th December 2026</guid>
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[7th December 2026]]></title>
+            <description><![CDATA[<p>Happy Monday! 👋</p>
+<p>First up, let's start with a video - <a href="https://www.youtube.com/watch?v=CGoFUxCmBdA">Ai -1 | Me - 0</a> by kold and Daniel Tremsky:</p>
+<p><a href="https://www.youtube.com/watch?v=CGoFUxCmBdA"><img src="/static/15years-youtube.jpg" alt=""></a></p>
+<p>It's absolutely STUNNING. So insanely well put together - love it!</p>
+<p>You can also watch the behind the scenes:</p>
+<p><a href="https://www.youtube.com/watch?v=58SmaHMgsZo"><img src="/static/15years-bts-youtube.jpg" alt=""></a></p>
+<p>Oh man, I would have LOVED these tools when we did <a href="https://twoa.tv">The Wizards of Aus</a> many years ago!</p>
+<p>Whilst we're watching videos, I appeared on the Final Cut Grill:</p>
+<p><a href="https://www.youtube.com/watch?v=21LyfvTCEUY"><img src="/static/chris-on-fcp-grill-2026.jpg" alt=""></a></p>
+<p>If you're more a podcast person, you can also listen to Final Cut Grill in your <a href="https://grill.fcp.cafe">favourite podcast app</a>.</p>
+<p>If you're more a reader, read: <a href="https://roughcut.heyeddie.ai/p/panavision-the-shopkeeper-the-monopoly">Panavision: The Shopkeeper, the Monopoly and the Murder</a>.</p>
+<p>In software news...</p>
+<p><strong>CommandPost v3</strong> has also been full-stream ahead.</p>
+<p><strong>CommandPost v3.1.4 (Build 8188)</strong> includes:</p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added deep <strong>Adobe Audition 2027</strong>, <strong>Adobe Lightroom (Desktop)</strong> and <strong>Adobe Animate 2027</strong> support with native typed actions, shortcuts, menus, state feedback and starter control surface layouts for all three applications, keeping Lightroom desktop separate from Lightroom Classic.</li>
+<li>Added <strong>Canon <code>.rmf</code> Cinema RAW Controls</strong> in Final Cut Pro with clean-room Media Extension RAW processing (10 parameters, 7 output colour spaces and persistent sidecars).</li>
+<li>Added <strong>Automations Duplication &amp; Inline Creation</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3614">#3614</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3615">#3615</a>) to duplicate whole automations and individual steps (including nested steps), and create a new automation seeded with the selected action directly from the binding editor. Thanks Iain Anderson!</li>
+<li>Added <strong>Multi-Mac Companion Pairing &amp; Vision Pro Control Access</strong> on iPhone, iPad and Apple Vision Pro so you can pair with another Mac or switch between paired Macs without forgetting existing pairings, follow the active paired Mac for Live A/V Output, and open Settings or Control Surface directly from the Vision Pro A/V Monitor bottom ornament and status overlay.</li>
+<li>Published all seven matching signed and notarised companion installers on the <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8188">3.1.4-build-8188 release</a>: <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Helper-3.1.4-8188.dmg">CommandPost Helper</a>, Apple Motion plug-ins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Resolve-3.1.4-8188.pkg">DaVinci Resolve</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Premiere-3.1.4-8188.pkg">Adobe Premiere Pro</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Avid-3.1.4-8188.pkg">Avid Media Composer</a>, plus External Action Plugins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-StreamDeck-Plugin-3.1.4-8188.pkg">Elgato Stream Deck</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Logitech-Plugin-3.1.4-8188.pkg">Logitech Options+ &amp; Loupedeck 6.x</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Raycast-Plugin-3.1.4-8188.pkg">Raycast</a>.</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Defaulted newly assigned <strong>Blackmagic Micro Color Panel</strong> relative controls to <code>0.1</code> sensitivity (<a href="https://github.com/CommandPost/CommandPost/issues/3616">#3616</a>). Thanks Iain Anderson!</li>
+<li>Hardened execution deadlines, cancellation, queues, host panels and error handling across Final Cut Pro, Adobe Creative Cloud, DaVinci Resolve, Avid Media Composer, Capture One, Toon Boom, Everyday Mac, Creator Studio and Core Bridges.</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed false host-language mismatch errors in <strong>Lightroom Classic</strong> and automatically resolved Library and Develop module <code>Settings</code> counterparts (such as <code>Paste Settings from Previous</code>) (<a href="https://github.com/CommandPost/CommandPost/issues/3616">#3616</a>). Thanks Iain Anderson!</li>
+<li>Resolved <strong>Apple Vision Pro A/V Output</strong> VideoToolbox encoder crashes, Vision Pro black-screen recovery, clean-feed IOSurface pool exhaustion, Final Cut Pro audio capture, unexpanded overlay fallback tokens and locale formatting on ports and process IDs.</li>
+<li>Fixed <strong>Apple Motion</strong> plug-in animated template parameter XML curve patching, Adobe Premiere Pro frame-0 scrubbing stalls and Dark Mode contrast in Edit Template Settings.</li>
+</ul>
+<p><strong>CommandPost v3.1.3 (Build 8187)</strong> includes:</p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added <strong>Live A/V Output Remote Streaming</strong> to stream real-time Final Cut Pro A/V Output to Apple Vision Pro, iPhone and iPad, including HDR, 360° and stereoscopic timelines over Wi-Fi or Developer Strap.</li>
+<li>Added <strong>Final Cut Pro Team Collaboration</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3553">#3553</a>) to package, merge and synchronise Final Cut Pro library and event changes with versioned snapshots, SHA-256 open-library safety guards and built-in conflict review. Thanks fleelife!</li>
+<li>Added <strong>External Action Bridge &amp; Optional Plugins</strong> with an opt-in loopback bridge in Settings, interactive Allow pairing and sensitive-action gating, plus optional notarised User-Domain <code>.pkg</code> installers on the <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8187">3.1.3-build-8187 release</a> for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-StreamDeck-Plugin-3.1.3-8187.pkg">Elgato Stream Deck</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Logitech-Plugin-3.1.3-8187.pkg">Logitech Options+ &amp; Loupedeck 6.x</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Raycast-Plugin-3.1.3-8187.pkg">Raycast</a>. Thanks Scott Simmons!</li>
+<li>Added <strong>Apple Motion Quick Look Extensions</strong> for Finder thumbnails and animated Quick Look views of <code>.motn</code>, <code>.moti</code>, <code>.moef</code> and <code>.motr</code> files rendered through CommandPost Helper.</li>
+<li>Added a floating <strong>Tangent Ripple HUD</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3608">#3608</a>) displaying assigned Ripple controls and live control values. Thanks Iain Anderson!</li>
+<li>Added <strong>Analogue Stick Dead Zones &amp; Threshold Triggers</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3610">#3610</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3612">#3612</a>), including per-controller analogue dead zones, clearer Speed vs Move assignment guidance and configurable one-shot threshold triggers on analogue sticks, triggers, sliders and faders. Thanks Iain Anderson!</li>
+<li>Added <strong>Lightroom Classic Develop Temperature</strong> Set, Adjust and Reset actions for global Develop Temperature. Thanks Iain Anderson!</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Improved dial and trackball responsiveness on <strong>Tangent Ripple</strong> and <strong>Blackmagic Micro Color Panel</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3608">#3608</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3547">#3547</a>). Thanks Iain Anderson!</li>
+<li>Cached active <strong>Final Cut Pro Command Set</strong> lookup to eliminate rapid-trigger timeouts and preserve ordered trigger bursts (<a href="https://github.com/CommandPost/CommandPost/issues/3611">#3611</a>). Thanks Iain Anderson!</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed <strong>Korg nanoKONTROL2</strong> <code>CTRL</code> port matching and generic MIDI CC button learning (<a href="https://github.com/CommandPost/CommandPost/issues/3609">#3609</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3613">#3613</a>). Thanks Iain Anderson!</li>
+</ul>
+<p>Today I'm also working on a bunch of cool new things, and some improvements based off real-world feedback from our 58 TestFlight users.</p>
+<p>Exciting times!</p>
+<p>In other news...</p>
+<p><a href="https://github.com/getautoghost">getautoghost</a> writes:</p>
+<blockquote>
+<p><strong>AutoGhost 1.2</strong> is out. <a href="/ecosystem/tools/#autoghost">AutoGhost</a> is a Mac app that edits multicam podcasts and interviews. Drop in your camera and audio files and it syncs them by sound, works out who is speaking, cuts to the right camera, trims long pauses and evens out the voices.</p>
+<p>You can finish in Final Cut Pro as a real multicam project, or stay in <strong>AutoGhost Studio</strong>, which adds name graphics, your logo, intro, outro and music, and exports the finished video (horizontal or vertical) without any editing software. It can also learn a regular show's style from a few finished episodes, and it works in English and Arabic.</p>
+<p>Version 1.2 is built for real shoots: an episode recorded in parts is joined into one edit, and a camera that stopped and started again stays one camera instead of becoming a new angle.</p>
+<p>There's now a one-time <strong>Lifetime</strong> licence (USD$299, no subscription, updates included) alongside the monthly and yearly plans, and a 7-day free trial. Learn more on the <a href="https://autoghost.studio/?ref=fcpcafe">AutoGhost website</a>.</p>
+</blockquote>
+<p>That's it for today. Chat later! 👋</p>
+]]></description>
+            <link>https://fcp.cafe/#7th-december-2026</link>
+            <guid isPermaLink="false">7th December 2026</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
