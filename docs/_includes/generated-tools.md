@@ -32,6 +32,10 @@
 
 ---
 
+{{ include "tools/ave" }}
+
+---
+
 ## B
 
 {{ include "tools/backups-for-final-cut-pro" }}
