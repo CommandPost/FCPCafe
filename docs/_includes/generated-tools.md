@@ -42,6 +42,10 @@
 
 ---
 
+{{ include "tools/basecut" }}
+
+---
+
 {{ include "tools/beatmark-pro" }}
 
 ---
@@ -379,6 +383,10 @@
 ## V
 
 {{ include "tools/valmera-fcpxml-handoff" }}
+
+---
+
+{{ include "tools/vidfinder" }}
 
 ---
 
