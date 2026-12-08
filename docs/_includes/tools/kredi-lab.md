@@ -1,6 +1,6 @@
 ### Kredi Lab
 
-![](/static/kredi-lab.png)
+![Kredi Lab in the Final Cut Pro inspector](/static/kredi-lab.png)
 
 Kredi Lab is a color grading plug-in for Final Cut Pro. It grades a whole edit in minutes, in a look that is your own.
 
