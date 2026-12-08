@@ -224,6 +224,20 @@
 
 ---
 
+{{ include "tools/kredi-gyro" }}
+
+---
+
+{{ include "tools/kredi-lab" }}
+
+---
+
+## L
+
+{{ include "tools/lut-gallery" }}
+
+---
+
 ## M
 
 {{ include "tools/marker-data" }}
@@ -365,6 +379,10 @@
 ---
 
 ## T
+
+{{ include "tools/talking-assembly" }}
+
+---
 
 {{ include "tools/transcriber" }}
 
