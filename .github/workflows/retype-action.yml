@@ -11,8 +11,6 @@ on:
       - main
     tags:
       - '*'
-  pull_request:
-    types: [closed]
   issues:
     types: [opened, closed, labeled, unlabeled]
   release:
