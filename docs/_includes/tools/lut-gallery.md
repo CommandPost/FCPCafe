@@ -1,6 +1,6 @@
 ### LUT Gallery
 
-![](/static/lut-gallery.jpg)
+![LUT Gallery canvas with a set of photos and the LUT stack](/static/lut-gallery.jpg)
 
 LUT Gallery is a LUT browser for Mac. It finds every LUT you already have installed for Final Cut Pro, DaVinci Resolve and Premiere Pro, and previews thousands of them on your own image in seconds.
 
