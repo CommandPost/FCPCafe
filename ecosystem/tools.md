@@ -212,6 +212,16 @@ Backups for Final Cut Pro is like Time Machine® for Final Cut Pro X®! It perfo
 
 ---
 
+### Basecut
+
+Sorts a whole shoot before you open Final Cut Pro.
+
+Basecut is a desktop app that rates every clip from your cards as a hero, keeper, maybe or skip, tags what happens in each shot, and works out a log to Rec.709 correction per camera. On a Mac it opens the result in Final Cut Pro with keyword collections, ratings and markers, and each clip comes with a color file ready to apply. Analysis runs on your computer. No native ARRIRAW or REDCODE R3D yet. 14-day free trial with 5 exports, then paid.
+
+[!button text="Visit Website" target="blank" variant="info"](https://basecut.app)
+
+---
+
 ### BeatMark Pro
 
 Automatic Music-Driven Video Editing for Final Cut Pro.
@@ -1680,6 +1690,20 @@ Valmera Editorial prepared a short practice exercise for checking a revised pict
 The exercise explains how to place or relink the source file and check the result in a practice library. The XMLs passed Apple's structure validation. Check import and relink in your own version of Final Cut Pro.
 
 [!button text="Open the Handoff Exercise" target="blank" variant="info"](https://valmera.io/compare/valmera-vs-cutler#fcpxml-exercise)
+
+---
+
+### VidFinder
+
+**Search all your footage by describing the shot, then drag clips into Final Cut Pro.**
+
+VidFinder brings the video files on your Mac, external drives, iCloud Drive and Google Drive folders into one library, where you can scrub through previews without opening each file. Search by file name, folder name or tag, or type what's in the shot, for example "drone shot over a beach at sunset". The search model runs on your Mac, and your footage is never uploaded, moved or renamed.
+
+When you find the clip, drag it straight into Final Cut Pro. It reads 20 formats including MOV, MP4 and MXF. BRAW and R3D aren't supported yet, and media inside Final Cut Pro libraries isn't indexed, so point it at the folders that hold your original media.
+
+There is a free 7-day trial, then US$15 a month or US$150 a year. Requires macOS 14 or later on Apple silicon.
+
+[!button text="Visit Website" target="blank" variant="info"](https://vidfinder.io)
 
 ---
 
