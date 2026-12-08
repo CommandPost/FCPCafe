@@ -1,6 +1,6 @@
 ### Kredi Gyro
 
-![](/static/kredi-gyro.jpg)
+![Kredi Gyro in the Final Cut Pro inspector, stabilising a clip](/static/kredi-gyro.jpg)
 
 Kredi Gyro stabilises footage in Final Cut Pro and Motion using the motion data your camera records while you shoot, instead of analysing the picture. It stays stable where optical stabilisation struggles: fast pans, low light, motion blur, crowds and water.
 
