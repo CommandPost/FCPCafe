@@ -1016,6 +1016,66 @@ How it Works:
 
 ---
 
+### Kredi Gyro
+
+![Kredi Gyro in the Final Cut Pro inspector, stabilising a clip](/static/kredi-gyro.jpg)
+
+Kredi Gyro stabilises footage in Final Cut Pro and Motion using the motion data your camera records while you shoot, instead of analysing the picture. It stays stable where optical stabilisation struggles: fast pans, low light, motion blur, crowds and water.
+
+Drop the effect on a clip and it finds the camera file by itself. Adjust smoothness, lock the horizon and let auto crop hide the edges. Speed changes and retimed clips follow automatically.
+
+Supported cameras include Sony (FX3, Alpha 7 V and other recent models), DJI (including the Avata) and GoPro (HERO12 Black tested).
+
+Requirements
+
+- Final Cut Pro 12.4 to 13 (including Creator Studio) or Motion
+- macOS 15 or later, Apple silicon and Intel
+
+Free download that runs with a watermark until licensed. $29 one-time, updates included.
+
+[!button text="Visit Website" target="blank" variant="info"](https://kredi-lab.com/gyro/)
+
+---
+
+### Kredi Lab
+
+![Kredi Lab in the Final Cut Pro inspector](/static/kredi-lab.png)
+
+Kredi Lab is a color grading plug-in for Final Cut Pro. It grades a whole edit in minutes, in a look that is your own.
+
+Build a look once and apply it across the edit, then sync the grade between clips without adjustment layers. A presets gallery lets you browse looks and LUTs on your own footage.
+
+Requirements
+
+- Final Cut Pro
+- macOS 15.1 or later, Apple silicon and Intel
+
+7-day free trial with every feature, no card needed. $99 / year or $299 one-time, for 2 Macs.
+
+[!button text="Visit Website" target="blank" variant="info"](https://kredi-lab.com/)
+
+---
+
+## L
+
+### LUT Gallery
+
+![LUT Gallery canvas with a set of photos and the LUT stack](/static/lut-gallery.jpg)
+
+LUT Gallery is a LUT browser for Mac. It finds every LUT you already have installed for Final Cut Pro, DaVinci Resolve and Premiere Pro, and previews thousands of them on your own image in seconds.
+
+Pick a look and send it straight to Final Cut Pro: LUT Gallery installs the .cube and pastes a Custom LUT effect. Or stack LUTs and corrections, then flatten them into a single .cube for your editor. Plug-ins for Final Cut Pro, Premiere Pro and DaVinci Resolve apply the same grade as the app.
+
+Requirements
+
+- macOS 15.1 or later, Apple silicon and Intel
+
+7-day free trial. $99 one-time (Standard) or $149 one-time (Pro), with one year of updates.
+
+[!button text="Visit Website" target="blank" variant="info"](https://lutgallery.com/)
+
+---
+
 ## M
 
 ### Marker Data
@@ -1640,6 +1700,25 @@ Sync-N-Link X assigns audio Subroles and component names to second-system audio 
 ---
 
 ## T
+
+### Talking Assembly
+
+**All the talking. One timeline.**
+
+Talking Assembly is a Mac app that turns a folder of raw footage into an editable talking assembly for Final Cut Pro. It finds the speech, keeps some context around it, and gives you a timeline that links back to your original clips.
+
+- **Choose the footage:** select a shoot folder. Nested folders are included, and your media stays on its original drive.
+- **Give the talking room:** keep 1, 2, 3 or 5 seconds around speech. Nearby selections are joined so a conversation keeps its flow.
+- **Open it in Final Cut:** import the assembly, review the selections and adjust each cut.
+- Speech detection runs on your Mac. No uploads, no account, no per-minute fees.
+
+It doesn't make transcripts, identify speakers or make story decisions, and you should review every assembly. MOV and MP4 work best; raw Insta360 INSV files need exporting first.
+
+The app is signed by NEL Innovation Labs Pty Ltd and notarised by Apple. It's a one-time purchase: USD$19 for the first 100 purchases, then USD$39. Requires an Apple Silicon Mac running macOS 14 or later. Final Cut Pro is a separate purchase.
+
+[!button text="Visit Website" target="blank" variant="info"](https://nelinnovationlabs.com/talking-assembly?utm_source=fcp_cafe&utm_medium=referral&utm_campaign=talking_assembly_launch&utm_content=review)
+
+---
 
 ### Transcriber
 
