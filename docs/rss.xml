@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 10:22:16 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 12:59:18 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 10:22:16 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 12:59:18 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25880,7 +25880,7 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
 <p>So yeah... this wasn't some vibe-coded app, it was something built by someone who knows what he's doing.</p>
 <p>But still... just like Color Finale - it wasn't the first. <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox</a> was first to bring native Blackmagic RAW to Final Cut Pro, and <a href="https://gyroflowtoolbox.fcp.cafe">Gyroflow Toolbox</a> was the first to bring gyroscope data to Final Cut Pro.</p>
 <p>Gyroflow Toolbox is also <a href="https://github.com/latenitefilms/GyroflowToolbox">open source</a> and only <strong>USD$9.99</strong> on the Mac App Store if you don't want to build it yourself - so I'm not <em>entirely</em> sure why Riccardo Fasoli &amp; Dmitry Lavrov decided to go head-to-head with an open source and cheap app, but here we are.</p>
-<p>However, I'm not getting at least 20 emails a day about vibe-coded apps, so it's nice to be surprised by a product that has an AMAZING launch video, great looking website, and built by someone who knows more than I will ever know about colour science.</p>
+<p>However, I'm now getting at least 20 emails a day about vibe-coded apps, so it's nice to be surprised by a product that has an AMAZING launch video, great looking website, and built by someone who knows more than I will ever know about colour science.</p>
 <p>Crazy times!</p>
 <p>So whilst I would <strong>personally</strong> recommend you try <a href="https://gyroflowtoolbox.fcp.cafe">Gyroflow Toolbox</a> - I also suggest you try <a href="https://kredi-lab.com/gyro/">Kredi Gyro</a> as well - because the world still needs geniuses like Dmitry employed to come up with original ideas and techniques.</p>
 <p>In other news... <strong>Jumper</strong> has just had a <strong>BIG</strong> update!</p>
