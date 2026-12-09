@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 03:42:37 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 10:22:16 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 03:42:37 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 10:22:16 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25884,6 +25884,7 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
 <p>Crazy times!</p>
 <p>So whilst I would <strong>personally</strong> recommend you try <a href="https://gyroflowtoolbox.fcp.cafe">Gyroflow Toolbox</a> - I also suggest you try <a href="https://kredi-lab.com/gyro/">Kredi Gyro</a> as well - because the world still needs geniuses like Dmitry employed to come up with original ideas and techniques.</p>
 <p>In other news... <strong>Jumper</strong> has just had a <strong>BIG</strong> update!</p>
+<p><img src="/static/jumper-mobile.jpg" alt=""></p>
 <p><strong>Jumper v2026.12.08 (Build 3749)</strong> contains:</p>
 <p><strong>🥳 New Features:</strong></p>
 <ul>
@@ -25912,6 +25913,7 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
 <li>Fixed an issue where Jumper could leave some UI buttons unresponsive after a license was first activated.</li>
 <li>Plus many other small improvements and bug fixes!</li>
 </ul>
+<p>You can read all the details on the <a href="https://getjumper.io/blog/release_notes_december_08_2026">official blog post</a>.</p>
 <p>Now this is a BIG update, and an exciting one for me!</p>
 <p>Back on <strong>29th April 2025</strong>, I wrote on the Jumper Discord:</p>
 <blockquote>
