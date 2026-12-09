@@ -208,6 +208,12 @@
 
 ---
 
+## H
+
+{{ include "tools/how-to-convert" }}
+
+---
+
 ## J
 
 {{ include "tools/jumper" }}
