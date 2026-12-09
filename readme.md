@@ -21,6 +21,254 @@ Get all of the **LateNite** Tools on the [Mac App Store](/latenite/#pro-editor-b
 # 2026
 ## December
 
+### [9th December 2026](/news/20261209)
+
+Happy Wednesday! 👋
+
+Well, sometimes even I get it completely wrong. Let me explain...
+
+This morning I came across this Facebook post:
+
+> Finally gyro stabilization in Final Cut!!!
+
+...with a link to this video:
+
+[![](/static/kredi-gyro-youtube.jpg)](https://www.youtube.com/watch?v=ylOd2NkXwL0)
+
+Now, as you can imagine, given that **Gyroflow Toolbox v1.0.0-beta.1** shipped on **21st December 2022**, you can imagine my reaction, haha.
+
+As Wes Plate put it:
+
+> So "Finally" was used incorrectly, intentionally?
+
+Yep, [Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) has been bring gyroscope controls to Final Cut Pro for four years, haha.
+
+Also... Nariman Gafurov also shared this today:
+
+> I quickly created a free, lightweight, and simple extension for Final Cut that uses Gyroflow data. Simply copy the desired file from the timeline and paste it into the extension, adjust settings, and click Stabilize. Once the file is ready, transfer it from the extension to the timeline. You must have the free Gyroflow installed for installation and use! I think it's convenient for most tasks! Download and use it. [https://narimangafurov.ru/en/ng-stabilize](https://narimangafurov.ru/en/ng-stabilize)
+
+...so my first instinct was... "garnsnabbit... vibe-coders have moved on from colour grading tools to gyro data". Urgh.
+
+However, at this point, I hadn't actually looked deeply at Kredi Gyro, and I hadn't actually watched the video yet.
+
+When I finally downloaded and inspected Kredi Gyro, I noticed something REALLY interesting...
+
+![](/static/kredi-gyro-01.png)
+
+Wait... what? `Formal Imaging Ltd`? That sounds *very* familiar.
+
+Could it be related to `Formal Technology Ltd`? Ummm...
+
+And then Riccardo Fasoli confirmed my suspicion...
+
+Kredi Gyro was coded by... **Dmitry Lavrov**.
+
+*Genius* Dmitry Lavrov.
+
+*Color Finale creator* Dmitry Lavrov.
+
+Dmitry is an industry veteran. He worked at Art Tek - one of the first computer graphics studios in Russia.
+
+He's worked at Steepler Graphics Group - where he was product specialist for 3D systems from Wavefront, Alias and TDI.
+
+He's worked at FilmLight and MPC.
+
+He knows a **LOT** about colour science.
+
+Inspecting Kredi Gyro - this wasn't some "vibe-coded" app.
+
+Whilst it uses the same OpenCV fisheye model and GPMF tags as Gyroflow, it doesn't appear to have any of the same code - Dmitri built this from *scratch*. 🤯
+
+I'm good virtual friends with the INSANELY talented [AdrianEddy](https://github.com/AdrianEddy) - the creator of Gyroflow.
+
+I honestly reckon he's one of the smartest and hardest working people I know in the entire world. He's a literal genius.
+
+So the thought of anyone tackling gyroscope metadata without a degree in mathematics or computer science seemed *very* unlikely.
+
+However, once I heard Dmitri was behind this one... it all made sense. Dmitri is insanely smart.
+
+We've also had cat-an-mouse dances before...
+
+Color Finale Transcoder added transcoding of Blackmagic RAW to Final Cut Pro via a Workflow Extension.
+
+Then [BRAW Toolbox](https://brawtoolbox.fcp.cafe) did this natively/directly in Final Cut Pro via FxPlug.
+
+Color Finale wasn't impressed, haha...
+
+![](/static/color-finale-twitter.png)
+
+Of course, [BRAW Toolbox](https://brawtoolbox.fcp.cafe) was on the Mac App Store, so it was approved and notarised by Apple - nothing "illegal" - although definitely some big workarounds.
+
+In fact, jump forward to 2026, and Apple's even promoting BRAW Toolbox at their Apple Immersive Event, haha.
+
+![](/static/dashwood-immersive.jpg)
+
+Eventually Color Finale decided to compete with [BRAW Toolbox](https://brawtoolbox.fcp.cafe) directly and added their own FxPlug - using the same technique as [BRAW Toolbox](https://brawtoolbox.fcp.cafe), haha.
+
+I've been in touch with Dmitri a few times over the years with CommandPost, trying to get Tangent panels playing nicely with CommandPost + Color Finale. He's INSANELY smart - one of the best in the industry.
+
+So yeah... this wasn't some vibe-coded app, it was something built by someone who knows what he's doing.
+
+But still... just like Color Finale - it wasn't the first. [BRAW Toolbox](https://brawtoolbox.fcp.cafe) was first to bring native Blackmagic RAW to Final Cut Pro, and [Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) was the first to bring gyroscope data to Final Cut Pro.
+
+Gyroflow Toolbox is also [open source](https://github.com/latenitefilms/GyroflowToolbox) and only **USD$9.99** on the Mac App Store if you don't want to build it yourself - so I'm not *entirely* sure why Riccardo Fasoli & Dmitry Lavrov decided to go head-to-head with an open source and cheap app, but here we are.
+
+However, I'm not getting at least 20 emails a day about vibe-coded apps, so it's nice to be surprised by a product that has an AMAZING launch video, great looking website, and built by someone who knows more than I will ever know about colour science.
+
+Crazy times!
+
+So whilst I would **personally** recommend you try [Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) - I also suggest you try [Kredi Gyro](https://kredi-lab.com/gyro/) as well - because the world still needs geniuses like Dmitry employed to come up with original ideas and techniques.
+
+In other news... **Jumper** has just had a **BIG** update!
+
+**Jumper v2026.12.08 (Build 3749)** contains:
+
+**🥳 New Features:**
+- **Remote view:** send a link, and a producer, director or client can use your Jumper from any browser or phone, without installing Jumper or having the footage. They can search, pick favorite shots into tag collections, comment and color-mark clips, and download subclips.
+- **Group by clip:** see a visual search's results clip by clip, best clip first, instead of scattered through the list. Thanks to @Toni_Melis!
+- **Hide people:** tidy up a Face Collection by hiding extras and background faces without deleting them. Thanks @Bryan Fugal!
+- **Mapped mounts:** Mac and Windows computers sharing an Analysis folder can open each other's results. Thanks @BoxMan_Actual!
+- **Tags:** add all of a tag's clips to your timeline in one click.
+- **Lifetime licenses:** Jumper warns you before an update your license doesn't cover, and you can renew right in Jumper.
+- **Final Cut Pro:** AI agents can now read your Final Cut Pro 13 timeline.
+
+**🔨 Improvements:**
+- Summary Analysis writes clearer overviews and sections, and names people and speakers more reliably.
+- Reference photos name people more reliably, and Jumper tells you who it couldn't name and why.
+- **Avid:** speakers in Op Atom files can now be named from the faces on screen, and Summary Analysis combines the Op Atom files of a Master Clip into one summary. Thanks for reporting @Ben B!
+- Teammates' tag comments show up within seconds.
+- Cancelling a face analysis no longer throws away the faces it already found.
+
+**🐞 Bug Fixes:**
+- **Final Cut Pro:** drop-frame clips (e.g. 29.97 DJI, Sony, Canon) now land on the right frame.
+- Fixed Summary Analysis failing or crashing Jumper on very long transcripts, such as song lyrics.
+- Fixed a Mac crash on launch caused by a media file that couldn't be read. Thanks for reporting Simon Kofkin-Hansen!
+- Fixed issues with shared Analysis folders on NAS and SMB shares.
+- Fixed an issue where Jumper could leave some UI buttons unresponsive after a license was first activated.
+- Plus many other small improvements and bug fixes!
+
+Now this is a BIG update, and an exciting one for me!
+
+Back on **29th April 2025**, I wrote on the Jumper Discord:
+
+> Curious… if you could create a magic/share link in Jumper Standalone and send it to someone so they could open the exact same Jumper user interface in their web browser - would that be of interest? Instead of “Reveal in Finder”, you’d have a “Download” button. There wouldn’t be any cloud uploads - your local Jumper machine would essentially act as a server. It wouldn’t be like Frame.io for example, were you could “play” the clip - it would be the same 1fps search results you currently see in Jumper for FCP/Premiere/Avid/Resolve. We could add some buttons to flag/tag/favourite search results, so remote users can make selects. Thoughts? Ideas? Concerns?
+>
+> Well, technically all the Jumper Engine (ie JumperHelper.app) does is act as a local web server anyway for the current user interface for Jumper Standalone so even today if you had a VPN, and set things up correctly you could access the Jumper UI remotely. But yes, the idea would be that we would use Google Cloud Platform and CloudFlare to host the web interface (same as our existing Accounts website), then just create a secure connection between the web interface and the Jumper Engine on your local machine, to pass all the metadata and thumbnails across. Basically we just transmit a big blob of JSON data, back and forth and away we go.
+
+Then on **3rd May 2025** I wrote:
+
+> Ok… so here’s my grand plan - curious to hear your feedback!
+>
+> We have Jumper for Final Cut Pro, Jumper for Avid Media Composer, Jumper for DaVinci Resolve and Jumper for Adobe Premiere Pro. These are our existing products with a more expensive Pro tier.
+>
+> We will also have Jumper Standalone - which should come free with any of the above NLE products, but you should also be able to buy it as standalone. There will also be Jumper Standalone Pro (more on this shortly…).
+>
+> From a practical perspective - this is all just the one Mac DMG - just like the current beta which has all four NLEs and Standalone built in.
+>
+> The new feature will be “Remote Users”. This should be a Pro only feature. So by owning Jumper Pro (NLE or Standalone) you get access to “Remote Users”.
+>
+> We add a new product on the website and Accounts page to sell “Remote Users”. You can buy as many “Remote Users” as you need.
+>
+> Now, when using Jumper Pro (NLE or Standalone) - you get a new button enabled in the Media Panel - a share icon. When you click on it, you get a list of emails and ability to add a new email. This will share the CURRENT Media Panel contents - ie the media panel state is frozen in time.
+>
+> So let’s say I’m the editor. I have a Jumper Pro for FCP license and 5 remote user licenses. I can see all six licenses in my Accounts page.
+>
+> I want to share my Media Page with Max. I simply put in Max’s email and press share.
+>
+> If Max has an existing Jumper Account, we’re good to go, but if we don’t have Max’s email in Jumper’s license system we send Max an email explaining he needs a Jumper account to use “Remote Users”.
+>
+> Once Max signs into the accounts page, he’ll see no existing Jumper licenses - Max has never bought Jumper before, but he will see one “Active Share”.
+>
+> Max clicks on the “Active Share” and this opens a new window, with the Jumper UI (same as the NLE’s and Standalone). The Media Table is populated with the data that was saved when the share was created - ie it’s frozen in time.
+>
+> The Frontend Jumper UI is actually passed along from Chris’s Mac - ie Chris’s Mac is basically acting as the “server”, and passing both the UI and the Jumper results to Max - no cloud processing or storage,
+>
+> So basically, as far as Max is concerned - it LOOKS like he’s just using our regular Jumper Standalone app, but it’s in the browser, and all the work is actually being done on a Mac somewhere and NOT in the cloud.
+>
+> In terms of licensing, when Max opens that link, we simply checkout one of Chris’s “Remote User” Licenses, and return it when the account has been logged out or inactive for 5mins.
+>
+> So if you want to share 5 share links with 5 different people, you need 5 “Remote User” licenses.
+>
+> Easy!
+>
+> Basically now a “Remote User” can browse through Jumper’s search results in EXACTLY the same way and UI as if they were locally working on the machine using Jumper Standalone.
+>
+> We can then add new buttons to favourite/flag shots, so Max can use Jumper remotely in his browser to search for the shots he wants, and mark them, which Chris can then see.
+>
+> We won’t be “streaming” video - the “Remote User” will work exactly the same as the current Jumper for NLEs, in that we just pass along metadata with the 1fps (or whatever frame rate it is for the ML analysis) thumbnails.
+>
+> Basically we give remote users access to the Jumper UI on another machine.
+>
+> Maybe we could add another Toggle in the Jumper UI next to “search all analysis files” to “only show favourites”, and when ticked in Jumper (NLE or Standalone), we only show favourites - which would have been selected by a “Remote User”.
+>
+> So client uses remote account to make selects, then editor can search Jumper, but only show what the client as selected.
+>
+> We could do “favourite range” and “favourite entire clip” buttons on the Remote User UI.
+>
+> Remote users should also be able to add range and clip comments.
+>
+> Basically, we’ll need to update the Jumper internal database to have a whole bunch of internal metadata fields - both for the entire clip, and clip ranges. We could also pre-populate, and also expose all that metadata in Jumper’s UI, taking it from the NLE.
+>
+> For example, in FCP-land, when you import a clip, we could read ALL the metadata fields for each clip, and insert that into Jumper’s internal database, and allow you to see that metadata in the Jumper UI. Maybe this could be a new search method - ie visuals, speech, metadata - so you can search by metadata, but add some ML intelligence so that, for example, if a BRAW clip contains GPS metadata - you can search for “Melbourne”, and it will find clips that have Melbourne GPS data.
+>
+> Thoughts?
+>
+> It also means you could share multiple share links with different media table contents to the same person. For example, one client (ie an ad agency creative) might have three different jobs from the same editor.
+
+Jump forward to today, and Max & Anton have finally built what I always wanted... a "Remote view". 🥳
+
+I can't WAIT to hear what Jumper users do with it - EXCITING!
+
+You can download and learn more [here](https://getjumper.io/?ref=fcpcafe).
+
+**CommandPost v3.1.4 (Build 8189)** also shipped to our TestFlight users:
+
+**🎉 New Features**
+- Added **Multi-Display ProRes Screen Recording & 5-Angle Final Cut Pro Multicam** to record left and right 5K displays (plus optional bottom-right webcam picture-in-picture) alongside webcam video and Sound Devices MixPre audio to ProRes, then build a DTD-valid five-angle Final Cut Pro multicam timeline directly in a new or existing library.
+- Added **Universal Pasteboard & Motion Template Relinker** ([#47](https://github.com/CommandPost/CommandPost/issues/47), [#3049](https://github.com/CommandPost/CommandPost/issues/3049), [#2785](https://github.com/CommandPost/CommandPost/issues/2785)) to convert copied Final Cut Pro items for Apple Motion and Apple Motion `OZPasteListType` back to Final Cut Pro, convert Final Cut Pro clips and keyframes for Adobe Premiere Pro and After Effects, inspect active pasteboard formats and relink missing Motion Templates directly on the pasteboard.
+- Added **Copy Table Under Pointer** ([#2448](https://github.com/CommandPost/CommandPost/issues/2448)) to copy any table or outline beneath the mouse cursor as TSV or RFC 4180 CSV via CommandPost Helper.
+- Added **Edit Clip in Adobe Audition** ([#1891](https://github.com/CommandPost/CommandPost/issues/1891)) to resolve a selected Final Cut Pro timeline or browser clip's media file and open it directly in Adobe Audition.
+- Added a **Scan For Motion Templates** button in Settings and an assignable `fcp.content.rescan` action so newly installed templates and presets can be rescanned on demand ([#3618](https://github.com/CommandPost/CommandPost/issues/3618)). Thanks TechMixr!
+- Published all seven matching signed and notarised companion installers on the [3.1.4-build-8189 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8189): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Helper-3.1.4-8189.dmg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Resolve-3.1.4-8189.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Premiere-3.1.4-8189.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Avid-3.1.4-8189.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-StreamDeck-Plugin-3.1.4-8189.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Logitech-Plugin-3.1.4-8189.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Raycast-Plugin-3.1.4-8189.pkg).
+
+**🔨 Improvements**
+- Sped up **Blackmagic Micro Color Panel** and **Tangent Ripple** colour wheel updates when no clip is selected (playhead target) via an anchored playhead fast path, and raised Tangent Ripple outer trackball normal sensitivity to match Midtones and Micro Color Panel ([#3617](https://github.com/CommandPost/CommandPost/issues/3617)). Thanks Iain Anderson!
+
+**🐞 Bug Fixes**
+- Fixed saved `.effectsPreset` items failing as unavailable in Final Cut Pro, traversed non-localised and symlinked Motion Template directories safely and improved preset category resolution ([#3618](https://github.com/CommandPost/CommandPost/issues/3618)). Thanks TechMixr!
+- Fixed inline **Automation** step and numeric parameter edits being lost on navigation or duplication by automatically debouncing and flushing live edits and adding `Cmd+S` save without affecting modal binding sheets ([#3619](https://github.com/CommandPost/CommandPost/issues/3619)). Thanks TechMixr!
+
+Alas, we're still waiting on Apple to approve or reject the Mac App. 🫠
+
+![](/static/still-waiting.png)
+
+However, the next build for **CommandPost v3** is going to be BIG! Hopefully I'll be able to share more tomorrow!
+
+In other news...
+
+[**Worx4 X 1.3.13**](https://apps.apple.com/au/app/worx4-x/id1195903030) now reads **FCPXML v1.15** and fixes a crash when opening RED `.R3D` media. If you're trimming a project down to just the media it uses before an archive or handoff, you can now give Worx4 X a v1.15 export without going back to Final Cut to export an older XML version.
+
+If you've ever cut an explainer to a scratch voice-over, [Reckon’s Speech & Sound Effects](https://fxfactory.com/news/reckon-speech-sound-effects-finalcutpro/) has a neat trick: put the script in a title on your Final Cut timeline, audition a few takes, then drag the one you want back into the edit. It can generate short stereo sound effects from a description, too. There are local models that run offline after download, and online models are optional.
+
+Also new on FxFactory is [Flowchart for Final Cut Pro](https://fxfactory.com/news/flowchart-finalcutpro/). It gives you animated connectors, labels, icons and media placeholders to build a process diagram in the edit. Handy when a training video needs to show which step leads where without a detour into Motion.
+
+And for something a bit weirder, [Visions](https://fxfactory.com/news/visions-finalcutpro-motion-davinciresolve/) from Herbistry works with the textures and movement already in your footage. Think walls that seem to breathe and motion trails for a stylised POV shot. It's available for Final Cut Pro, Motion and DaVinci Resolve.
+
+That's all for today. Thanks team! 👋
+
+[!button text="Discuss this news item" variant="info"](news/20261209/#discuss-this-page)
+
+---
+
+!!!tip Sponsored
+**Jump to the best parts of editing.**\
+A powerful machine learning search engine for your footage.\
+**_No clouds. No uploads. All on device._**\
+Read the origin story on [FCP Cafe](/news/20241106/) or [download a free trial](https://getjumper.io/?ref=fcpcafe)!
+!!!
+
+---
+
 ### [7th December 2026](/news/20261207)
 
 Happy Monday! 👋
@@ -110,10 +358,9 @@ That's it for today. Chat later! 👋
 ---
 
 !!!tip Sponsored
-**Jump to the best parts of editing.**\
-A powerful machine learning search engine for your footage.\
-**_No clouds. No uploads. All on device._**\
-Read the origin story on [FCP Cafe](/news/20241106/) or [download a free trial](https://getjumper.io/?ref=fcpcafe)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -208,9 +455,8 @@ Enjoy your Sunday! 👋
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -266,8 +512,8 @@ That's it for today. Thanks team!
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -329,8 +575,8 @@ That's it for today. Chat later!
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -377,8 +623,8 @@ Thanks team!
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -425,8 +671,9 @@ I'm still working on getting CommandPost v3 approved on the Mac App Store - stay
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -498,9 +745,8 @@ That's it for today! Chat later!
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -585,8 +831,8 @@ Thanks team! Have a great weekend!
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -755,8 +1001,8 @@ Thanks team! Chat again soon!
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -910,8 +1156,8 @@ That's it for today - hopefully I'll have some more CommandPost news tomorrow! T
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -978,8 +1224,9 @@ That's is for today. Enjoy the rest of your weekend!
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -1238,9 +1485,8 @@ Have a great weekend! 👋
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -1342,8 +1588,8 @@ That's it for today. Chat later! 👋
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -2383,8 +2629,8 @@ Onwards & Upwards!
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -2474,8 +2720,8 @@ Chat again tomorrow! 👋
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -2521,8 +2767,9 @@ I'm off to Sydney today for a fast-turnaround edit. Chat later this week!
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -2556,9 +2803,8 @@ Thanks team!
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -2631,8 +2877,8 @@ That's it for today. Chat later! 👋
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -2702,8 +2948,8 @@ Onwards & Upwards!
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -2910,8 +3156,8 @@ That's it for today! Tomorrow I'll be posting stories from Apple's Immersive Eve
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -3032,8 +3278,9 @@ Chat again tomorrow! Thanks team!
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -3180,9 +3427,8 @@ Onwards & Upwards!
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -3572,8 +3818,8 @@ Onwards & Upwards! Thanks team!
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -3622,8 +3868,8 @@ You can learn more on the [Automatic Duck website](https://automaticduck.com/wat
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -3710,8 +3956,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -3944,8 +4190,9 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -4119,9 +4366,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -4351,8 +4597,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -4417,8 +4663,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -4464,8 +4710,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -4521,8 +4767,9 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -4646,9 +4893,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -4824,8 +5070,8 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -5115,8 +5361,8 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -5233,8 +5479,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -5322,8 +5568,9 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -5422,9 +5669,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -5648,8 +5894,8 @@ You can download and learn more on the [SpliceKit Website](https://splicekit.fcp
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -5846,8 +6092,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -6092,8 +6338,8 @@ You can download and learn more on the [Jumper website](https://getjumper.io).
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -6251,8 +6497,9 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -6339,9 +6586,8 @@ You can download and learn more on the [SpliceKit Website](https://splicekit.fcp
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -6514,8 +6760,8 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -6645,8 +6891,8 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -6798,8 +7044,8 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -6975,8 +7221,9 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -7134,9 +7381,8 @@ You can learn more and download from the [Mac App Store](https://apps.apple.com/
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -7567,414 +7813,6 @@ You can learn more on the [Production's Best Friend website](https://www.intelli
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
-!!!
-
----
-
-### [12th April 2026](/news/20260412)
-
-Happy Sunday! 👋
-
-First up... this is a fun read... [We Found a Ticking Time Bomb in macOS TCP Networking - It Detonates After Exactly 49 Days](https://photon.codes/blog/we-found-a-ticking-time-bomb-in-macos-tcp-networking).
-
-**BRAW Toolbox v2.1.0** is out now! 🥳
-
-It contains the following changes:
-
-**🔨 Improvements:**
-- Blackmagic URSA Cine Immersive clips now import as `16320x7200` side-by-side clips into Final Cut Pro. We apply the BRAW Toolbox effect to a `16320x7200 TIFF` (as opposed to a Motion Generator) to workaround some bugs/limitations in Final Cut Pro's Spatial/Stereo 3D workflow. HUGE thank you to Iain Anderson for all his testing and support!
-
-**🐞 Bug Fix:**
-- Fixed a major regression/bug in BRAW Toolbox v2.0.0 where scaling a BRAW Toolbox clip broke the image quality due to caching. HUGE thank you to Nuno Meneses, Matt, camilledelbos and everyone else in the FCP Cafe Community for all your bug reports, support and patience!
-
-Even I'm pretty blown away that BRAW Toolbox now supports massive `16320x7200` BRAW files! 🤯
-
-![](/static/braw-toolbox-immersive-2-1-0.png)
-
-Even on my 2021 16-inch MacBook Pro (M1 Max, 64GB RAM, 8TB SSD), the playback performance is pretty impressive!
-
-If you want to play around, you can download a bunch of Immersive BRAW clips from the [Blackmagic website](https://www.blackmagicdesign.com/products/blackmagicursacineimmersive/gallery).
-
-I don't actually own or have access to a Vision Pro personally, so I'm super interested and excited to see what people do with this!
-
-However, this is only the start of our Immersive journey.
-
-I'm currently working on adding a Final Cut Pro **Share Destination** so that you can export your Immersive timeline directly to a Vision Pro friendly format.
-
-I'm also working on adding an **AV Output** so that you can live stream your Immersive timeline directly to the Vision Pro.
-
-For those that don't really care about Immersive, I'm also working on bringing Gyroflow directly into BRAW Toolbox, so that you don't need to Gyroflow Toolbox for BRAW clips.
-
-I've also been working on a **Blackmagic RAW Media Extension**, so that we can bring native BRAW to every Mac application.
-
-![](/static/braw-media-extension.png)
-
-However, Media Extensions are HARD - really HARD - even in a world of large language models - and even if I get it working in a stable condition, due to the limitations of the Media Extensions API, I'm not entirely sure it will be better than what BRAW Toolbox already does.
-
-Media Extensions in Final Cut Pro are also pretty limited - so already, BRAW Toolbox can already do things that a Media Extension can never do in Final Cut Pro - such as key-framing RAW parameters.
-
-The main challenge is that the BRAW SDK expects you to feed in a path to the BRAW file, and you get frames out of it, whereas the Media Extension SDK expects you to pass in individual frames.
-
-Media Extensions are completely sandboxed, so the decoder has ZERO access to the filesystem. This brings with it lots of fun technical challenges.
-
-We've been tinkering with Media Extensions for a few years now though - so it's entirely likely that Apple & Blackmagic will beat us to the chase - maybe even at NAB - we'll see.
-
-HUGE THANK YOU to the amazing [Anton Marini](https://github.com/vade) for all his on-going ideas, help and support with BRAW Toolbox.
-
-You can download and learn more on the [BRAW Toolbox website](https://brawtoolbox.fcp.cafe).
-
-[!button text="Discuss this news item" variant="info"](news/20260412/#discuss-this-page)
-
----
-
-!!!tip Sponsored
 Gyroscope Stabilisation in Final Cut Pro.<br />
 [Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
-!!!
-
----
-
-### [10th April 2026](/news/20260410)
-
-It's **Apple Creative Studio** release day! 🥳
-
-![](/static/apple-creator-studio-updates.png)
-
-There's new updates across the board:
-
-- [Compressor Creator Studio v5.2](https://support.apple.com/en-us/102745)
-- [Compressor v5.2](https://support.apple.com/en-us/102745)
-- [Final Cut Camera v2.2](https://support.apple.com/en-us/120849)
-- [Final Cut Pro Creator Studio v12.2](https://support.apple.com/en-us/102825)
-- [Final Cut Pro for iPad 3.2](https://support.apple.com/en-us/102731)
-- [Final Cut Pro v12.2](https://support.apple.com/en-us/102825)
-- [Keynote Creator Studio v15.2](https://support.apple.com/en-au/guide/keynote/tan700f60676/mac)
-- [Logic Pro Creator Studio v12.2](https://support.apple.com/en-us/109503)
-- [Logic Pro v12.2](https://support.apple.com/en-us/109503)
-- [MainStage Creator Studio v4.2](https://support.apple.com/en-us/101568)
-- [MainStage v4.2](https://support.apple.com/en-us/101568)
-- [Motion Creator Studio v6.2](https://support.apple.com/en-us/102746)
-- [Motion v6.2](https://support.apple.com/en-us/102746)
-- [Numbers Creator Studio v15.2](https://support.apple.com/en-au/guide/numbers/tan700f60676/mac)
-- [Pages Creator Studio v15.2](https://support.apple.com/en-au/guide/pages/tan700f60676/mac)
-- [Pixelmator Pro Creator Studio v4.2](https://support.apple.com/en-us/126257)
-- [Pixelmator Pro v3.8](https://support.apple.com/en-us/126257)
-
-It seems that Apple Creator Studio's model is to release updates for everything all at once... well, most of the time at least.
-
-So the big question... given that Final Cut Pro skipped `v12.1`, what's in `v12.2`?
-
-Sadly... not a lot:
-
-- Learn to edit with speed and precision in the Magnetic Timeline with an all-new video tutorial.
-- Reduces startup time when opening Final Cut Pro with many Audio Units installed.
-- Fixes an issue that sometimes caused Final Cut Pro to quit when adjusting zoom levels in the timeline with Beat Detection enabled.
-
-...so basically a minor bug fix update. 🫠
-
-However, **Final Cut Pro for iPad v3.2** includes the following enhancements:
-
-- Learn to edit with speed and precision in the Magnetic Timeline with an all-new video tutorial.
-
-**Improvements and bug fixes:**
-- Fixes an issue that caused the app to close unexpectedly when splitting a clip using a connected keyboard or Apple Pencil.
-- Addresses an issue that prevented onscreen controls for certain effects from being selected after adding keyframes.
-- Resolves an issue that sometimes caused undo to stop working after moving a keyframe.
-- Fixes an issue that caused the Projects screen to shift upward unexpectedly when opening a new or existing project.
-- Addresses an issue that sometimes caused the timeline preview in the Projects screen to appear cropped during playback.
-- Resolves an issue that sometimes caused the app to close unexpectedly when dragging a built-in soundtrack to the timeline.
-- Fixes an issue that sometimes caused Transcript Search results to not appear if a project was exported during media analysis.
-- Includes stability and performance improvements.
-
-...so basically a slightly bigger bug fix update. 🫠
-
-Compared with **Logic Pro v12.2**:
-
-**New features and enhancements:**
-- Reinstall legacy content missing in the initial release of Logic Pro 12 with the Logic Pro Legacy Patches, Logic Pro Legacy Instruments, and Logic Pro Legacy Loops sound packs. Learn how to install legacy content
-- Logic Pro can now export Spatial Audio projects as encoded Dolby Digital Plus with Dolby Atmos and Dolby AC-4 L4 mp4 files.
-
-**Stability and reliability:**
-- Resolves an issue where clicking on the Program slot on an External MIDI channel in the Mixer could cause Logic to quit unexpectedly.
-- Resolves an issue where Logic could quit unexpectedly when zooming in on Intel or systems running in Rosetta mode.
-- Resolves an issue where Logic would quit unexpectedly when Control-clicking a region in a take folder.
-- Autosave now recalls changed plug-in settings made before the last manual save operation.
-- Resolves an issue where audio regions in some existing projects could be missing when opened in Logic Pro 12 and later.
-- SysEx faders unpacked from Macros no longer lose their data, and cause Logic to quit unexpectedly if they are subsequently edited.
-- Resolves an issue where zooming in an empty space in the Tracks area by dragging with modifier keys would cause Logic Pro to quit unexpectedly on Intel Macs, or in Rosetta mode.
-- Resolves an issue where Logic Pro could quit unexpectedly when setting the number of steps in a Pattern Region.
-- Fixes an issue where Logic Pro could quit unexpectedly when opening the Audio Track editor from a Take that has Flex Pitch enabled.
-- Resolves an issue where Logic Pro could hang when launching in Rosetta mode.
-
-**Performance:**
-- Export entries under the Files menu are now reliably available the first time Logic Pro is launched after a restart.
-
-**Chords and Chord Track:**
-- Resolves an issue where running "Analyze Chords" on a region a second time could add the chords to the Chord Track.
-- When Apply Region Chords to Chord Track is applied to an empty region, the Chord track now shows a root note value of No Chord, as expected.
-- When Apply Region Chords to Chord Track is applied to two selected regions, both regions now contribute to the Chord Track, as expected.
-
-**Apple Loops:**
-- Apple loops can now be dragged and dropped into the Loops Browser.
-- Fixes an issue where the Loops Browser could appear to be empty after importing several loops in column view.
-
-**Plug-ins:**
-- Notes generated by the Ultrabeat sequencer now sound properly when Voice Mute is active.
-- Resolves an issue where using the Modulator MIDI plug-in to modulate the ES1 octave paramater could lead to loud clicks.
-
-**Flex:**
-- It is now possible to edit Flex Pitch notes in a Take folder the first time the folder is opened.
-- Changes to the positions of Flex markers in Takes are now shown in the Audio Track Editor.
-
-**Session Players:**
-- Fixes an issue where the Sequenced Bass Session Player could unexpectedly play notes in the wrong key.
-- The Session Player character picker now reliably opens when clicked.
-
-**Drummer and Drum Kit Designer:**
-- Crash Cymbal Stops now work correctly in multi-channel instances of Drum Kit Designer.
-
-**Spatial Audio:**
-- Binaural rendering settings for Apple headphones saved in a Spatial Audio project are now recalled correctly when the project is re-opened.
-
-**Mastering Assistant:**
-- Transparent mode in Mastering Assistant now works in projects set to a sample rate of 192 kHz.
-
-**Live Loops:**
-- The region name in the Region Parameter box updates correctly when selecting different takes in a Live loops cell.
-
-**Step Sequencer:**
-- Step Sequencer Patterns with more than 16 steps now save correctly.
-
-**Takes and comping:**
-- The view in an open Takes folder containing a large number of Takes no longer jumps to the top take when vertically zooming.
-
-**MIDI:**
-- Resolves an issue where sending certain MIDI CC messages could prevent some MIDI notes from sounding.
-
-**Editing:**
-- Fixes an issue where performing a region edit could unexpectedly activate the Clip Length region setting as a default.
-- The Audio Track editor now updates to show currently selected region as expected.
-- Snap to Scale in MIDI editors now works correctly.
-- SysEx manufacturer IDs are now correctly displayed in the Event List.
-- Resolves an issue where pasting MIDI events to the left of a region that has been shortened to exclude MIDI events on the right could unexpectedly lengthen the region.
-- Pasting MIDI events to before the left border of a selected region now extends the border to the left as expected.
-- "No overlap" now works reliably when dragging audio files on top of existing audio in a track.
-- Resolves an issue where dragging notes downward in the Piano Roll could cause them to scroll out of view.
-- Dragging a note upward beyond the currently visible area in the Piano Roll now works correctly.
-
-**Control surfaces and MIDI controllers:**
-- Control surfaces can now be used to control Mixer channels that are not assigned to a track in the Main window.
-- Instances of Channel EQ in the first insert slot on a channel now open properly when a Presonus FaderPort 2 control surface is connected.
-- Resolves an issue where a connected control surface fader could unexpectedly shift from a specific channel to the master channel
-- Resolves various issues using Korg Keystage as a MIDI controller with Logic Pro.
-
-**General:**
-- The links to the Logic Pro Effects and Logic Pro Instruments user guides in the Help menu now work as expected.
-- Changing the order of Global tracks is now possible.
-- It's now possible to quit Logic Pro when the Sound Pack details sheet is open.
-- Audio files copied from the Finder now correctly paste into the Tracks area.
-- Fixes an issue where Revert to Defaults in the Track header could increase its width.
-- The secondary time ruler now displays as expected after Copy Section Between Locators is performed.
-- Sorting regions in the Project Audio window now works as expected.
-
-It's kinda mind-blowing that the Logic Pro team can achieve so much, compared to the Final Cut Pro team who's had LONGER to work on an update - and yet, they can only get a few bug fixes across the line.
-
-It's kinda sad, but also exciting that [SpliceKit](https://splicekit.fcp.cafe) seems to be adding new features to Final Cut Pro faster than Apple.
-
-**Pixelmator Pro v4.2** seems like a substantial update:
-
-- Enjoy full support for compressed RAW images from Sony Alpha ILCE-7M5, FUJIFILM GFX 100S II, and FUJIFILM GFX 100RF cameras.
-- Work with High Efficiency (HE) and High Efficiency Star (HE*) RAW images from Nikon Z5II and Nikon Z50II cameras.
-- RAW images from Panasonic LUMIX DC-S1RM2 cameras captured in High Resolution mode are now also supported.
-- Discover the updated template and mockup categories, including App Screenshot, Bento Grid, and Devices, now featuring new iPhone 17 mockups.
-- Open and edit RAW images from Panasonic LUMIX DC-S1RM2 cameras captured in High Resolution mode.
-- Easily change layer opacity using number keys 1 through 9 in all supported tools.
-- Cycle through layer blend modes using the Shift-Plus and Shift-Minus keyboard shortcuts in all supported tools.
-
-**Motion v6.2** only gets:
-
-- This update includes stability improvements and bug fixes.
-
-But it could be worse... **Compressor v5.2** just seems to REMOVE things. 😭
-
-- Removes H.264 for Blu-ray encoding support.
-- Removes support for encoding H.264 interlaced video.
-- Removes support for Dolby Digital.
-- Removes support for encoding to AVC-Intra on Apple silicon.
-
-**Final Cut Camera v2.2** has the following changes:
-
-- Fixes an issue that prevented format settings from being preserved across sessions.
-- Addresses an issue that caused thumbnails to refresh unexpectedly in the media browser when selecting all media.
-- Includes stability and performance improvements.
-
-As of today, **FxPlug SDK v4.3.4** and **Workflow Extensions SDK v1.0.3** are still the latest and haven't been updated.
-
-**FCPXML v1.14** is still the latest and greatest.
-
-Some what's actually changed between Final Cut Pro versions?
-
-Final Cut Pro v12.2.0 is not primarily an editing-features release — the timeline, effects, color, transitions, captions, and FCPXML format are all structurally unchanged.
-
-What is new is infrastructure for Apple to engage and retain users: remote push notifications via `NotificationKit`, a pre-permission warming sheet, an **Introducing Allie Sherlock** demo-project onboarding flow, a magnetic-timeline tutorial launcher, a subscription-aware feature-flag system, and a new `AppleMediaServicesKit` account hub.
-
-On the housekeeping side, Blu-ray H.264 and Dolby Digital encoders are gone, Canon RAW and AVC-Intra codecs have been reorganized (with AVC-Intra explicitly isolated as "x86-only"), the launch sequence was refactored to accommodate onboarding, and the Audio Units "Validating" phase was renamed to "Scanning".
-
-For those geeky developers out there...
-
-**New classes in the main FCP binary:**
-- `PEPushNotificationHandler` / `PEPushNotificationHandler.m`
-- `PEPushNotificationTokenManager`
-- `PENotificationAuthorizationProvider`
-- `FFPushNotificationsTokenData`
-
-**New notification handlers in Flexo:**
-- `FFNotificationAuthorizationManager`, `FFDefaultNotificationAuthorizationProvider`, `FFNotificationHandling` protocol
-- `FFCaptionsNotificationHandler`, `FFShareNotificationHandler`, `FFRADNotificationHandler`
-
-**Observable behaviour:**
-- Registers with APNS via `registerForRemoteNotificationTypes:`
-- POSTs the APNS token as JSON to `https://notification-kit.apple.com` (mac-prod environment)
-- Debug log prefix: `[PushNotifications] Registering with NotificationKit`, `Registration successful`, `Token has changed`
-- Endpoint path: `/apns/v2/device/com.apple.FinalCutApp`
-
-**New "Warming Sheet" UI** — a pre-permission prompt shown before the system TCC dialog:
-- `PENotificationWarmingSheetAndTCCWindowController` + new XIB `Base.lproj/PENotificationWarmingSheet.nib`
-- New localizations (de/es/fr/ja/ko/zh_CN) with buttons "Continue" / "Not Now" / "Later"
-- Persistent dismissal tracking: `PENotificationWarmingSheetDismissalCount`, `PENotificationWarmingSheetLastDismissalDate` — throttles re-prompting via `shouldShowWarmingSheetForLastDismissalDate:dismissalCount:isNotificationTriggered:now:cooldownInterval:`
-
-**Major New Feature: Demo Project / Engagement Onboarding:**
-
-`ProOnboardingFlowModelOne` framework grew by **+177 KB** — the biggest relative growth of any framework.
-
-**New Swift classes** (`ProOnboardingFlowModelOne`):
-- `DemoProjectDownloadHelper` (Final_Cut_Pro namespace)
-- `EngagementSheetCoordinator`, `EngagementSheetPresenter`, `EngagementSheetSource` + factories
-- `DownloadDemoView`, `LoopingVideoPlayerView` (looping AVPlayer for demo trailers)
-- `AppKitWindowDetector`, `WindowDetecting`
-
-**New string table** `DemoProject.strings` in 9 languages:
-```
-"Onboarding.SampleProject.title"  = "Start Editing with a Demo Project"
-"Onboarding.SampleProject.project" = "Introducing Allie Sherlock"
-"Onboarding.SampleProject.DownloadButton.title" = "Download"
-"Onboarding.SampleProject.NotNowButton.title" = "Not Now"
-```
-
-New user-defaults key: `com.apple.videoApps.POFDisplayEngagementSheetOnAppActivation`.
-
-**New: Magnetic Timeline Tutorial Entry Point**
-
-- New selector `showMagneticTimelineTutorial:`
-- New URL key `PEMagneticTimelineTutorialURL`
-
-**Subscription Feature Refactor (`ProCore`)**
-
-- **Removed:** `PCAppFeature`, `registerFeatureDefaults`, `shouldDelayLibraryUpdate`, `PCDelayLibraryUpdateKey`
-- **Added:** `PCSubscriptionFeature` (with `shouldEnable` property)
-
-Feature flags are being moved from generic app features onto subscription-aware equivalents, consistent with FCP's move toward the Creator Studio / iPad subscription model.
-
-**AppleMediaServicesKit Subscription/Account Hub (+303 KB)**
-
-- New resource: `Frameworks/AppleMediaServicesKit.framework/Versions/A/Resources/amsuikit-account-hub.jetpack`
-- New classes: `AMSCB2PBagProtocol`, `AMSCB2PHARLifecycleObserver`, `BagBridgeAdapter`
-- Removed: `AMSCore`
-
-**Launch Flow Refactor (`PEAppController.m`)**
-
-Old launch sequence (removed):
-- `applicationContinueDidFinishLaunching:`, `applicationContinueDidFinishLaunching2:`
-- `ensureEffectsRegistered`
-
-New launch sequence (added):
-- `dismissSplashAndContinueLaunch:`
-- `ensureEffectsRegisteredAndContinueLaunching:`, `ensureEffectsRegisteredWithCompletionHandler:`
-- `mainWindowIsReady`, `splashStartTime` tracking, `runOnboardingFlow:`
-
-Launch is now split into phases so the onboarding/demo-project flow can run before effect registration completes.
-
-**User-Facing String Changes:**
-
-**Audio Units scan wording changed:**
-- `FFAudioUnitValidating` "Validating Audio Units…" is now `FFAudioUnitScanning` "Scanning Audio Units (finalized %1$ld of %2$ld)"
-
-**Removed strings:**
-- `FFMIOIngesUserNotificationActionButtonTitle`
-- `FFTranscoderUNShareDetailsButton`, `FFTranscoderUNShareShowButton`, `FFTranscoderUNShareVisitButton` (old Share-completion notification buttons — replaced by the new handler architecture)
-- `PERestoringWindowLayout`
-
-**Legal copy tweak:** the analytics-identifier reset description in `en.lproj/Localizable.strings` now mentions iCloud Passwords & Keychain sync.
-
-**Plugin / Codec Reorganization:**
-
-**Deleted entirely:**
-- `PlugIns/BluRayH264Encoder.appex/` — Blu-ray H.264 encoder removed
-- `PlugIns/DolbyDigitalEncoder.appex/` — Dolby Digital encoder removed
-- `PlugIns/Codecs/AppleAVCLGCodecEmbedded.bundle/Contents/Frameworks/mc_enc_avc.framework/` — MainConcept AVC encoder stripped from the LG codec bundle
-
-**Moved to new subfolder `PlugIns/Codecs-x86-only/`:**
-- `AppleAVCIntraEncoder.bundle` (confirmed still x86_64-only Mach-O — being segregated, likely in prep for dropping Intel support)
-
-**Reorganized into subfolders:**
-- `PlugIns/Codecs/AppleCanonRAWDecoder.bundle` → `PlugIns/Codecs/CanonRAW/AppleCanonRAWDecoder.bundle`
-- `PlugIns/FormatReaders/AppleCanonRAWImport.bundle` → `PlugIns/FormatReaders/CanonRAW/AppleCanonRAWImport.bundle`
-
-**Framework Binary Size Deltas:**
-
-**Grew (new functionality):**
-
-| Framework | Δ bytes |
-|---|---|
-| AppleMediaServicesKit | +303,584 |
-| ProOnboardingFlowModelOne | +177,184 |
-| Interchange | +65,584 |
-| AppAnalytics | +42,288 |
-| ProMedia | +17,552 |
-| PMLCloudContent | +14,176 |
-| ProGL | +13,648 |
-| MXFExportSDK | +11,152 |
-
-**Shrunk (optimization / code removal):**
-
-| Framework | Δ bytes |
-|---|---|
-| Flexo | **−266,592** |
-| CloudContent | −138,672 |
-| Ozone | −93,184 |
-| Lithium | −73,056 |
-| MusicUnderstandingEmbedded | −43,168 |
-| TimelineKit | −42,768 |
-| ProCore | −30,496 |
-| TextFramework | −28,560 |
-
-The across-the-board shrinkage of every Pro* framework (except `ProMedia`/`PMLCloudContent`) suggests a full compiler/toolchain rebuild with the macOS 26.4 SDK, plus consolidation of the feature-flag/library-update/app-lifecycle code paths into the new subscription model.
-
-So... not really a big update, and no real hints/clues as to what's coming up - but it's always nice to see a bug fix update!
-
-I still expect to see SOMETHING from the Final Cut Pro team at NAB - so we'll see if that actually happens or not.
-
----
-
-**SpliceKit** continues to move forward at rapid speed! 🔥
-
-**SpliceKit v3.1.5** contains the following improvements:
-
-- Improves patcher update detection and rebuild/update flows, fixes bundled Parakeet packaging for updates, and reduces patched-app signing friction by removing unnecessary debug entitlements.
-
-**SpliceKit v3.1.6** contains the following improvements:
-
-- Dual timeline workflow updates, cross-window drag and copy, secondary window controls, and browser sizing/layout fixes.
-
-You can download and learn more on the [SpliceKit Website](https://splicekit.fcp.cafe).
-
-[!button text="Discuss this news item" variant="info"](news/20260410/#discuss-this-page)
-
----
-
-!!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!

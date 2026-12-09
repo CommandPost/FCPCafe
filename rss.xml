@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 01:35:19 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 03:42:37 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 07 Dec 2026 01:35:18 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 03:42:37 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25826,6 +25826,165 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#7th-december-2026</link>
             <guid isPermaLink="false">7th December 2026</guid>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[9th December 2026]]></title>
+            <description><![CDATA[<p>Happy Wednesday! 👋</p>
+<p>Well, sometimes even I get it completely wrong. Let me explain...</p>
+<p>This morning I came across this Facebook post:</p>
+<blockquote>
+<p>Finally gyro stabilization in Final Cut!!!</p>
+</blockquote>
+<p>...with a link to this video:</p>
+<p><a href="https://www.youtube.com/watch?v=ylOd2NkXwL0"><img src="/static/kredi-gyro-youtube.jpg" alt=""></a></p>
+<p>Now, as you can imagine, given that <strong>Gyroflow Toolbox v1.0.0-beta.1</strong> shipped on <strong>21st December 2022</strong>, you can imagine my reaction, haha.</p>
+<p>As Wes Plate put it:</p>
+<blockquote>
+<p>So &quot;Finally&quot; was used incorrectly, intentionally?</p>
+</blockquote>
+<p>Yep, <a href="https://gyroflowtoolbox.fcp.cafe">Gyroflow Toolbox</a> has been bring gyroscope controls to Final Cut Pro for four years, haha.</p>
+<p>Also... Nariman Gafurov also shared this today:</p>
+<blockquote>
+<p>I quickly created a free, lightweight, and simple extension for Final Cut that uses Gyroflow data. Simply copy the desired file from the timeline and paste it into the extension, adjust settings, and click Stabilize. Once the file is ready, transfer it from the extension to the timeline. You must have the free Gyroflow installed for installation and use! I think it's convenient for most tasks! Download and use it. <a href="https://narimangafurov.ru/en/ng-stabilize">https://narimangafurov.ru/en/ng-stabilize</a></p>
+</blockquote>
+<p>...so my first instinct was... &quot;garnsnabbit... vibe-coders have moved on from colour grading tools to gyro data&quot;. Urgh.</p>
+<p>However, at this point, I hadn't actually looked deeply at Kredi Gyro, and I hadn't actually watched the video yet.</p>
+<p>When I finally downloaded and inspected Kredi Gyro, I noticed something REALLY interesting...</p>
+<p><img src="/static/kredi-gyro-01.png" alt=""></p>
+<p>Wait... what? <code>Formal Imaging Ltd</code>? That sounds <em>very</em> familiar.</p>
+<p>Could it be related to <code>Formal Technology Ltd</code>? Ummm...</p>
+<p>And then Riccardo Fasoli confirmed my suspicion...</p>
+<p>Kredi Gyro was coded by... <strong>Dmitry Lavrov</strong>.</p>
+<p><em>Genius</em> Dmitry Lavrov.</p>
+<p><em>Color Finale creator</em> Dmitry Lavrov.</p>
+<p>Dmitry is an industry veteran. He worked at Art Tek - one of the first computer graphics studios in Russia.</p>
+<p>He's worked at Steepler Graphics Group - where he was product specialist for 3D systems from Wavefront, Alias and TDI.</p>
+<p>He's worked at FilmLight and MPC.</p>
+<p>He knows a <strong>LOT</strong> about colour science.</p>
+<p>Inspecting Kredi Gyro - this wasn't some &quot;vibe-coded&quot; app.</p>
+<p>Whilst it uses the same OpenCV fisheye model and GPMF tags as Gyroflow, it doesn't appear to have any of the same code - Dmitri built this from <em>scratch</em>. 🤯</p>
+<p>I'm good virtual friends with the INSANELY talented <a href="https://github.com/AdrianEddy">AdrianEddy</a> - the creator of Gyroflow.</p>
+<p>I honestly reckon he's one of the smartest and hardest working people I know in the entire world. He's a literal genius.</p>
+<p>So the thought of anyone tackling gyroscope metadata without a degree in mathematics or computer science seemed <em>very</em> unlikely.</p>
+<p>However, once I heard Dmitri was behind this one... it all made sense. Dmitri is insanely smart.</p>
+<p>We've also had cat-an-mouse dances before...</p>
+<p>Color Finale Transcoder added transcoding of Blackmagic RAW to Final Cut Pro via a Workflow Extension.</p>
+<p>Then <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox</a> did this natively/directly in Final Cut Pro via FxPlug.</p>
+<p>Color Finale wasn't impressed, haha...</p>
+<p><img src="/static/color-finale-twitter.png" alt=""></p>
+<p>Of course, <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox</a> was on the Mac App Store, so it was approved and notarised by Apple - nothing &quot;illegal&quot; - although definitely some big workarounds.</p>
+<p>In fact, jump forward to 2026, and Apple's even promoting BRAW Toolbox at their Apple Immersive Event, haha.</p>
+<p><img src="/static/dashwood-immersive.jpg" alt=""></p>
+<p>Eventually Color Finale decided to compete with <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox</a> directly and added their own FxPlug - using the same technique as <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox</a>, haha.</p>
+<p>I've been in touch with Dmitri a few times over the years with CommandPost, trying to get Tangent panels playing nicely with CommandPost + Color Finale. He's INSANELY smart - one of the best in the industry.</p>
+<p>So yeah... this wasn't some vibe-coded app, it was something built by someone who knows what he's doing.</p>
+<p>But still... just like Color Finale - it wasn't the first. <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox</a> was first to bring native Blackmagic RAW to Final Cut Pro, and <a href="https://gyroflowtoolbox.fcp.cafe">Gyroflow Toolbox</a> was the first to bring gyroscope data to Final Cut Pro.</p>
+<p>Gyroflow Toolbox is also <a href="https://github.com/latenitefilms/GyroflowToolbox">open source</a> and only <strong>USD$9.99</strong> on the Mac App Store if you don't want to build it yourself - so I'm not <em>entirely</em> sure why Riccardo Fasoli &amp; Dmitry Lavrov decided to go head-to-head with an open source and cheap app, but here we are.</p>
+<p>However, I'm not getting at least 20 emails a day about vibe-coded apps, so it's nice to be surprised by a product that has an AMAZING launch video, great looking website, and built by someone who knows more than I will ever know about colour science.</p>
+<p>Crazy times!</p>
+<p>So whilst I would <strong>personally</strong> recommend you try <a href="https://gyroflowtoolbox.fcp.cafe">Gyroflow Toolbox</a> - I also suggest you try <a href="https://kredi-lab.com/gyro/">Kredi Gyro</a> as well - because the world still needs geniuses like Dmitry employed to come up with original ideas and techniques.</p>
+<p>In other news... <strong>Jumper</strong> has just had a <strong>BIG</strong> update!</p>
+<p><strong>Jumper v2026.12.08 (Build 3749)</strong> contains:</p>
+<p><strong>🥳 New Features:</strong></p>
+<ul>
+<li><strong>Remote view:</strong> send a link, and a producer, director or client can use your Jumper from any browser or phone, without installing Jumper or having the footage. They can search, pick favorite shots into tag collections, comment and color-mark clips, and download subclips.</li>
+<li><strong>Group by clip:</strong> see a visual search's results clip by clip, best clip first, instead of scattered through the list. Thanks to @Toni_Melis!</li>
+<li><strong>Hide people:</strong> tidy up a Face Collection by hiding extras and background faces without deleting them. Thanks @Bryan Fugal!</li>
+<li><strong>Mapped mounts:</strong> Mac and Windows computers sharing an Analysis folder can open each other's results. Thanks @BoxMan_Actual!</li>
+<li><strong>Tags:</strong> add all of a tag's clips to your timeline in one click.</li>
+<li><strong>Lifetime licenses:</strong> Jumper warns you before an update your license doesn't cover, and you can renew right in Jumper.</li>
+<li><strong>Final Cut Pro:</strong> AI agents can now read your Final Cut Pro 13 timeline.</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Summary Analysis writes clearer overviews and sections, and names people and speakers more reliably.</li>
+<li>Reference photos name people more reliably, and Jumper tells you who it couldn't name and why.</li>
+<li><strong>Avid:</strong> speakers in Op Atom files can now be named from the faces on screen, and Summary Analysis combines the Op Atom files of a Master Clip into one summary. Thanks for reporting @Ben B!</li>
+<li>Teammates' tag comments show up within seconds.</li>
+<li>Cancelling a face analysis no longer throws away the faces it already found.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li><strong>Final Cut Pro:</strong> drop-frame clips (e.g. 29.97 DJI, Sony, Canon) now land on the right frame.</li>
+<li>Fixed Summary Analysis failing or crashing Jumper on very long transcripts, such as song lyrics.</li>
+<li>Fixed a Mac crash on launch caused by a media file that couldn't be read. Thanks for reporting Simon Kofkin-Hansen!</li>
+<li>Fixed issues with shared Analysis folders on NAS and SMB shares.</li>
+<li>Fixed an issue where Jumper could leave some UI buttons unresponsive after a license was first activated.</li>
+<li>Plus many other small improvements and bug fixes!</li>
+</ul>
+<p>Now this is a BIG update, and an exciting one for me!</p>
+<p>Back on <strong>29th April 2025</strong>, I wrote on the Jumper Discord:</p>
+<blockquote>
+<p>Curious… if you could create a magic/share link in Jumper Standalone and send it to someone so they could open the exact same Jumper user interface in their web browser - would that be of interest? Instead of “Reveal in Finder”, you’d have a “Download” button. There wouldn’t be any cloud uploads - your local Jumper machine would essentially act as a server. It wouldn’t be like Frame.io for example, were you could “play” the clip - it would be the same 1fps search results you currently see in Jumper for FCP/Premiere/Avid/Resolve. We could add some buttons to flag/tag/favourite search results, so remote users can make selects. Thoughts? Ideas? Concerns?</p>
+<p>Well, technically all the Jumper Engine (ie JumperHelper.app) does is act as a local web server anyway for the current user interface for Jumper Standalone so even today if you had a VPN, and set things up correctly you could access the Jumper UI remotely. But yes, the idea would be that we would use Google Cloud Platform and CloudFlare to host the web interface (same as our existing Accounts website), then just create a secure connection between the web interface and the Jumper Engine on your local machine, to pass all the metadata and thumbnails across. Basically we just transmit a big blob of JSON data, back and forth and away we go.</p>
+</blockquote>
+<p>Then on <strong>3rd May 2025</strong> I wrote:</p>
+<blockquote>
+<p>Ok… so here’s my grand plan - curious to hear your feedback!</p>
+<p>We have Jumper for Final Cut Pro, Jumper for Avid Media Composer, Jumper for DaVinci Resolve and Jumper for Adobe Premiere Pro. These are our existing products with a more expensive Pro tier.</p>
+<p>We will also have Jumper Standalone - which should come free with any of the above NLE products, but you should also be able to buy it as standalone. There will also be Jumper Standalone Pro (more on this shortly…).</p>
+<p>From a practical perspective - this is all just the one Mac DMG - just like the current beta which has all four NLEs and Standalone built in.</p>
+<p>The new feature will be “Remote Users”. This should be a Pro only feature. So by owning Jumper Pro (NLE or Standalone) you get access to “Remote Users”.</p>
+<p>We add a new product on the website and Accounts page to sell “Remote Users”. You can buy as many “Remote Users” as you need.</p>
+<p>Now, when using Jumper Pro (NLE or Standalone) - you get a new button enabled in the Media Panel - a share icon. When you click on it, you get a list of emails and ability to add a new email. This will share the CURRENT Media Panel contents - ie the media panel state is frozen in time.</p>
+<p>So let’s say I’m the editor. I have a Jumper Pro for FCP license and 5 remote user licenses. I can see all six licenses in my Accounts page.</p>
+<p>I want to share my Media Page with Max. I simply put in Max’s email and press share.</p>
+<p>If Max has an existing Jumper Account, we’re good to go, but if we don’t have Max’s email in Jumper’s license system we send Max an email explaining he needs a Jumper account to use “Remote Users”.</p>
+<p>Once Max signs into the accounts page, he’ll see no existing Jumper licenses - Max has never bought Jumper before, but he will see one “Active Share”.</p>
+<p>Max clicks on the “Active Share” and this opens a new window, with the Jumper UI (same as the NLE’s and Standalone). The Media Table is populated with the data that was saved when the share was created - ie it’s frozen in time.</p>
+<p>The Frontend Jumper UI is actually passed along from Chris’s Mac - ie Chris’s Mac is basically acting as the “server”, and passing both the UI and the Jumper results to Max - no cloud processing or storage,</p>
+<p>So basically, as far as Max is concerned - it LOOKS like he’s just using our regular Jumper Standalone app, but it’s in the browser, and all the work is actually being done on a Mac somewhere and NOT in the cloud.</p>
+<p>In terms of licensing, when Max opens that link, we simply checkout one of Chris’s “Remote User” Licenses, and return it when the account has been logged out or inactive for 5mins.</p>
+<p>So if you want to share 5 share links with 5 different people, you need 5 “Remote User” licenses.</p>
+<p>Easy!</p>
+<p>Basically now a “Remote User” can browse through Jumper’s search results in EXACTLY the same way and UI as if they were locally working on the machine using Jumper Standalone.</p>
+<p>We can then add new buttons to favourite/flag shots, so Max can use Jumper remotely in his browser to search for the shots he wants, and mark them, which Chris can then see.</p>
+<p>We won’t be “streaming” video - the “Remote User” will work exactly the same as the current Jumper for NLEs, in that we just pass along metadata with the 1fps (or whatever frame rate it is for the ML analysis) thumbnails.</p>
+<p>Basically we give remote users access to the Jumper UI on another machine.</p>
+<p>Maybe we could add another Toggle in the Jumper UI next to “search all analysis files” to “only show favourites”, and when ticked in Jumper (NLE or Standalone), we only show favourites - which would have been selected by a “Remote User”.</p>
+<p>So client uses remote account to make selects, then editor can search Jumper, but only show what the client as selected.</p>
+<p>We could do “favourite range” and “favourite entire clip” buttons on the Remote User UI.</p>
+<p>Remote users should also be able to add range and clip comments.</p>
+<p>Basically, we’ll need to update the Jumper internal database to have a whole bunch of internal metadata fields - both for the entire clip, and clip ranges. We could also pre-populate, and also expose all that metadata in Jumper’s UI, taking it from the NLE.</p>
+<p>For example, in FCP-land, when you import a clip, we could read ALL the metadata fields for each clip, and insert that into Jumper’s internal database, and allow you to see that metadata in the Jumper UI. Maybe this could be a new search method - ie visuals, speech, metadata - so you can search by metadata, but add some ML intelligence so that, for example, if a BRAW clip contains GPS metadata - you can search for “Melbourne”, and it will find clips that have Melbourne GPS data.</p>
+<p>Thoughts?</p>
+<p>It also means you could share multiple share links with different media table contents to the same person. For example, one client (ie an ad agency creative) might have three different jobs from the same editor.</p>
+</blockquote>
+<p>Jump forward to today, and Max &amp; Anton have finally built what I always wanted... a &quot;Remote view&quot;. 🥳</p>
+<p>I can't WAIT to hear what Jumper users do with it - EXCITING!</p>
+<p>You can download and learn more <a href="https://getjumper.io/?ref=fcpcafe">here</a>.</p>
+<p><strong>CommandPost v3.1.4 (Build 8189)</strong> also shipped to our TestFlight users:</p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added <strong>Multi-Display ProRes Screen Recording &amp; 5-Angle Final Cut Pro Multicam</strong> to record left and right 5K displays (plus optional bottom-right webcam picture-in-picture) alongside webcam video and Sound Devices MixPre audio to ProRes, then build a DTD-valid five-angle Final Cut Pro multicam timeline directly in a new or existing library.</li>
+<li>Added <strong>Universal Pasteboard &amp; Motion Template Relinker</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/47">#47</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3049">#3049</a>, <a href="https://github.com/CommandPost/CommandPost/issues/2785">#2785</a>) to convert copied Final Cut Pro items for Apple Motion and Apple Motion <code>OZPasteListType</code> back to Final Cut Pro, convert Final Cut Pro clips and keyframes for Adobe Premiere Pro and After Effects, inspect active pasteboard formats and relink missing Motion Templates directly on the pasteboard.</li>
+<li>Added <strong>Copy Table Under Pointer</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/2448">#2448</a>) to copy any table or outline beneath the mouse cursor as TSV or RFC 4180 CSV via CommandPost Helper.</li>
+<li>Added <strong>Edit Clip in Adobe Audition</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/1891">#1891</a>) to resolve a selected Final Cut Pro timeline or browser clip's media file and open it directly in Adobe Audition.</li>
+<li>Added a <strong>Scan For Motion Templates</strong> button in Settings and an assignable <code>fcp.content.rescan</code> action so newly installed templates and presets can be rescanned on demand (<a href="https://github.com/CommandPost/CommandPost/issues/3618">#3618</a>). Thanks TechMixr!</li>
+<li>Published all seven matching signed and notarised companion installers on the <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8189">3.1.4-build-8189 release</a>: <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Helper-3.1.4-8189.dmg">CommandPost Helper</a>, Apple Motion plug-ins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Resolve-3.1.4-8189.pkg">DaVinci Resolve</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Premiere-3.1.4-8189.pkg">Adobe Premiere Pro</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Avid-3.1.4-8189.pkg">Avid Media Composer</a>, plus External Action Plugins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-StreamDeck-Plugin-3.1.4-8189.pkg">Elgato Stream Deck</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Logitech-Plugin-3.1.4-8189.pkg">Logitech Options+ &amp; Loupedeck 6.x</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Raycast-Plugin-3.1.4-8189.pkg">Raycast</a>.</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Sped up <strong>Blackmagic Micro Color Panel</strong> and <strong>Tangent Ripple</strong> colour wheel updates when no clip is selected (playhead target) via an anchored playhead fast path, and raised Tangent Ripple outer trackball normal sensitivity to match Midtones and Micro Color Panel (<a href="https://github.com/CommandPost/CommandPost/issues/3617">#3617</a>). Thanks Iain Anderson!</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed saved <code>.effectsPreset</code> items failing as unavailable in Final Cut Pro, traversed non-localised and symlinked Motion Template directories safely and improved preset category resolution (<a href="https://github.com/CommandPost/CommandPost/issues/3618">#3618</a>). Thanks TechMixr!</li>
+<li>Fixed inline <strong>Automation</strong> step and numeric parameter edits being lost on navigation or duplication by automatically debouncing and flushing live edits and adding <code>Cmd+S</code> save without affecting modal binding sheets (<a href="https://github.com/CommandPost/CommandPost/issues/3619">#3619</a>). Thanks TechMixr!</li>
+</ul>
+<p>Alas, we're still waiting on Apple to approve or reject the Mac App. 🫠</p>
+<p><img src="/static/still-waiting.png" alt=""></p>
+<p>However, the next build for <strong>CommandPost v3</strong> is going to be BIG! Hopefully I'll be able to share more tomorrow!</p>
+<p>In other news...</p>
+<p><a href="https://apps.apple.com/au/app/worx4-x/id1195903030"><strong>Worx4 X 1.3.13</strong></a> now reads <strong>FCPXML v1.15</strong> and fixes a crash when opening RED <code>.R3D</code> media. If you're trimming a project down to just the media it uses before an archive or handoff, you can now give Worx4 X a v1.15 export without going back to Final Cut to export an older XML version.</p>
+<p>If you've ever cut an explainer to a scratch voice-over, <a href="https://fxfactory.com/news/reckon-speech-sound-effects-finalcutpro/">Reckon’s Speech &amp; Sound Effects</a> has a neat trick: put the script in a title on your Final Cut timeline, audition a few takes, then drag the one you want back into the edit. It can generate short stereo sound effects from a description, too. There are local models that run offline after download, and online models are optional.</p>
+<p>Also new on FxFactory is <a href="https://fxfactory.com/news/flowchart-finalcutpro/">Flowchart for Final Cut Pro</a>. It gives you animated connectors, labels, icons and media placeholders to build a process diagram in the edit. Handy when a training video needs to show which step leads where without a detour into Motion.</p>
+<p>And for something a bit weirder, <a href="https://fxfactory.com/news/visions-finalcutpro-motion-davinciresolve/">Visions</a> from Herbistry works with the textures and movement already in your footage. Think walls that seem to breathe and motion trails for a stylised POV shot. It's available for Final Cut Pro, Motion and DaVinci Resolve.</p>
+<p>That's all for today. Thanks team! 👋</p>
+]]></description>
+            <link>https://fcp.cafe/#9th-december-2026</link>
+            <guid isPermaLink="false">9th December 2026</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
