@@ -112,7 +112,7 @@ But still... just like Color Finale - it wasn't the first. [BRAW Toolbox](https:
 
 Gyroflow Toolbox is also [open source](https://github.com/latenitefilms/GyroflowToolbox) and only **USD$9.99** on the Mac App Store if you don't want to build it yourself - so I'm not *entirely* sure why Riccardo Fasoli & Dmitry Lavrov decided to go head-to-head with an open source and cheap app, but here we are.
 
-However, I'm not getting at least 20 emails a day about vibe-coded apps, so it's nice to be surprised by a product that has an AMAZING launch video, great looking website, and built by someone who knows more than I will ever know about colour science.
+However, I'm now getting at least 20 emails a day about vibe-coded apps, so it's nice to be surprised by a product that has an AMAZING launch video, great looking website, and built by someone who knows more than I will ever know about colour science.
 
 Crazy times!
 
