@@ -20,6 +20,247 @@ Get all of the **LateNite** Tools on the [Mac App Store](/latenite/#pro-editor-b
 # 2026
 ## December
 
+### [10th December 2026](/news/20261210)
+
+Well, yesterday was an unexpectedly MASSIVE day. 🤯
+
+First up, as [explained yesterday](/news/20261209/), **Kredi Gyro** entered the game - which was weird and unexpected.
+
+Nariman Gafurov also released his own Gyroflow app. It seems yesterday was the day that everyone got into gyroscope metadata!
+
+Then later in the day, something even more surprising happened. 😮
+
+Blackmagic very quietly announced **Blackmagic RAW v6.1**, with one MAJOR line in the release notes:
+
+- Adds support for Panasonic SHX1 Blackmagic RAW clips.
+- Adds support for Sony FX6 Blackmagic RAW clips.
+- **Adds support for Apple Media Extensions.**
+
+Yes, after first announcing it back in [13th November 2024](/news/20241113) at the **2024 FCP Creative Summit**, two years later, it's *finally* out. 🤯
+
+**BRAW Toolbox v3.0.0 (Build 84)** was released on **Wednesday 22nd April 2026**, with the first ever Media Extension on the Mac App Store.
+
+Jump forward to last night, and now Blackmagic has released a Media Extension into the world totally for **free**.
+
+When enabled, you get a set of powerful RAW controls directly within Final Cut Pro:
+
+![](/static/blackmagic-raw-inspector.png)
+
+In comparison, here's BRAW Toolbox RAW Inspector:
+
+![](/static/braw-toolbox-inspector.png)
+
+For MOST users, the Blackmagic RAW implementation is probably good enough.
+
+It doesn't seem to have any de-bayer controls, however the performance seems really solid.
+
+Whilst it uses the official Blackmagic RAW SDK, it's using an undocumented `IBlackmagicRawMediaExtensionsFlow2` interface.
+
+It seems they've optimised their BRAW SDK specifically for Media Extensions!
+
+So is BRAW Toolbox now redundant? Nah, I don't think so - especially if you're working with Blackmagic RAW Immersive clips.
+
+BRAW Toolbox has DEEP Immersive integration, which is why Apple demoed it at their Apple Immersive Event.
+
+![](/static/dashwood-immersive.jpg)
+
+The Blackmagic RAW Media Extension will just display the left eye for Immersive clips, and offers no workflow for Immersive in Final Cut Pro.
+
+So, for now, BRAW Toolbox remains the go-to tool for professionals really pushing the boundaries and image quality of Blackmagic RAW.
+
+However, for most casual Final Cut Pro users, unless you already own BRAW Toolbox, there's probably very little incentive to upgrade to BRAW Toolbox unless you need maximum quality, better playback controls, a better QuickLook Plugin or Immersive workflows.
+
+I do REALLY care about BRAW Toolbox and want it to continue to grow and improve, and the proof is in the pudding...
+
+Yesterday I released **BRAW Toolbox v4.1.0 (Build 111)** which contains the following:
+
+**🔨 Improvements:**
+- Updated the Vision Pro icon. Thanks Matthew Skiles - you're awesome!
+- Updated from Blackmagic RAW SDK v6.0 to v6.1. Thanks Blackmagic team!
+- Added support for Panasonic SHX1 Blackmagic RAW clips.
+- Added support for Sony FX6 Blackmagic RAW clips.
+- Renamed the Workflow Extension to "BRAW Toolbox (Legacy)" and added an explanation when first launching it.
+
+**🐞 Bug Fix:**
+- Fixed a potential crash. Thanks for reporting Garrett Batty!
+
+I'm continuing to improve BRAW Toolbox, and am very focussed on making it the most performant Media Extension.
+
+Currently in our initial testing, whilst BRAW Toolbox beats Blackmagic in a lot of speed tests, the official Blackmagic solution also has the edge in some situations - so I'll continue to optimise.
+
+I also have a HEAP of Immersive features currently in the pipeline that I'm SUPER excited about.
+
+And just when I thought that the Blackmagic RAW Media Extension was going to be the big news of the day, CommandPost was finally approved on the Mac App Store! 🥳
+
+This has been LONG journey.
+
+The first time we ever submitted CommandPost to the Mac App Store was back on **7th August 2025**. 🫠
+
+However, CommandPost v3 is totally different to **CommandPost v2.0.0 (Build 1)** build we submitted last year - it's a complete re-write and re-design in Swift.
+
+Thanks to all the improvements in Swift, Swift UI, macOS Frameworks, and of course, the power of LLMs, I've been able to jam a HUGE amount into CommandPost v3 in a pretty short period of time.
+
+This is mostly because the CommandPost v2 building blocks were so strong - everything in CommandPost v2 is incredibly well documented... in Lua.
+
+The version that finally hit the Mac App Store was **CommandPost v3.1.3 (Build 8187)**, which includes:
+
+**🎉 New Features**
+- Added **Live A/V Output Remote Streaming** to stream real-time Final Cut Pro A/V Output to Apple Vision Pro, iPhone and iPad, including HDR, 360° and stereoscopic timelines over Wi-Fi or Developer Strap.
+- Added **Final Cut Pro Team Collaboration** ([#3553](https://github.com/CommandPost/CommandPost/issues/3553)) to package, merge and synchronise Final Cut Pro library and event changes with versioned snapshots, SHA-256 open-library safety guards and built-in conflict review. Thanks fleelife!
+- Added **External Action Bridge & Optional Plugins** with an opt-in loopback bridge in Settings, interactive Allow pairing and sensitive-action gating, plus optional notarised User-Domain `.pkg` installers on the [3.1.3-build-8187 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8187) for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-StreamDeck-Plugin-3.1.3-8187.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Logitech-Plugin-3.1.3-8187.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Raycast-Plugin-3.1.3-8187.pkg). Thanks Scott Simmons!
+- Added **Apple Motion Quick Look Extensions** for Finder thumbnails and animated Quick Look views of `.motn`, `.moti`, `.moef` and `.motr` files rendered through CommandPost Helper.
+- Added a floating **Tangent Ripple HUD** ([#3608](https://github.com/CommandPost/CommandPost/issues/3608)) displaying assigned Ripple controls and live control values. Thanks Iain Anderson!
+- Added **Analogue Stick Dead Zones & Threshold Triggers** ([#3610](https://github.com/CommandPost/CommandPost/issues/3610), [#3612](https://github.com/CommandPost/CommandPost/issues/3612)), including per-controller analogue dead zones, clearer Speed vs Move assignment guidance and configurable one-shot threshold triggers on analogue sticks, triggers, sliders and faders. Thanks Iain Anderson!
+- Added **Lightroom Classic Develop Temperature** Set, Adjust and Reset actions for global Develop Temperature. Thanks Iain Anderson!
+
+**🔨 Improvements**
+- Improved dial and trackball responsiveness on **Tangent Ripple** and **Blackmagic Micro Color Panel** ([#3608](https://github.com/CommandPost/CommandPost/issues/3608), [#3547](https://github.com/CommandPost/CommandPost/issues/3547)). Thanks Iain Anderson!
+- Cached active **Final Cut Pro Command Set** lookup to eliminate rapid-trigger timeouts and preserve ordered trigger bursts ([#3611](https://github.com/CommandPost/CommandPost/issues/3611)). Thanks Iain Anderson!
+
+**🐞 Bug Fixes**
+- Fixed **Korg nanoKONTROL2** `CTRL` port matching and generic MIDI CC button learning ([#3609](https://github.com/CommandPost/CommandPost/issues/3609), [#3613](https://github.com/CommandPost/CommandPost/issues/3613)). Thanks Iain Anderson!
+
+However, this build is a few behind... our TestFlight users have already tested...
+
+**CommandPost v3.1.4 (Build 8188)**:
+
+**🎉 New Features**
+- Added deep **Adobe Audition 2027**, **Adobe Lightroom (Desktop)** and **Adobe Animate 2027** support with native typed actions, shortcuts, menus, state feedback and starter control surface layouts for all three applications, keeping Lightroom desktop separate from Lightroom Classic.
+- Added **Canon `.rmf` Cinema RAW Controls** in Final Cut Pro with clean-room Media Extension RAW processing (10 parameters, 7 output colour spaces and persistent sidecars).
+- Added **Automations Duplication & Inline Creation** ([#3614](https://github.com/CommandPost/CommandPost/issues/3614), [#3615](https://github.com/CommandPost/CommandPost/issues/3615)) to duplicate whole automations and individual steps (including nested steps), and create a new automation seeded with the selected action directly from the binding editor. Thanks Iain Anderson!
+- Added **Multi-Mac Companion Pairing & Vision Pro Control Access** on iPhone, iPad and Apple Vision Pro so you can pair with another Mac or switch between paired Macs without forgetting existing pairings, follow the active paired Mac for Live A/V Output, and open Settings or Control Surface directly from the Vision Pro A/V Monitor bottom ornament and status overlay.
+- Published all seven matching signed and notarised companion installers on the [3.1.4-build-8188 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8188): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Helper-3.1.4-8188.dmg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Resolve-3.1.4-8188.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Premiere-3.1.4-8188.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Avid-3.1.4-8188.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-StreamDeck-Plugin-3.1.4-8188.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Logitech-Plugin-3.1.4-8188.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Raycast-Plugin-3.1.4-8188.pkg).
+
+**🔨 Improvements**
+- Defaulted newly assigned **Blackmagic Micro Color Panel** relative controls to `0.1` sensitivity ([#3616](https://github.com/CommandPost/CommandPost/issues/3616)). Thanks Iain Anderson!
+- Hardened execution deadlines, cancellation, queues, host panels and error handling across Final Cut Pro, Adobe Creative Cloud, DaVinci Resolve, Avid Media Composer, Capture One, Toon Boom, Everyday Mac, Creator Studio and Core Bridges.
+
+**🐞 Bug Fixes**
+- Fixed false host-language mismatch errors in **Lightroom Classic** and automatically resolved Library and Develop module `Settings` counterparts (such as `Paste Settings from Previous`) ([#3616](https://github.com/CommandPost/CommandPost/issues/3616)). Thanks Iain Anderson!
+- Resolved **Apple Vision Pro A/V Output** VideoToolbox encoder crashes, Vision Pro black-screen recovery, clean-feed IOSurface pool exhaustion, Final Cut Pro audio capture, unexpanded overlay fallback tokens and locale formatting on ports and process IDs.
+- Fixed **Apple Motion** plug-in animated template parameter XML curve patching, Adobe Premiere Pro frame-0 scrubbing stalls and Dark Mode contrast in Edit Template Settings.
+
+**CommandPost v3.1.4 (Build 8189):**
+
+**🎉 New Features**
+- Added **Multi-Display ProRes Screen Recording & 5-Angle Final Cut Pro Multicam** to record left and right 5K displays (plus optional bottom-right webcam picture-in-picture) alongside webcam video and Sound Devices MixPre audio to ProRes, then build a DTD-valid five-angle Final Cut Pro multicam timeline directly in a new or existing library.
+- Added **Universal Pasteboard & Motion Template Relinker** ([#47](https://github.com/CommandPost/CommandPost/issues/47), [#3049](https://github.com/CommandPost/CommandPost/issues/3049), [#2785](https://github.com/CommandPost/CommandPost/issues/2785)) to convert copied Final Cut Pro items for Apple Motion and Apple Motion `OZPasteListType` back to Final Cut Pro, convert Final Cut Pro clips and keyframes for Adobe Premiere Pro and After Effects, inspect active pasteboard formats and relink missing Motion Templates directly on the pasteboard.
+- Added **Copy Table Under Pointer** ([#2448](https://github.com/CommandPost/CommandPost/issues/2448)) to copy any table or outline beneath the mouse cursor as TSV or RFC 4180 CSV via CommandPost Helper.
+- Added **Edit Clip in Adobe Audition** ([#1891](https://github.com/CommandPost/CommandPost/issues/1891)) to resolve a selected Final Cut Pro timeline or browser clip's media file and open it directly in Adobe Audition.
+- Added a **Scan For Motion Templates** button in Settings and an assignable `fcp.content.rescan` action so newly installed templates and presets can be rescanned on demand ([#3618](https://github.com/CommandPost/CommandPost/issues/3618)). Thanks TechMixr!
+- Published all seven matching signed and notarised companion installers on the [3.1.4-build-8189 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8189): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Helper-3.1.4-8189.dmg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Resolve-3.1.4-8189.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Premiere-3.1.4-8189.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Avid-3.1.4-8189.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-StreamDeck-Plugin-3.1.4-8189.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Logitech-Plugin-3.1.4-8189.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Raycast-Plugin-3.1.4-8189.pkg).
+
+**🔨 Improvements**
+- Sped up **Blackmagic Micro Color Panel** and **Tangent Ripple** colour wheel updates when no clip is selected (playhead target) via an anchored playhead fast path, and raised Tangent Ripple outer trackball normal sensitivity to match Midtones and Micro Color Panel ([#3617](https://github.com/CommandPost/CommandPost/issues/3617)). Thanks Iain Anderson!
+
+**🐞 Bug Fixes**
+- Fixed saved `.effectsPreset` items failing as unavailable in Final Cut Pro, traversed non-localised and symlinked Motion Template directories safely and improved preset category resolution ([#3618](https://github.com/CommandPost/CommandPost/issues/3618)). Thanks TechMixr!
+- Fixed inline **Automation** step and numeric parameter edits being lost on navigation or duplication by automatically debouncing and flushing live edits and adding `Cmd+S` save without affecting modal binding sheets ([#3619](https://github.com/CommandPost/CommandPost/issues/3619)). Thanks TechMixr!
+
+...and the version currently sitting in Mac App Store Review, **CommandPost v3.1.4 (Build 8190):**
+
+**🎉 New Features**
+- Added direct USB and Bluetooth support for the **XPPen Pilot Pro Editing Console** (`ACC02-A`), verified **Ulanzi Deck Dock D200H** support ([#3520](https://github.com/CommandPost/CommandPost/issues/3520)), and added the **Razer Stream Controller X**. Thanks Scott Simmons and captvid-cmd!
+- Added **Multi-NLE Interactive Streaming & Native Clean Feeds** to stream interactive windows (with per-app audio, saved crop regions and View-Only click protection) from Final Cut Pro, Adobe Premiere Pro, DaVinci Resolve and Avid Media Composer to Apple Vision Pro, iPad and iPhone, plus native Clean Program / A/V Output feeds via the new **Adobe Mercury Transmit** plug-in (Premiere Pro, After Effects and Audition) and built-in **Avid Media Composer SRT** ingest with automatic NLE failover.
+- Added **Pro 2D Scopes & Apple Vision Pro Volumetric 3D Scopes** (including a dedicated Vision Pro Scopes window with 3D Colour Cube and 3D Hectorscope) alongside **Customisable Companion Gestures** across Apple Vision Pro (Shared Space & dual-hand Full Space with safety clutch), iPad/iPhone multi-touch pads and Apple Watch (Digital Crown, Double-Tap and clutched wrist motion).
+- Added deep **Avid Pro Tools** support with 178 direct actions (transport, edit modes, tools, zoom presets and custom commands), 543 menu actions, automation event triggers and tailored starter layouts.
+- Added a companion **Cinema Format Reader** Media Extension supporting ARRI ARRIRAW (`.ari` and `.mxfcp`), Phantom (`.cine`), Magic Lantern (`.mlv`), Lossless JPEG CinemaDNG, Nikon N-RAW (`.nev`) and R3D NE (`.r3dcp`).
+- Added a major **Control Surface & Loupedeck Pro Upgrade**:
+  - **Interactive Virtual Device Simulator** across 40+ modelled surfaces, **Settings Preview Mode** (previewing the selected app layout on connected surfaces while editing in Settings), unified **Device Doctor**, and **Control Surface Party Mode** in Settings (festive lights, motorised faders and *Jingle Bells* across all connected surfaces).
+  - **Two-State Toggle** keys, **N-State** buttons, **Companion Device Groups** (multi-deck sync), **Loupedeck CT** interactive 240×240 wheel widgets (2D colour wheel, live slider ring and haptic list scrub) and hardware **Fn** Hold/Latch shift layer, per-dial side **Strip Tap** zones with Bar/Arc gauges, **Loupedeck Live S** dial overlays, independent knob pages, **Reusable Dial Presets**, **TogglePage / Select & Last Profile** actions, **Dim mode** and **Console Sleep/Lock Blackout** with self-healing wake recovery.
+  - Multi-layer **Icon Designer** templates and custom SVG/PNG **Icon Packs**, per-bank **Page Wallpapers**, cross-model `.cplayout` import, a checksum-verified **Community Profiles** browser, and expanded `.lp5` profile import.
+- Added a major **Final Cut Pro & Workflow Extension Suite**:
+  - **14 Editor Quick-Win Actions** (including Match Frame Multicam to Source and Reverse Match Frame), opt-in **Auto-Trim to Selected Clip** on pasted items/titles/generators, a curated **Final Cut Pro Advanced Preferences** pane, **Floating Timeline Quick-Toggle Strip**, **Live Timeline Minimap**, **Quick-Title & Quick-Inspector HUDs**, **Bounce in Place** and **1-Click Save Video Thumbnail**.
+  - **Workflow Extension** upgrades adding a Master File Browser, opt-in Clipboard History Manager, Per-Library/Project Notes & PDF HUD, and an Always-Visible Project Tabs Bar.
+  - Sandboxed **Pro Media, Audio & Post-Production Toolkits**: Trimmed Media Manager, Offline Cross-Library Searchable Database, Complete Project Dependency Archiver, Force Relink & Volume Path Remapper, Final Cut Pro Crash Report & Plug-in Culprit Analyser, Offline Audio Ducker, MarkerToolbox exports (CSV/Markdown/YouTube/PDF and Gap Marker Track), Batch Multicam Flatten and 1-Click Send to Logic Pro.
+- Added **Beat Grid Markers, Footage Sync, NLE Project Toolkits & Media Integrity** (all sandboxed): offline beat/downbeat markers and Cut-to-Beat QC, upgraded audio cross-correlation and clock-drift sync, offline **Premiere Pro** (`.prproj`/`.mogrt`/proxy) and read-only **DaVinci Resolve** (`.drp`/`.drt`/`.dra`) project toolkits, **ASC MHL v2.0** and legacy `.mhl` verification with MHL-safe Finder Batch Rename, a **Camera Telemetry Inspector**, dark/print HTML-to-PDF reports, cloud-evicted media and mount guards, and AI/MCP visual QC tools.
+- Added native sandboxed **Slack**, **Discord**, **OBS Studio** (WebSocket 5), **Elgato Key Light**, **Home Assistant** and **WLED** actions, **OffShoot Pro / EditReady Pro / LucidLink** automations, **Capture One** custom shortcut sets, **Lightroom Classic** export presets and module-following banks, and **Claude Code / Codex** live status & haptic keys.
+- Added **Live-Saving Automations** (with context menu, search, filtering, sorting and `.cpautomation` import/export), **Any SF Symbol / Emoji / Icon Designer** profile icons, live **Stopwatch**, custom audio **Soundboard** toggle, **Mac System Meters** & Clock/Date widgets, CoreAudio active-device lit keys, and an **MCP Safety Net** (pre-mutation backups, Undo and sensitive-action approvals).
+
+**🔨 Improvements**
+- Added separate **Turn Left / Turn Right** dial actions in Settings so dials can trigger independent actions in each direction ([#3624](https://github.com/CommandPost/CommandPost/issues/3624)). Thanks Jonathan Kesselman!
+- Added smooth 2D and diagonal dragging on the **Loupedeck CT** wheel touchscreen ([#3625](https://github.com/CommandPost/CommandPost/issues/3625)). Thanks Nariman Gafurov!
+- Remembered each open and browse file dialog’s last folder independently, audited default control surface layouts across all models (including iPad starter banks), and added diagram zoom (50–300%) with hover tooltips, **Try Action**, Copy/Paste Bank, Duplicate Profile, live running/focused dots on App Launcher keys, RGB565 dithering, Loupedeck haptic safety guards and CT outer-rim ghost-touch filtering.
+
+**🐞 Bug Fixes**
+- Fixed **Adobe Audition** editor focus detection and **Yamaha CC1** starter mappings ([#3620](https://github.com/CommandPost/CommandPost/issues/3620)). Thanks E-nigma-77!
+- Fixed **Blackmagic Micro Color Panel** and **Tangent Ripple** colour wheels slowing down with no timeline clip selected when Browser items are selected ([#3621](https://github.com/CommandPost/CommandPost/issues/3621)). Thanks Iain Anderson!
+- Fixed **Final Cut Pro Audio Inspector** volume actions failing under French and other non-English region settings ([#3624](https://github.com/CommandPost/CommandPost/issues/3624)). Thanks Jonathan Kesselman!
+- Fixed intermittent **Final Cut Pro Adjust Custom Speed** updates during rapid **Loupedeck CT** wheel turns ([#3625](https://github.com/CommandPost/CommandPost/issues/3625)). Thanks Nariman Gafurov!
+- Fixed **Full Disk Access** detection and recovery on macOS 26.7.3 / 27.3 and updated CommandPost to cleanly quit **CommandPost Helper** whenever CommandPost quits.
+- Fixed a Settings window minimum-width overflow caused by the Final Cut Pro Advanced Preferences category picker.
+
+...and once that's reviewed and approved, the next update **CommandPost v3.2.0 (Build 8191):**
+
+**🎉 New Features**
+- Added **Analysed Final Cut Pro Library Search** so **Master Library Search** finds analysed transcripts, Find People results and visually similar clips across analysed Final Cut Pro 13.0 libraries, and imports matching clips, multicams and keywords ([#3626](https://github.com/CommandPost/CommandPost/issues/3626)). Thanks FernKraft!
+- Added native **Mackie HUI** support for the Mackie HUI, Baby HUI and controllers in HUI mode, with motorised faders, V-Pots, scribble strips, timecode and meters.
+- Added **Final Cut Pro Appearance, Marker & Import Windows** control, so the Timeline and Browser **Clip Appearance** popovers, the **Marker Editor**, the **Transcode Media** sheet and the **Media Import** window can be driven with the Window or Inspector actions. Marker and Transcode changes stay staged until you choose **Done** or **OK**.
+- Added a **Clear All** button in Settings that clears every function of the selected control in one undoable step. Thanks Larrie X!
+- Added **After Effects** animation preset, mask feather, opacity and expansion, **Show Render Queue** and **Start Render** actions, and **Avid Pro Tools** AudioSuite actions that follow the Flat List and Manufacturer layouts.
+- Added **Mercury Transmit Auto-Pairing**: with CommandPost Helper installed, the Mercury Transmit plug-in in Adobe Premiere Pro, After Effects and Audition pairs automatically once CommandPost has verified Adobe's signature.
+- Expanded control surface support with **Sleep and Lock Blackout** on the **Ulanzi D200H** and **D200X**, **Logitech G13**, **Xencelabs Quick Keys** and **Avid MC Color**, **MIDI 2.0** groups and per-note controls, and **DualSense adaptive trigger** actions.
+
+**🔨 Improvements**
+- Kept fast **Scale** and **Position X and Y** dial turns in Final Cut Pro responsive: switching between axes no longer rebuilds the Inspector, and **Scroll Mouse** dials on TourBox, Loupedeck, Stream Deck +, MIDI and other surfaces no longer queue up and stall. Thanks Larrie X!
+- Restored fast-turn joining for After Effects, Premiere Pro and held-drag dial turns on non-panel surfaces, and **Tangent** and **Blackmagic Micro Color Panel** trackballs now pair held drags on both axes.
+- Added a revertible **Loupedeck** placeholder upgrade notice, Loupedeck CT 2D wheel drag in printed bank sheets and **Work Louder** status in Hardware Settings. Razer keypads now stay lit in Manual Off when a control is set to Run While Off.
+- Listed the Duplicate Color Mask, Color Mask type and softness, single-view wheel and curve, and Match Color Apply and Cancel actions from Build 8181 in the Final Cut Pro action register.
+- Made **Rec. 601** sources read the same in the 2D and 3D **Pro Scopes**, and Premiere Pro captions now read as plain text in project inspections.
+- Container presets, effects and transitions, the dial turns and new Final Cut Pro windows, Mercury Transmit auto-pairing and the After Effects and Pro Tools actions need the updated **CommandPost Helper**.
+
+**🐞 Bug Fixes**
+- Fixed effects, transitions, titles and generators not applying reliably from the **Search Console** and **Loupedeck CT** with large third-party plug-in libraries, including when Final Cut Pro is not in front ([#3623](https://github.com/CommandPost/CommandPost/issues/3623)). Thanks Jonathan Kesselman and Nariman Gafurov!
+- Fixed **Final Cut Pro Creator Studio** effects and colour presets saved in its container folder not appearing as actions ([#3622](https://github.com/CommandPost/CommandPost/issues/3622)). Thanks TechMixr!
+- Fixed a control that only inherits thresholds not being removable from All Applications. Thanks Larrie X!
+
+**HUGE THANK YOU** to all our amazing TestFlight users who have been pushing CommandPost v3 to the max, and offering so many ideas and suggestions. It's been an epic adventure!
+
+So what's my favourite feature in CommandPost v3... it's gotta be party mode, haha:
+
+<div style="position: relative; padding-top: 177.77777777777777%;">
+  <iframe
+    src="https://customer-2n8dqn7i3032pr6x.cloudflarestream.com/049d36ba7ef10047745504f6ac1861c0/iframe?poster=https%3A%2F%2Fcustomer-2n8dqn7i3032pr6x.cloudflarestream.com%2F049d36ba7ef10047745504f6ac1861c0%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+    loading="lazy"
+    style="border: none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;"
+    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+    allowfullscreen="true"
+  ></iframe>
+</div>
+
+You can buy CommandPost on the Mac App Store today! You can learn more on the [CommandPost Website](https://commandpost.fcp.cafe).
+
+In other news...
+
+Ever got a title looking just right, then had to dig through an old timeline to use it again? **Dylan Bates (The Final Cut Bro)** has a free, pay-what-you-want [Template Saver](https://fcbplugins.com/b/templatesaver/af6a17ab82b925e). 🥳
+
+It saves customised titles, generators, clips and audio as reusable presets in a Final Cut workflow extension. Drag them straight back into another project when you need them.
+
+[Frame.io Upload Links](https://help.frame.io/en/articles/17719235-upload-links) are handy when you're chasing footage from someone outside your team. Choose a destination folder and send them the link. They verify their email with a one-time code, then they can send files or whole folders with the structure intact. No Frame.io account needed, and they can't see the rest of your project or anyone else's uploads.
+
+Over on [Daring Fireball](https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override), John Gruber looks at the menu-bar Live Activity in the [macOS 27.3 release candidate](https://developer.apple.com/news/releases/release-20261207e/) that shows when apps use System & App Protection Override privileges. The expanded view tells you which apps used those privileges and when. Gruber's point is if the indicator is always there because of utilities you trust, it's easy to stop noticing it.
+
+Two very different reads on AI: [ABC News](https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002) reports that Microsoft president Brad Smith is calling for urgent safeguards, including mandatory safety testing for the most advanced models. Meanwhile, [Shopify Engineering](https://shopify.engineering/rust) explains how its team used AI agents to rewrite its Storefront Renderer in Rust. The interesting bit is how they checked the new renderer against the old one and moved traffic over gradually. Shopify says the Rust renderer handled 80 billion requests on Black Friday.
+
+And a bit of Apple-adjacent news - [The New York Times](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html) reports that Lisa P. Jackson, formerly Apple's environmental policy executive, is joining Laurene Powell Jobs-backed Waverley Street Foundation. [The foundation says](https://www.waverleystreet.org/news/waverley-street-foundation-announces-lisa-p-jackson-as-president-and-ceo) she'll start as president and CEO in April 2027. Finally, some good news for the world!
+
+It's been a MASSIVE day - I'm going to go and have a lie down, haha.
+
+Onwards & Upwards! 🥳
+
+[!button text="Discuss this news item" variant="info"](news/20261210/#discuss-this-page)
+
+---
+
+!!!tip Sponsored
+**Jump to the best parts of editing.**\
+A powerful machine learning search engine for your footage.\
+**_No clouds. No uploads. All on device._**\
+Read the origin story on [FCP Cafe](/news/20241106/) or [download a free trial](https://getjumper.io/?ref=fcpcafe)!
+!!!
+
+---
+
 ### [9th December 2026](/news/20261209)
 
 Happy Wednesday! 👋
@@ -264,10 +505,9 @@ That's all for today. Thanks team! 👋
 ---
 
 !!!tip Sponsored
-**Jump to the best parts of editing.**\
-A powerful machine learning search engine for your footage.\
-**_No clouds. No uploads. All on device._**\
-Read the origin story on [FCP Cafe](/news/20241106/) or [download a free trial](https://getjumper.io/?ref=fcpcafe)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -361,9 +601,8 @@ That's it for today. Chat later! 👋
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -458,8 +697,8 @@ Enjoy your Sunday! 👋
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -515,8 +754,8 @@ That's it for today. Thanks team!
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -578,8 +817,8 @@ That's it for today. Chat later!
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -626,8 +865,9 @@ Thanks team!
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -674,9 +914,8 @@ I'm still working on getting CommandPost v3 approved on the Mac App Store - stay
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -748,8 +987,8 @@ That's it for today! Chat later!
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -834,8 +1073,8 @@ Thanks team! Have a great weekend!
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -1004,8 +1243,8 @@ Thanks team! Chat again soon!
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -1159,8 +1398,9 @@ That's it for today - hopefully I'll have some more CommandPost news tomorrow! T
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -1227,9 +1467,8 @@ That's is for today. Enjoy the rest of your weekend!
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -1488,8 +1727,8 @@ Have a great weekend! 👋
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -1591,8 +1830,8 @@ That's it for today. Chat later! 👋
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -2632,8 +2871,8 @@ Onwards & Upwards!
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -2723,8 +2962,9 @@ Chat again tomorrow! 👋
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -2770,9 +3010,8 @@ I'm off to Sydney today for a fast-turnaround edit. Chat later this week!
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -2806,8 +3045,8 @@ Thanks team!
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -2880,8 +3119,8 @@ That's it for today. Chat later! 👋
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -2951,8 +3190,8 @@ Onwards & Upwards!
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -3159,8 +3398,9 @@ That's it for today! Tomorrow I'll be posting stories from Apple's Immersive Eve
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -3281,9 +3521,8 @@ Chat again tomorrow! Thanks team!
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -3430,8 +3669,8 @@ Onwards & Upwards!
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -3821,8 +4060,8 @@ Onwards & Upwards! Thanks team!
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -3871,8 +4110,8 @@ You can learn more on the [Automatic Duck website](https://automaticduck.com/wat
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -3959,8 +4198,9 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -4193,9 +4433,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -4369,8 +4608,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -4600,8 +4839,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -4666,8 +4905,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -4713,8 +4952,9 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -4770,9 +5010,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -4896,8 +5135,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -5073,8 +5312,8 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -5364,8 +5603,8 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -5482,8 +5721,9 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -5571,9 +5811,8 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -5672,8 +5911,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -5897,8 +6136,8 @@ You can download and learn more on the [SpliceKit Website](https://splicekit.fcp
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -6095,8 +6334,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -6341,8 +6580,9 @@ You can download and learn more on the [Jumper website](https://getjumper.io).
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
+_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
+Post Production insight delivered to your inbox.<br />
+Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
 !!!
 
 ---
@@ -6500,9 +6740,8 @@ You can download and learn more on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-_Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
-Post Production insight delivered to your inbox.<br />
-Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
+Native Blackmagic RAW support in Final Cut Pro.<br />
+[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -6589,8 +6828,8 @@ You can download and learn more on the [SpliceKit Website](https://splicekit.fcp
 ---
 
 !!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
+Gyroscope Stabilisation in Final Cut Pro.<br />
+[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!
 
 ---
@@ -6763,8 +7002,8 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
+**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
+Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
 !!!
 
 ---
@@ -6894,8 +7133,8 @@ You can learn more and download on the [Mac App Store](https://apps.apple.com/ap
 ---
 
 !!!tip Sponsored
-**Keyframe Toolbox brings full keyframe animation graphs to Final Cut Pro.**\
-Way beyond simple easing, Keyframe Toolbox offers advanced animation control with support for oscillations, bounces, user presets, linking animation to audio, 360° reframing and now speed ramping. More updates coming soon — [grab it from the Mac App Store now](https://apps.apple.com/app/keyframe-toolbox/id6759331578)!
+**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
+Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
 !!!
 
 ---
@@ -7047,775 +7286,7 @@ You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-
 ---
 
 !!!tip Sponsored
-**ScriptStar brings text transcripts to the Final Cut Pro browser.**\
-Transcribe in FCP or using one of our free models, then embed your transcripts as named favorites so you can find the right line straight away. You can also export client-friendly timecoded transcripts — [grab it from the Mac App Store now.](https://apps.apple.com/app/scriptstar/id6759045715)!
-!!!
-
----
-
-### [15th April 2026](/news/20260415)
-
-Happy Wednesday! 👋
-
-It's still VERY early days, but we finally have Blackmagic RAW running natively in Final Cut Pro via a Media Extension! 🥳
-
-![](/static/braw-media-extension-fcp.png)
-
-I still have a lot of problem solving and testing to do before this is ready for prime time, so it's entirely possible Blackmagic & Apple will release their version first, but I'm HOPING to include it in BRAW Toolbox in the not-so-distant future.
-
-Stay tuned!
-
-As NAB edges closer and closer, we've already started getting industry news coming out.
-
-The big news today is that **Thomas Riedel** has acquired premium manufacturer **ARRI**. 🤯
-
-![](/static/arri-01.jpg)
-
-![](/static/arri-02.jpg)
-
-We basically shoot 80% of our stuff on ARRI cameras - pretty much every major DOP in Melbourne has one.
-
-The remaining 20% is probably Blackmagic Pocket's on Ronin's - so they're normally a B-camera, with an ARRI as the main - so this news hits pretty close to home!
-
-The press release [reads](https://www.wallstcom.com/Riedel/260414.html):
-
-> **Thomas Riedel Acquires Premium Manufacturer ARRI**
-> *Strategic Alignment With the Riedel Group for Innovation and Growth*
->
-> *WUPPERTAL / MUNICH, Germany — April 14, 2026* — Thomas Riedel, founder and owner of Riedel Communications and the Riedel Group, has acquired ARRI, the Munich-based premium manufacturer of camera and lighting technology for motion picture and live entertainment. The entrepreneur from Wuppertal was chosen in a competitive international process with his concept for a new home for ARRI, marking the largest acquisition of his career to date.
->
-> The Riedel Group is a globally recognized specialist in advanced audio, video, and data technology, delivering infrastructure solutions for many of the world’s most demanding broadcast, live event, and sports productions. Through the acquisition of ARRI, Thomas Riedel establishes a close strategic alignment between ARRI and the Riedel Group, expanding its expertise across the entire production chain — from camera optics to distribution. ARRI’s ecosystem of camera, lighting, and systems technology perfectly complements the Riedel Group’s existing portfolio and opens up new technological and strategic market opportunities for both companies.
->
-> Founded in 1917, ARRI has been family-owned ever since and is regarded as a global leader in professional film technology, having been recognized with 20 scientific and technical awards from the Academy of Motion Picture Arts and Sciences. “For more than a century, ARRI has stood for engineering excellence, innovation, and the highest quality. This success story will now continue and remain in German ownership,” said Dr. Walter Stahl, Managing Director of ARRI GmbH and member of the founding family.
->
-> Through close collaboration, ARRI and Riedel aim to unlock new areas of growth, especially in live entertainment and sports. By combining their respective technologies, the companies plan to develop integrated solutions that open new creative and technical possibilities for customers. As the first joint milestone of this collaboration, ARRI will debut its camera technology at the Eurovision Song Contest, where Riedel serves as the technology provider and NEP oversees production.
->
-> Under the new ownership of Thomas Riedel, ARRI’s existing management team will continue to lead the company and further advance its ongoing transformation. The company will retain independent operations and remain headquartered in Munich.
->
-> “Thomas Riedel has built a first-generation family business and stands for entrepreneurial continuity and long-term thinking,” said Chris Richter, Managing Director of ARRI. “We look forward to working with a successful entrepreneur and to the resulting market opportunities and access — both in existing and new markets.”
->
-> “The Riedel Group brings highly complementary technologies and extensive expertise in live production to this partnership,” added David Bermbach, Managing Director of ARRI. “This strengthens our strategic direction as a ‘Trusted Technology Leader for the Next Generation of Media & Entertainment.’”
->
-> “My entrepreneurial path has been closely tied to ARRI for years,” said Thomas Riedel. “This acquisition represents the most significant personal milestone of my career so far. I have great respect for this exceptional brand, its outstanding products, and its strong team. At the same time, I see tremendous potential and am confident that, together, we can position ARRI for long-term stability and future success.”
->
-> **About ARRI:**
-> “Inspiring images. Since 1917.” ARRI is a global player within the motion picture and live entertainment industries. Named after its founders August Arnold and Robert Richter, ARRI was established in Munich, Germany, where the headquarters is still located today. Other subsidiaries are in Europe, North and South America, Asia, and Australia.
->
-> The ARRI Group consists of the business units Camera Systems, Lighting, and Rental, all dedicated to synergizing creativity and future technologies to enhance moving images and live events. ARRI is a leading designer and manufacturer with a worldwide distribution and service network. The product portfolio includes digital cameras, lenses, lighting fixtures, apps, and accessories. ARRI also offers first-class services through ARRI Rental’s provision of both standard and exclusive camera, lighting, and grip packages to professional productions around the world. ARRI’s virtual production and innovative workflows solutions boost efficiency for a broad range of studio operators, producers, and corporations. In recognition of its innovative contributions to the film and television industries, ARRI has been honored with 20 scientific and technical awards from the Academy of Motion Picture Arts & Sciences and six Engineering Emmys from the Television Academy and the National Academy of Television Arts & Sciences.
->
-> For locations and more information, please visit [www.arri.com](https://www.arri.com).
->
-> **About Thomas Riedel:**
-> Thomas Riedel is a Wuppertal-based entrepreneur and innovator and the founder, 100% shareholder, and CEO of the Riedel Group. His innovative spirit and passion made him a pioneer and storyteller in the entertainment technology industry, where he has been shaping and redefining sports and entertainment formats with courage and creativity for almost four decades. In addition to his CEO duties, Thomas Riedel personally participates in numerous projects around the world as an investor, advisor, and driver of digital transformation.
->
-> **About Riedel Communications:**
-> Riedel Communications is a leading provider of live production tools in the worlds of media, sports, and entertainment. The company's hard- and software solutions span from distributed video and audio networks over intercom and replay solutions to WAN and MPLS applications. Thanks to Riedel's holistic approach, its three business units — Product Division, Managed Technology Division, and Networks Division — can leverage powerful synergies to provide flexible infrastructures, tools, and services for both fixed and temporary installations around the globe, enabling Riedel customers to run even the most complex projects on-site, remotely, or in the cloud. Riedel is locally headquartered in Santa Clarita, California, with its global headquarters in Wuppertal, Germany. Riedel employs over 1,000 people in 30 locations throughout Europe, Australia, Asia, and the Americas.
-
-Whilst I don't know a lot about Thomas Riedel, this doesn't seem like the worst news - at least ARRI is still owned by someone in the industry. Kinda sad though that ARRI's struggling.
-
----
-
-**VidCore** is currently looking for TestFlight testers.
-
-It adds `.mkv` support to macOS, including QuickTime and Final Cut Pro via a Media Extension.
-
-You can read more on [Reddit](https://www.reddit.com/r/TestFlight/comments/1rpe0za/vidcore_add_mkv_support_to_macos_including/).
-
----
-
-**Eddie AI v3** is out now!
-
-**Shamir Allibhai** writes:
-
-> We launched Eddie AI v3 today!
->
-> For the past few months we’ve been quietly working on something we’re really excited about.
->
-> It began with an idea: what if you could finish a shoot day, send Eddie your footage, and wake up to a rough cut?
->
-> Today, that idea is reality. Eddie v3 is live.
->
-> The headline feature is Night Shift: text Eddie a link to your footage in Frame.io, Google Drive, or Dropbox - literally just send it to +1 650 444 9211 and by 8am the next morning you've got a rough cut, logs, and organized media ready to open in Premiere, Resolve, or Final Cut.
->
-> It also handles B-roll placement for docu-style projects now with interview soundbites, story structure, and B-roll sequences assembled automatically.
->
-> We built Night Shift because the best time to process footage is when nobody’s awake to watch the progress bar.
->
-> Get started by texting Eddie a hello: +1 650 444 9211
-> Or download Eddie AI > New Project > Show All Modes > Night Shift
->
-> For those going to NAB, text Eddie NAB2026 to get a link to our party with Reddit Post Pro.
->
-> I'd love to hear what you think of Eddie v3!
-
-Regardless of what you think of Eddie AI, we STRONGLY recommend you sign up to their newsletter, [The Rough Cut](https://roughcut.heyeddie.ai/subscribe) - it's amazing.
-
-You can download and learn more on the [Eddie AI website](https://www.heyeddie.ai).
-
----
-
-Yet again, things have been busy in the world of **SpliceKit**! 🔥
-
-The Audio Mixer has been dramatically improved. 🎚️
-
-You can watch a demo video on [YouTube](https://www.youtube.com/watch?v=sKZHMD_mYxI):
-
-[![](/static/audio-mixer.jpg)](https://www.youtube.com/watch?v=sKZHMD_mYxI)
-
-**SpliceKit v3.1.14** had the following changes:
-
-**🥳 New Features:**
-- **All-new Audio Mixer UI:** role-colored faders with gradient strips, segmented LED meters with clipping detection, per-fader automation arming, real-time volume during playback, keyframe management
-
-**SpliceKit v3.1.141** had the following changes:
-
-**🐞 Bug Fix:**
-- Fix Remove All Keyframes command: recursive discovery of keyframe targets across child clips, effect stacks, and audio channels
-
-**SpliceKit v3.1.142** had the following changes:
-
-**🐞 Bug Fix:**
-- Fix audio mixer clip discovery for nested compound clips and storylines, handle deduplication, caption panel visibility guard
-
-**SpliceKit v3.1.143** had the following changes:
-
-**🔨 Improvements**
-- Add song cut workflow for beat-synced video assembly from sequence-backed sources. Fix cumulative frame drift in FCPXML builds, fix connected song alignment, add half-beat pairing rule, add sequence name substring matching, resolve timeline clips to browser equivalents for native insertion.
-
-You can download and learn more on the [SpliceKit Website](https://splicekit.fcp.cafe).
-
----
-
-**Doza Assist** has also had a heap of updates.
-
-**Doza Assist v2.2.0** contains the following changes:
-
-**FCPXML Framerate Auto-Detection**
-- FCPXML exports now automatically detect the source media's framerate via ffprobe instead of defaulting to 23.976fps. This fixes "Invalid edit with no respective media" errors when importing into Final Cut Pro with non-23.976 footage (25fps PAL, 29.97, etc.). The Export tab dropdown also pre-selects the detected framerate.
-
-**Expanded Language Support (29 languages)**
-- Added Czech, Danish, Dutch, Finnish, Greek, Hebrew, Hungarian, Indonesian, Malay, Norwegian, Polish, Romanian, Slovak, Swedish, Thai, Turkish, Ukrainian, and Vietnamese to the language dropdown — up from 12 to 29 languages.
-
-**Retranscribe Button:**
-- You can now change the language and re-run transcription on existing projects without recreating them. Open any transcribed project and click Retranscribe in the header bar to pick a new language. (#8)
-
-**Doza Assist v2.2.1** contains the following changes:
-
-**Non-English Transcription Quality:**
-- WhisperX was loading Whisper large-v3 with int8 quantization for speed. This is fine for English but significantly degrades quality for morphologically rich languages like Czech, Polish, Russian, Slovak, Hungarian, etc. — making transcriptions nearly unusable compared to tools like MacWhisper that use the unquantized model.
-- Doza now uses float32 on CPU (matching MacWhisper's quality). Transcription will be somewhat slower but quality will be dramatically better for non-English languages.
-
-**Doza Assist v2.2.2** contains the following changes:
-
-**Non-English Transcription Now Actually Works**
-- v2.2.1 was supposed to fix non-English transcription quality but didn't — the real root cause was two bugs layered on top of each other:
-- WhisperX was never installed in the venv (the installer only installs parakeet-mlx and openai-whisper), so the multilingual code path always failed silently and fell through to the fallback.
-- The fallback used Whisper base — a tiny 74M parameter model that produces roughly phonetic gibberish for morphologically rich non-English languages (Czech, Polish, Russian, etc.).
-
-**The Fix:**
-- Doza now uses Whisper large-v3-turbo (1.62 GB) — the exact same model MacWhisper uses. Verified locally on a Czech test file: the output now matches MacWhisper's near-perfect transcription.
-- The turbo model is a distilled version of large-v3 with 4 decoder layers instead of 32, making it ~8× faster than large-v3 while maintaining comparable quality including strong non-English support.
-- First transcription after updating will download the 1.51 GB model — subsequent transcriptions use the cached copy.
-
-You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-assist).
-
-[!button text="Discuss this news item" variant="info"](news/20260415/#discuss-this-page)
-
----
-
-!!!tip Sponsored
 _Tight. Terse. Terrific. Bim. Bam. Boom._ – Cut/daily reader<br />
 Post Production insight delivered to your inbox.<br />
 Sign up for **free** at [Cut/daily.com](https://www.cut-daily.com)
-!!!
-
----
-
-### [14th April 2026](/news/20260414)
-
-Happy Tuesday! 👋
-
-Following on from yesterday's Blackmagic-heavy post, their NAB 2026 video went live last night.
-
-You can watch it on [YouTube](https://www.youtube.com/watch?v=RQP06snnWOY):
-
-[![](/static/blackmagic-nab-2026.jpg)](https://www.youtube.com/watch?v=RQP06snnWOY)
-
-I just really love these launch videos - they're perfect.
-
-Grant is just awesome - he's so knowledgeable, so on-top of everything, and clearly just loves what he does, and what his and his team builds.
-
-I get so much joy at watching him geeking out over "beautiful racks" of gear.
-
-It's clear that he's VERY excited about Immersive Filmmaking - especially for live broadcast.
-
-As this is a Final Cut Pro site, I won't go into too much detail over the changes in DaVinci Resolve - however it's basically what I was expecting.
-
-[Jumper](https://getjumper.io) now has competition in the DaVinci Resolve space, and there's a HEAP of incredible new machine learning tools.
-
-[Fairlight Live](https://www.blackmagicdesign.com/au/products/fairlightlive) looks AMAZING - and insanely powerful.
-
-You can learn more about all their announcements and new products on the [Blackmagic website](https://www.blackmagicdesign.com).
-
-Interestingly, the one thing we didn't actually see released is an official Blackmagic RAW Media Extension, which was announced at the previous Final Cut Pro Creative Summit - so [BRAW Toolbox](https://brawtoolbox.fcp.cafe) remains the best way to get BRAW footage into Final Cut Pro.
-
-I'm still tinkering with a BRAW Toolbox Media Extension - but it's a very tricky problem to solve, so no promises or ETA.
-
-In other news, Apple has removed the old Pages, Keynote, Numbers apps from the Mac App Store, which is kinda sad - leaving only the Apple Creator Studio versions.
-
-You can read more on [9to5Mac](https://9to5mac.com/2026/04/13/apple-removes-old-pages-keynote-numbers-apps-for-macos/).
-
----
-
-Things have been busy in the world of **SpliceKit**! 🔥
-
-We now have OpenTimelineIO import and export, and the beginnings of an Audio Mixer! 🥳
-
-There's been a quite few releases in the last 24 hours...
-
-**SpliceKit v3.1.8** had the following changes:
-
-**🐞 Bug Fixes:**
-- **Transcript persistence across projects** — switching projects no longer shows stale transcript from previous project; added `transcript.clear` RPC endpoint
-- **addTodoMarker fixed** — was returning "No responder handled"; now uses direct sequence method
-- **Silence detection** — was returning 0 silences on clips with obvious pauses; improved threshold algorithm and added start-to-start interval detection
-- **Timeline duration** — was reporting 0.000s; now falls back to summing spine clip durations
-- **add_markers_at_times offset** — now accounts for timeline start offset (e.g. 01:00:00:00)
-
-**🥳 New Features:**
-- **OpenTimelineIO import/export** — universal timeline exchange with DaVinci Resolve, Premiere Pro, Avid (`.otio`, `.edl`, `.aaf`)
-- **Native OTIO-to-FCPXML converter** — frame-exact conversion with canonical SMPTE timebases
-- **Compound clip drilling** — `get_timeline_clips` now exposes `isCompound`, `nestedItemCount`, and `include_nested` parameter
-- **Batch editing tools** — `apply_transition_to_all_clips`, `batch_apply_effect`, `batch_color_correct`
-- **Expanded command palette** — full categorized action lists, comprehensive AI capabilities prompt
-- **Lua example** — `shuffle_clips.lua` script
-
-**SpliceKit v3.1.9** had the following changes:
-
-**🐞 Bug Fixes:**
-- Fix patcher signing on macOS 15.7.3 — the patcher was applying only 1 entitlement (cs-disable-library-validation) instead of the full set needed for ad-hoc signing. This caused the re-signed app to launch unsigned on some systems, triggering a CloudKit crash (EXC_BREAKPOINT in CloudContentCatalog.updateCatalogAndRegistry()). Now applies all 4 required entitlements including explicit app-sandbox=false to prevent CloudKit entitlement validation failures. Fixed across all patcher paths: GUI app (initial patch + update), shell script, and entitlements.plist. (Fixes #23)
-
-**📄 Documentation:**
-- Added plain-English explainer — What Is SpliceKit? covers what it is, how it works, and whether it's safe, written for non-technical users. Linked from the top of the README.
-
-**SpliceKit v3.1.10** had the following changes:
-
-**🐞 Bug Fix:**
-- Fix CloudKit crash on Final Cut Pro 12.2+, patcher diagnostic logging to `~/Library/Logs/SpliceKit/patcher.log`, comprehensive startup diagnostics in `dylib`, disable spring-loaded blade.
-
-**SpliceKit v3.1.11** had the following changes:
-
-**🐞 Bug Fix:**
-- Fix transcript editor missing connected clips (`FFAnchoredClip` URL resolution), mixer panel, caption enhancements, CloudContent diagnostic logging, patcher launch monitoring.
-
-**SpliceKit v3.1.12** had the following changes:
-
-**🔨 Improvements**
-- Live audio metering in mixer panel, Final Cut Pro role colors, keyframed volume support.
-
-**SpliceKit v3.1.13** had the following changes:
-
-**🐞 Bug Fix:**
-- Mixer metering works without Audio Meters panel, CALayer tree search for mini transport meters.
-
-You can download and learn more on the [SpliceKit Website](https://splicekit.fcp.cafe).
-
----
-
-**PostLab v26.1.2** has been released with the following changes:
-
-**Improved:**
-- Much improved and faster Synology Drive support.
-
-**Fixed:**
-- On Synology Drive, Box and Dropbox, an error could occur when switching and loading collections. Also, loading and saving could take longer than expected. Thanks for reporting, Felipe, Matthieu and Sam!
-
-You can learn more and download on the [PostLab website](https://hedge.co/products/postlab).
-
----
-
-**Doza Assist v2.1.0 and v2.1.1** have been released with the following changes:
-
-**Stories Sidebar:**
-- Browse, rename, and switch between stories in the left sidebar
-- Duration and clip count shown per story
-- Trash button with confirmation dialog
-
-**Chat Story Building:**
-- Build stories directly from Chat using natural language
-- Build as Story button when chat returns clips
-- Inline story results in chat with clip previews and Open in Story Builder action
-
-**UI Improvements:**
-- Reordered tabs: Transcript > AI Analysis > Chat > Story Builder > Clips > Export
-- Removed story topbar, moved Play All to action buttons
-- Better sidebar scrolling - video player stays visible
-- Clean spacing between action buttons and story clips
-
-**Bug Fixes:**
-- Fixed story clips not rendering when opening Story Builder from Chat
-- Speakers section hidden on Story Builder tab to reduce clutter
-
-You can download and learn more on [GitHub](https://github.com/DozaVisuals/doza-assist).
-
----
-
-**FCP Library Cleaner v0.8.0** is out now with the following improvements:
-
-- Cleanup Options: Added a "Delete All Temporary Files" button to quickly remove render, proxy, optimized, and optical flow files in a single click.
-- Library Import: Enhanced macOS integration allowing libraries to be imported by dragging and dropping them directly onto the application icon.
-- Translations: Expanded language support with new translations for German, Spanish, and Portuguese.
-- User Interface: Refined the interface for a more intuitive experience.
-- Error Handling: Improved internal logic to catch and display detailed error messages directly within the interface for better diagnostics.
-- Maintenance: Updated dependencies and refactored internal code architecture to improve stability and reliability.
-
-You can learn more and download from the [Mac App Store](https://apps.apple.com/app/fcp-library-cleaner/id6499542720).
-
----
-
-**Change List X v1.2.27** is out now with the following bug fix:
-
-- Critical bug fix for a crash caused by audio with no timecode
-
-You can learn more and download from the [Mac App Store](https://apps.apple.com/app/change-list-x/id694746044).
-
-[!button text="Discuss this news item" variant="info"](news/20260414/#discuss-this-page)
-
----
-
-!!!tip Sponsored
-Native Blackmagic RAW support in Final Cut Pro.<br />
-[Download BRAW Toolbox](https://brawtoolbox.fcp.cafe) today from the Mac App Store.
-!!!
-
----
-
-### [13th April 2026](/news/20260413)
-
-Happy Monday! 👋
-
-At 3AM tonight (Melbourne time) Blackmagic will be pushing out their NAB update video to the world. 🥳
-
-[![](/static/bmd-nab-2026.png)](https://www.blackmagicdesign.com)
-
-Whilst I most likely won't watch the video until a more sensible hour, like 6AM (unlike WWDC where I'll generally get up in the middle of the night) - Blackmagic's pre-NAB announcements are always super exciting and interesting.
-
-To give some backstory... Blackmagic Design was founded on 7 September 2001 by the amazing and seemingly unstoppable **Grant Petty**, in my hometown of **Melbourne, Australia**.
-
-![](/static/grant-petty.jpg)
-
-Blackmagic’s first breakthrough was not a cinema camera or an editing suite. It was **DeckLink**, launched in 2002: a capture card for Mac workflows that brought uncompressed 10-bit video into a price range that was startlingly low for the era.
-
-One official release framed the value proposition bluntly: **high-quality uncompressed video at US$995**.
-
-Later Blackmagic materials would describe DeckLink as having launched a broader revolution in affordability for post-production.
-
-![](/static/grant-petty-2.jpg)
-
-That detail matters because it reveals something fundamental about Grant’s operating style. He did not begin with a prestige product meant to impress the top end of Hollywood. He began at a pressure point: a technical bottleneck where price and capability were wildly out of balance.
-
-That pattern would repeat again and again over the next two decades. Blackmagic rarely behaved like a luxury manufacturer. It behaved like a company studying where incumbents had become complacent - then using engineering and cost discipline to collapse the old margin structure.
-
-Blackmagic became known as the company that brought high-end post production tools to the world.
-
-Grant has always been about bringing professional hardware to the masses. He makes products for EVERYONE - not the Hollywood elite.
-
-He grew up in a housing commission flat - his family didn't have much money.
-
-In a [Financial Review](https://www.afr.com/wealth/people/he-grew-up-in-a-housing-commission-now-he-s-worth-1-4b-20220712-p5b14k) article he explained:
-
-> “When you’ve come from that [humble] background, you realise that the world you’re in is too fat and too lazy and too slow and too greedy. You realise that what you actually have is a very nimble, unconstrained thing. And what you’re going to do is, basically, take over the whole industry.”
-
-Grant has described his early experience in television as a confrontation with a strange contradiction: the industry was full of creative people, but the tools were priced and structured in ways that concentrated power in a handful of large facilities.
-
-In the early 2000s, high-end post-production hardware could cost extraordinary sums, which meant much of the industry behaved less like a creative field and more like an expensive equipment-rental hierarchy.
-
-That insight became the foundation for Blackmagic Design.
-
-This is what makes the Blackmagic story so interesting. It was never just a product story. It was an argument about access.
-
-Grant was not trying merely to sell gear into an existing system. He wanted to alter who could participate in that system at all.
-
-The company’s enduring philosophy - professional capability at dramatically lower prices - makes the most sense when you see it not as a pricing strategy, but as a political philosophy of technology.
-
-Blackmagic’s products are designed to move power away from gatekeepers and toward editors, colourists, cinematographers, small studios, students, and eventually YouTubers, indie filmmakers, live producers, and entire classrooms.  ￼
-
-Many company histories become less interesting the moment the founder becomes a “visionary” in the vague corporate sense. Grant's story is more compelling because he never seems to have fully left the engineering bench behind.
-
-Profiles of Grant emphasize that he remained unusually close to the technical and operational guts of the business, including writing internal SQL code that helped run company systems. [CineD](https://www.cined.com/the-story-of-blackmagic-design-how-grant-petty-changed-the-industry/), drawing on [Forbes’](https://www.forbes.com/sites/schifrin/2022/04/11/how-an-aussie-from-the-housing-projects-became-a-billionaire-making-gear-for-next-gen-spielbergs/) reporting, described this as part of what makes Blackmagic so unusual: a founder-CEO still directly engaged in the architecture of how the company works.  ￼
-
-That detail helps explain Blackmagic’s culture. The company often comes across less like a brand-management machine and more like a deeply opinionated engineering organisation.
-
-Grant has consistently argued for practical knowledge over corporate polish, and for keeping decision-making close to the people who actually understand the tools and the users.
-
-[SmartCompany’s interview](https://www.smartcompany.com.au/entrepreneurs/blackmagic-design-founder-grant-petty-on-how-a-burning-revelation-led-him-to-create-his-300-million-video-technology-company/) with him captures that ethos clearly: he speaks less like a financier and more like a builder who distrusts distance between problem and solution.  ￼
-
-If you look at Blackmagic's branding - it's super slick. Every product photo is hyper stylised, and Photoshop'd to the max.
-
-You never see messy cables, to wear and tear on equipment - it always looks perfect.
-
-![](/static/blackmagic-hollywood.jpg)
-
-On the flip side, if you watch Blackmagic's previous NAB videos, like the below:
-
-[![](/static/blackmagic-nab-2025.jpg)](https://www.youtube.com/watch?v=GxX-Wnfi51k)
-
-It's just Grant talking directly to camera - constantly going off script - but always talking with an insane amount of product knowledge.
-
-He's always wearing his trademark black Blackmagic shirt.
-
-Unlike a modern Apple Keynote video, Grant and Blackmagic do something more like Steve Jobs - it's just Grant talking honestly and enthusiastically directly to his audience. And I love it.
-
-Despite being the CEO - Grant is INSANELY hands on, and I would guess that he probably knows more about Blackmagic's products, both inside and out, than anyone else in the world.
-
-Grant has built one of the most influential companies in modern screen production not by chasing glamour, but by attacking a simple problem over and over again.
-
-Why should the best creative tools be locked behind absurd prices? Why should the people with the strongest ideas have the weakest access?
-
-According to Petty’s own retellings, that frustration was not a side note. It was the mission.
-
-I've never actually had the pleasure or privilege of talking directly to Grant before (despite being in the same room as him many times in the past), but even just being in the same space as him, you certainly learn a lot.
-
-For example, I was editing and filming content for Pause Fest for several years in Melbourne, where Blackmagic was a major sponsor, and Grant was a special guest.
-
-You can watch his 2019 presentation at Pause Fest on [YouTube](https://www.youtube.com/watch?v=N_2G7EMK_lQ):
-
-[![](/static/grant-pausefest-video.jpg)](https://www.youtube.com/watch?v=N_2G7EMK_lQ)
-
-You can watch his 2025 presentation at Pause Fest on [YouTube](https://www.youtube.com/watch?v=xuKP5VecUj4):
-
-[![](/static/grant-pausefest-2025.jpg)](https://www.youtube.com/watch?v=xuKP5VecUj4)
-
-The first year I worked on Pause Fest, Blackmagic, as a major sponsor, supplied all the cameras and production equipment to film the conference - with all the labour being supplied by Swinburne University.
-
-Blackmagic's Engineers were on-location to train up students to film the live event.
-
-Blackmagic brought in some of their big production cameras and racks of gear.
-
-The students were trained, very quickly, on how to do each of their chosen tasks (i.e. camera operator, vision switcher, CCU operator, sound mixer, etc) by the Blackmagic team and set to work to film every main stage talk, with some of the most amazing speakers on the planet.
-
-The event was amazing, and the speakers on the stage were incredible, however what I found most interesting was observing Grant look at the setup.
-
-Even from afar, you could see the wheels were turning - "why do we need so many racks", "these cameras are too large", "we're running too many cables", etc.
-
-The Swinburne students filmed everything on the main stage, EXCEPT when Grant was talking - this is where the Blackmagic staff took over, and operated the cameras and switches.
-
-Then after this presentation, you could see all the Blackmagic team having a big debrief - what worked, what didn't.
-
-The next time I did Pause Fest, Blackmagic had smaller ATEM mixers, and smaller cameras. Their camera system and built-in comms, and could run everything over fibre.
-
-Grant had looked at the problems, and his incredible team solved them.
-
-The first year I did Pause Fest, the Swinburne students were also doing all the edits on-location, using iMac's supplied by Swinburne - editing in Adobe Premiere Pro.
-
-They didn't have any shared storage (only a single big Promise Pegasus), and the amount of data they were getting from each session was pretty insane, so I helped them interconnect all their edit suites with Thunderbolt connections, so they could more easily share data.
-
-The next year however, all the students were using DaVinci Resolve. But when Grant went into the editing room and saw the students working (again using the Promise shared over Thunderbolt), I could again see him looking at the situation and brainstorming.
-
-The next year or so, Blackmagic came out with the [Blackmagic Cloud Store](https://www.blackmagicdesign.com/products/blackmagiccloudstore).
-
-Again, Grant looked at the situation, identified the issues, then his team came out with new products to solve the issues.
-
-I was very fortunate to see this play out in real time, over the number of years. Each year Blackmagic came out with new products, to make their real world production experience easier.
-
-But as far as I can tell, Grant always looks at things from a traditional broadcast eye. He's not a filmmaker - he's a technician, who's quite happy to be deep within an OB truck patching SDI cables.
-
-Everything Blackmagic do, is very much with a broadcast eye - as opposed to a indie filmmakers eye - which is why we have things like the [Speed Editor](https://www.blackmagicdesign.com/products/davinciresolve/keyboard) and [Editor's Keyboard](https://www.blackmagicdesign.com/products/davinciresolve/keyboard) - which are very much tied into that broadcast/EVS-style world.
-
-The second act of the Blackmagic story is about expansion, but not in the usual startup sense.
-
-Rather than simply releasing adjacent products, the company began acquiring critical pieces of the professional production pipeline.
-
-In **2009**, Blackmagic bought the assets of **Da Vinci Systems**, one of the most important names in high-end colour correction.
-
-[![](/static/davinci-old.jpg)](https://www.youtube.com/watch?v=-UmLkGO7PaY)
-
-In **2010**, it acquired **Echolab**, bringing ATEM live production switchers into the fold.
-
-[![](/static/echolab.jpg)](https://www.youtube.com/watch?v=PmGmHxJX3Nk)
-
-In **2012**, it acquired **Cintel’s** assets.
-
-[![](/static/cinetel.jpg)](https://www.youtube.com/watch?v=O4pUc1PB-do)
-
-In **2014**, it acquired **eyeon Software**, maker of **Fusion**.
-
-[![](/static/fusion.jpg)](https://www.youtube.com/watch?v=1XvzmPKyaws)
-
-In **2016**, it acquired **Fairlight**, a storied Australian audio technology company. Blackmagic’s own release archive and announcements make that progression clear.  ￼
-
-[![](/static/fairlight.jpg)](https://www.youtube.com/watch?v=bDnxZHbHeE8)
-
-Fun fact, the **PYXIS** name actually came from Fairlight! I'm guessing Grant looked at the list of trademarks he owned, and decided to save some cash!
-
-Seen one by one, these look like smart deals. Seen together, they look like a map.
-
-Colour. Live switching. Film scanning. VFX compositing. Audio post.
-
-Blackmagic was not merely collecting brands. It was assembling an end-to-end production and post-production ecosystem.
-
-That is why DaVinci Resolve matters so much to the company’s identity. Resolve became the place where several of those acquired capabilities could converge into one integrated environment.
-
-By **2017**, Blackmagic was publicly describing DaVinci Resolve 14 as effectively three high-end applications in one: editing, colour correction, and Fairlight audio tools.  ￼
-
-That integration is one of Grant's most important achievements. Plenty of technology companies lower prices. Fewer manage to lower prices while also simplifying the workflow itself.
-
-Perhaps the clearest expression of Blackmagic’s worldview is what it did with Resolve.
-
-Da Vinci had long been associated with elite colour finishing. Under Blackmagic, Resolve was not just maintained; it was progressively transformed into a much broader platform and distributed in versions that dramatically widened access, including free and lower-cost editions in the early 2010s.
-
-Blackmagic announcements from 2011 document the release of DaVinci Resolve Lite and the company’s push to make the software available more broadly, including on Windows.  ￼
-
-This was classic Grant strategy: take a tool associated with elite post houses, repackage it for creative users, lower the price barrier, and expand the market by making the pie bigger rather than simply fighting over the old premium tier.
-
-[SmartCompany’s](https://www.smartcompany.com.au/entrepreneurs/blackmagic-design-founder-grant-petty-on-how-a-burning-revelation-led-him-to-create-his-300-million-video-technology-company/) profile of Grant captures this theme directly, including his view that creative ambition does not disappear just because the industry’s old economics are irrational.  ￼
-
-Blackmagic did not merely make professional tools cheaper. It changed expectations about what professional tools should cost.
-
-Side note... given that we're on FCP Cafe (and this is going massively down a rabbit hole) - back in 2009 I released a blog post titled, [Final Cut Studio 3 Predictions](https://fcp.cafe/blog/final-cut-studio-3-predictions/).
-
-Reading this back now, and it almost seems like the Blackmagic team read this and used it as a bible for DaVinci Resolve.
-
-For example:
-
-> So what will make this new FCX so different? Well, it’s our prediction that most of the Final Cut Studio (i.e. Final Cut Pro, Soundtrack Pro, Color, LiveType, etc.) will be merged into the one application. We predict a MASSIVE interface and workflow overhaul. No longer will you need to Send to Soundtrack Pro, or use XML workarounds to get your timeline into Color. Everything will be in the one “box”. In typical Apple style – we predict they’ll make things better, by making them substantially simpler.
->
-> So how the hell will this actually work? We believe the key is a new Universal Timeline and a set of different Rooms.
-
-This is basically what DaVinci Resolve has become.
-
-There are many successful hardware and software companies in media technology. Very few inspire the kind of loyalty Blackmagic does.
-
-Part of that is **practical**. The company has products across cameras, capture, switching, colour, storage, monitoring, and finishing.
-
-Part of it is **symbolic**. For a generation of creators, Blackmagic represents the moment professional production stopped feeling like a private club.
-
-Official company materials routinely describe DeckLink as revolutionary for affordability, and customer-facing narratives around Blackmagic products repeatedly frame the brand as giving smaller teams access to capabilities once reserved for major facilities.
-
-[CineD’s](https://www.cined.com/the-story-of-blackmagic-design-how-grant-petty-changed-the-industry/) summary of the company’s history makes the same point in broader terms: Blackmagic built high-quality tools for filmmakers without the traditional price tag.  ￼
-
-That does not mean every product launch has been perfect, or that the company has avoided controversy. But even critics usually concede the larger truth: Blackmagic shifted the industry’s centre of gravity.
-
-Once creators saw what was possible at Blackmagic prices, the old premium logic became much harder to defend.
-
-A good example of this is back in 2012, I wrote another blog post titled, [Blackmagic Cinema Camera](https://fcp.cafe/blog/blackmagic-cinema-camera/).
-
-The amazing Australian cinematographer [John Brawley](https://www.johnbrawley.com) - who's DOP on Shrinking, Bad Monkey, The Morning Show, etc. leant us his camera to just play with.
-
-This was the start of our love of Blackmagic Cameras.
-
-I was at university when the RED ONE first came out (I actually shot my [3rd year Uni film on it](https://www.youtube.com/watch?v=Wfmk7tLZSw0)) - but RED's were never really affordable for regular people.
-
-Blackmagic's cameras on the other hand, were cheap, yet still achieved absolutely beautiful images.
-
-Unrelated, there's a fun image from around that era:
-
-![](/static/blackmagic-and-r3d.jpg)
-
-Fun fact... if you go to the Blackmagic Forums, my 2017 [Frequently Asked Questions post](https://forum.blackmagicdesign.com/viewtopic.php?f=2&t=7952) is still pinned in the Camera Forums, haha.
-
-This love of Blackmagic cameras actually gave me my first professional software product that I released on the Mac App Store, [BRAW Toolbox](https://brawtoolbox.fcp.cafe).
-
-Over the years, I've worked pretty closely with the Blackmagic team - and their support has been INCREDIBLE.
-
-In the early days of BRAW Toolbox I had zero idea what I was doing - I knew very little about C++, I knew very little about Metal, I knew very little about codecs in general - but the team was always happy to answer my dumb questions, and help were they can.
-
-Another fun side-story... **Hook Stowers** is the "Frequency Wrangler" at Blackmagic - he looks after camera colour science, BRAW and other things at Blackmagic. Previously he was based in Melbourne, but now he's based in LA.
-
-Why oh why would you move from the most magical place on earth (Melbourne) to LA you might ask?
-
-Well, turns out, whilst [John Brawley](https://www.johnbrawley.com) has been shooting Shrinking for Apple, Hook has been grading it! 🤯
-
-![](/static/shrinking-01.jpg)
-
-![](/static/shrinking-02.jpg)
-
-![](/static/shrinking-03.jpg)
-
-![](/static/shrinking-04.jpg)
-
-![](/static/shrinking-05.jpg)
-
-![](/static/shrinking-06.jpg)
-
-![](/static/shrinking-07.jpg)
-
-...and it's beautiful.
-
-But back to Grant...
-
-The most interesting thing about Grant is not that he became wealthy, though profiles from [Forbes](https://www.forbes.com/sites/schifrin/2022/04/11/how-an-aussie-from-the-housing-projects-became-a-billionaire-making-gear-for-next-gen-spielbergs/) and the [Financial Review](https://www.afr.com/wealth/people/he-grew-up-in-a-housing-commission-now-he-s-worth-1-4b-20220712-p5b14k) note that Blackmagic’s success eventually made him a billionaire.
-
-The more important point is how unusual his route was: he built a global screen-technology company from **Melbourne** by serving the people who had historically been underestimated by the industry’s power structure.  ￼
-
-His story is ultimately about conviction in the hands of users.
-
-Grant seems to have understood earlier than most that when you make creative tools cheaper, you are not merely changing budgets.
-
-You are changing who gets to experiment, who gets to learn, who gets to fail, and who gets to become excellent.
-
-Lowering the cost of entry does not diminish an art form. Very often, it expands it.
-
-That is why Blackmagic Design matters.
-
-It is a case study in what happens when an engineer decides that the structure of an industry is itself a design problem.
-
-And once Grant saw that problem, he spent the next two decades building tools that made the old order harder and harder to justify.
-
-And I fricken love that.
-
-So the big question... what do we expect from Blackmagic's NAB video?
-
-Well, I think we'll definitely see Blackmagic expand into [Jumper](https://getjumper.io) territory and bring machine learning search to DaVinci Resolve.
-
-However, looking at Blackmagic's hiring for the last year - I do think that **cloud** will play a massive role, as they seem to be employing and searching for more **Golang** programmers than C++ programmers these days.
-
-I think a big focus of this years NAB will be camera to cloud - going directly from Blackmagic Cameras to Blackmagic's Cloud Storage to Blackmagic's local on-premises shared storage, and straight into DaVinci Resolve.
-
-Whilst Apple has been avoiding collaboration in Final Cut Pro (and even between iPad and Mac) like the plague - I think Grant see's collaboration as a REALLY important thing to solve.
-
-I've written about this before:
-
-> The problem with Final Cut Pro is that had some awesome ideas to simplify things, and made the frontend slick and amazing, but under the hood everything’s not really designed for purpose. The creatives had more power than the engineers.
->
-> Whereas Blackmagic is almost the opposite - the engineers rule the land, so you have incredible technology under the hood, but the frontend also looks like a spaceship.
->
-> Blackmagic really has built the most amazing platform that continues to improve at a dramatic pace because under the hood, they have the power, tools and technology to do anything. They have an amazing ML platform, amazing colour science pipeline, a true multi-user collaborative database backend, a powerful cloud platform, and it works across Mac, Windows and Linux. They also have some of the smartest engineers across every aspect of the film and television industry from acquisition to delivery.
->
-> Apple on the other hand struggle with performance of large timeline, struggle with audio thumbnails, struggle with third party audio effects (despite using Apple’s own Audio Units as the plugin infrastructure) and struggle to play nicely with third party developers. I’m not sure how fixable these problems are, and how much of a priority it is for Apple to fix, or if they’ll just continue to wait until hardware gets faster and faster.
->
-> As Blackmagic continues to add more ML features and workflow improvements, and more people actually start using Resolve’s Edit page for creative editing, Blackmagic will continue to iterate and improve based on real-world feedback.
->
-> I think there’s a tipping point where Resolve’s advantages will eventually outweigh FCP’s - but it won’t be because of a single feature or change - it’ll be because Resolve makes the whole pipeline easier, with the ability to edit footage whilst camera’s still rolling, on-device ML syncing and logging, real collaborative editing, and powerful delivery tools - the one-stop-shop.
-
-Final Cut Pro definitely allows me to be the most creative and have the most fun. With Resolve, I feel like I’m driving a spaceship, whereas Final Cut Pro feels like I’m playing a fun musical instrument.
-
-I can do things faster which leaves me more time to experiment and be creative.
-
-Whilst I have the upmost respect for DaVinci Resolve - for now... it's not the most fun tool to play with.
-
-Hopefully Grant can eventually change that. Time will tell.
-
-You can watch this great interview of Grant by **The Interview** on [YouTube](https://www.youtube.com/watch?v=ZTJFXSNl6YE):
-
-[![](/static/grant-the-interview.jpg)](https://www.youtube.com/watch?v=ZTJFXSNl6YE)
-
-You can watch this great interview of Grant by **Conversation Bytes** on [YouTube](https://www.youtube.com/watch?v=xBxy3q-xe94):
-
-[![](/static/conversation-bytes-grant.jpg)](https://www.youtube.com/watch?v=xBxy3q-xe94)
-
-You can read more about Grant Petty below (a lot of which I reference to above as I was doing some digging):
-
-- [CineD: The Story of Blackmagic Design – How Grant Petty Changed the Industry (13th April 2022)](https://www.cined.com/the-story-of-blackmagic-design-how-grant-petty-changed-the-industry/)
-- [The Australian Financial Review: "Stop caring about how you look or what people think of you - and focus" (20th July 2022)](https://www.afr.com/wealth/people/he-grew-up-in-a-housing-commission-now-he-s-worth-1-4b-20220712-p5b14k)
-- [Forbes: How An Aussie From The Housing Projects Became A Billionaire Making Gear For Next-Gen Spielbergs (11th April 2022)](https://www.forbes.com/sites/schifrin/2022/04/11/how-an-aussie-from-the-housing-projects-became-a-billionaire-making-gear-for-next-gen-spielbergs/)
-- [SmartCompany: Blackmagic Design founder Grant Petty on how a “burning revelation” led him to create his $300 million video technology company (11th July 2017)](https://www.smartcompany.com.au/entrepreneurs/blackmagic-design-founder-grant-petty-on-how-a-burning-revelation-led-him-to-create-his-300-million-video-technology-company/)
-
-Somewhat related, in other crazy Melbourne news, **Atomos** recently announced the acquisition of **Flanders Scientific (FSI)**, one of the most respected names in professional reference monitoring.
-
-Colourists and video editors all over the world LOVE their Flanders Scientific monitors - so this is big news!
-
-**Bram Desmet** (CEO & GM Flanders Scientific, Inc.) [writes](https://www.linkedin.com/posts/bram-desmet-9965582_extremely-excited-to-finally-be-able-to-share-activity-7449259607509708800-QVIe):
-
-> Extremely excited to finally be able to share this news!
->
-> Joining ATOMOS is a significant and exciting moment for Flanders Scientific. FSI was built on the simple premise that professionals responsible for image fidelity deserve tools they can trust. That standard has never changed, and it won't. What this partnership gives us is the infrastructure and reach to stand behind that promise for more customers, in more markets, more effectively than we could on our own.
->
-> FSI will continue to operate as a distinct brand within the Atomos group, with the same team, same products, and same commitment to the work we do together. I'm excited about what we can deliver jointly, not just for the broadcast, DIT, and colorist communities we have always served, but for the broader production world that Atomos reaches every day.
->
-> Everything our customers have valued about working with FSI remains in place, now with the additional backing, resources, and talent of the Atomos team.
->
-> A special thank you to Peter Barber and the entire Atomos team for putting their trust in us and sharing our vision for building something truly special together. I'm more invigorated than ever and so looking forward to the road ahead.
-
-For those that don't know, Atomos was founded in 2010 by Jeromy Young & Ian Overliese after both leaving Blackmagic because they disagreed with Grant Petty's business plans.
-
-Blackmagic and Atomos have always had a BIG rivalry.
-
-You can watch this amazing **Frame Voyager** documentary on YouTube, titled **The DISTURBING history of ATOMOS**:
-
-[![](/static/frame-voyager-atomos.jpg)](https://www.youtube.com/watch?v=nHiokt2g94E)
-
-For those that don't know, **Estelle McGechie** mentioned in the video above was ALSO born in Melbourne (are we seeing a pattern here?!), and has an INCREDIBLE CV including:
-
-- 2006-2009: Video Engineering & Workflow Specialist @ Disney
-- 2004-2010: Product Marketing, Professional Video Applications @ Apple
-- 2013-2019: Senior Manager, Worldwide Product Development and Product Marketing @ Apple (responsible for Final Cut Pro)
-- 2019-2020: Senior Director - Global Head of Video, Creativity and Productivity @ Logitech
-- 2020-2021: Vice President Marketing @ Frame.io
-- 2021-2023: Product Advisor @ Hedge
-- 2023-2024: Vision Pro Engineering Program Manager @ Apple
-- 2024-2026: Vision Pro Strategic Partnerships Manager, Production Technology & Cameras @ Apple
-
-What's even more interesting though is that in **2025**, two-time Atomos CEO **Jeromy Young** was replaced with **Peter Barber**, who was also a co-founder of Blackmagic Design. 🤯
-
-Jeromy Young remains at Atomos as a non-executive director.
-
-You can read more about this on [PetaPixel](https://petapixel.com/2025/05/06/two-time-atomos-ceo-jeromy-young-replaced-by-co-founder-of-blackmagic-design/).
-
-You can real the full press release on the [Atomos site](https://www.atomos.com/2026/04/07/flanders-scientific-aquisition/).
-
-Pretty crazy to think Blackmagic, Atomos and [Rode](https://rode.com) are all Australian companies hitting well above their weight - and that there's so many talented Aussie's in Apple as well! 🦘
-
-How crazy would it be if Blackmagic, Atomos and Rode all combined. 🤯
-
----
-
-**SpliceKit v3.1.7** is out now!
-
-This release includes a new amazing feature, **Sections**.
-
-- Sections bar for timeline song structure, add default transition to all clips command, fuzzy search stop-word handling
-
-You can watch it in action on [YouTube](https://www.youtube.com/watch?v=plirvqHe6o0):
-
-[![](/static/splicekit-sections-youtube.jpg)](https://www.youtube.com/watch?v=plirvqHe6o0)
-
-You can download and learn more on the [SpliceKit Website](https://splicekit.fcp.cafe).
-
----
-
-**Production's Best Friend** is out now by the amazing team at [Intelligent Assistance](https://www.intelligentassistance.com).
-
-Interestingly, Production's Best Friend is an eventual replacement for [Producer's Best Friend](https://www.intelligentassistance.com/productions-best-friend/).
-
-Producer's Best Friend is currently built for Intel Mac's and only runs on Apple Silicon with Rosetta 2, which is being removed in [macOS 28](https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment/).
-
-![](/static/producers-best-friend-activity-monitor.png)
-
-You can watch an introduction video on [YouTube](https://www.youtube.com/watch?v=-00a6BpQf2M):
-
-[![](/static/productions-best-friend.jpg)](https://www.youtube.com/watch?v=-00a6BpQf2M)
-
-The website says:
-
-> Stop building production reports by hand.
-> Production’s Best Friend turns your Projects into a professional Excel spreadsheet — instantly.
->
-> Whether you’re the editor generating it, the coordinator submitting it, or the producer signing off on it — Production’s Best Friend speaks everyone’s language.
->
-> - Generate clip lists, shot lists and track-accurate sequence reports instantly
-> - Deliver editorial metadata to VFX, audio, QC, grading, legal and archive teams
-> - Capture effects, transitions and markers — perfect for editorial turnovers
-> - Designed for Final Cut Pro
-> - Exports clean Excel for producers, coordinators and post teams
-
-Purchase Options:
-
-- Monthly for $19.99
-- One Year for $129.99
-- Three Years for $199.99
-
-At $19.99 a month, Production’s Best Friend costs less than an hour of a post coordinator’s time and saves many.
-
-Or save 46% on an annual plan and reduce admin.
-
-You can learn more on the [Production's Best Friend website](https://www.intelligentassistance.com/productions-best-friend/).
-
-[!button text="Discuss this news item" variant="info"](news/20260413/#discuss-this-page)
-
----
-
-!!!tip Sponsored
-Gyroscope Stabilisation in Final Cut Pro.<br />
-[Download Gyroflow Toolbox](https://gyroflowtoolbox.fcp.cafe) today from the Mac App Store.
 !!!

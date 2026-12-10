@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 12:59:18 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 08:33:02 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 12:59:18 GMT</pubDate>
+        <pubDate>Thu, 10 Dec 2026 08:33:02 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25987,6 +25987,211 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#9th-december-2026</link>
             <guid isPermaLink="false">9th December 2026</guid>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[10th December 2026]]></title>
+            <description><![CDATA[<p>Well, yesterday was an unexpectedly MASSIVE day. 🤯</p>
+<p>First up, as <a href="/news/20261209/">explained yesterday</a>, <strong>Kredi Gyro</strong> entered the game - which was weird and unexpected.</p>
+<p>Nariman Gafurov also released his own Gyroflow app. It seems yesterday was the day that everyone got into gyroscope metadata!</p>
+<p>Then later in the day, something even more surprising happened. 😮</p>
+<p>Blackmagic very quietly announced <strong>Blackmagic RAW v6.1</strong>, with one MAJOR line in the release notes:</p>
+<ul>
+<li>Adds support for Panasonic SHX1 Blackmagic RAW clips.</li>
+<li>Adds support for Sony FX6 Blackmagic RAW clips.</li>
+<li><strong>Adds support for Apple Media Extensions.</strong></li>
+</ul>
+<p>Yes, after first announcing it back in <a href="/news/20241113">13th November 2024</a> at the <strong>2024 FCP Creative Summit</strong>, two years later, it's <em>finally</em> out. 🤯</p>
+<p><strong>BRAW Toolbox v3.0.0 (Build 84)</strong> was released on <strong>Wednesday 22nd April 2026</strong>, with the first ever Media Extension on the Mac App Store.</p>
+<p>Jump forward to last night, and now Blackmagic has released a Media Extension into the world totally for <strong>free</strong>.</p>
+<p>When enabled, you get a set of powerful RAW controls directly within Final Cut Pro:</p>
+<p><img src="/static/blackmagic-raw-inspector.png" alt=""></p>
+<p>In comparison, here's BRAW Toolbox RAW Inspector:</p>
+<p><img src="/static/braw-toolbox-inspector.png" alt=""></p>
+<p>For MOST users, the Blackmagic RAW implementation is probably good enough.</p>
+<p>It doesn't seem to have any de-bayer controls, however the performance seems really solid.</p>
+<p>Whilst it uses the official Blackmagic RAW SDK, it's using an undocumented <code>IBlackmagicRawMediaExtensionsFlow2</code> interface.</p>
+<p>It seems they've optimised their BRAW SDK specifically for Media Extensions!</p>
+<p>So is BRAW Toolbox now redundant? Nah, I don't think so - especially if you're working with Blackmagic RAW Immersive clips.</p>
+<p>BRAW Toolbox has DEEP Immersive integration, which is why Apple demoed it at their Apple Immersive Event.</p>
+<p><img src="/static/dashwood-immersive.jpg" alt=""></p>
+<p>The Blackmagic RAW Media Extension will just display the left eye for Immersive clips, and offers no workflow for Immersive in Final Cut Pro.</p>
+<p>So, for now, BRAW Toolbox remains the go-to tool for professionals really pushing the boundaries and image quality of Blackmagic RAW.</p>
+<p>However, for most casual Final Cut Pro users, unless you already own BRAW Toolbox, there's probably very little incentive to upgrade to BRAW Toolbox unless you need maximum quality, better playback controls, a better QuickLook Plugin or Immersive workflows.</p>
+<p>I do REALLY care about BRAW Toolbox and want it to continue to grow and improve, and the proof is in the pudding...</p>
+<p>Yesterday I released <strong>BRAW Toolbox v4.1.0 (Build 111)</strong> which contains the following:</p>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Updated the Vision Pro icon. Thanks Matthew Skiles - you're awesome!</li>
+<li>Updated from Blackmagic RAW SDK v6.0 to v6.1. Thanks Blackmagic team!</li>
+<li>Added support for Panasonic SHX1 Blackmagic RAW clips.</li>
+<li>Added support for Sony FX6 Blackmagic RAW clips.</li>
+<li>Renamed the Workflow Extension to &quot;BRAW Toolbox (Legacy)&quot; and added an explanation when first launching it.</li>
+</ul>
+<p><strong>🐞 Bug Fix:</strong></p>
+<ul>
+<li>Fixed a potential crash. Thanks for reporting Garrett Batty!</li>
+</ul>
+<p>I'm continuing to improve BRAW Toolbox, and am very focussed on making it the most performant Media Extension.</p>
+<p>Currently in our initial testing, whilst BRAW Toolbox beats Blackmagic in a lot of speed tests, the official Blackmagic solution also has the edge in some situations - so I'll continue to optimise.</p>
+<p>I also have a HEAP of Immersive features currently in the pipeline that I'm SUPER excited about.</p>
+<p>And just when I thought that the Blackmagic RAW Media Extension was going to be the big news of the day, CommandPost was finally approved on the Mac App Store! 🥳</p>
+<p>This has been LONG journey.</p>
+<p>The first time we ever submitted CommandPost to the Mac App Store was back on <strong>7th August 2025</strong>. 🫠</p>
+<p>However, CommandPost v3 is totally different to <strong>CommandPost v2.0.0 (Build 1)</strong> build we submitted last year - it's a complete re-write and re-design in Swift.</p>
+<p>Thanks to all the improvements in Swift, Swift UI, macOS Frameworks, and of course, the power of LLMs, I've been able to jam a HUGE amount into CommandPost v3 in a pretty short period of time.</p>
+<p>This is mostly because the CommandPost v2 building blocks were so strong - everything in CommandPost v2 is incredibly well documented... in Lua.</p>
+<p>The version that finally hit the Mac App Store was <strong>CommandPost v3.1.3 (Build 8187)</strong>, which includes:</p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added <strong>Live A/V Output Remote Streaming</strong> to stream real-time Final Cut Pro A/V Output to Apple Vision Pro, iPhone and iPad, including HDR, 360° and stereoscopic timelines over Wi-Fi or Developer Strap.</li>
+<li>Added <strong>Final Cut Pro Team Collaboration</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3553">#3553</a>) to package, merge and synchronise Final Cut Pro library and event changes with versioned snapshots, SHA-256 open-library safety guards and built-in conflict review. Thanks fleelife!</li>
+<li>Added <strong>External Action Bridge &amp; Optional Plugins</strong> with an opt-in loopback bridge in Settings, interactive Allow pairing and sensitive-action gating, plus optional notarised User-Domain <code>.pkg</code> installers on the <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8187">3.1.3-build-8187 release</a> for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-StreamDeck-Plugin-3.1.3-8187.pkg">Elgato Stream Deck</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Logitech-Plugin-3.1.3-8187.pkg">Logitech Options+ &amp; Loupedeck 6.x</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Raycast-Plugin-3.1.3-8187.pkg">Raycast</a>. Thanks Scott Simmons!</li>
+<li>Added <strong>Apple Motion Quick Look Extensions</strong> for Finder thumbnails and animated Quick Look views of <code>.motn</code>, <code>.moti</code>, <code>.moef</code> and <code>.motr</code> files rendered through CommandPost Helper.</li>
+<li>Added a floating <strong>Tangent Ripple HUD</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3608">#3608</a>) displaying assigned Ripple controls and live control values. Thanks Iain Anderson!</li>
+<li>Added <strong>Analogue Stick Dead Zones &amp; Threshold Triggers</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3610">#3610</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3612">#3612</a>), including per-controller analogue dead zones, clearer Speed vs Move assignment guidance and configurable one-shot threshold triggers on analogue sticks, triggers, sliders and faders. Thanks Iain Anderson!</li>
+<li>Added <strong>Lightroom Classic Develop Temperature</strong> Set, Adjust and Reset actions for global Develop Temperature. Thanks Iain Anderson!</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Improved dial and trackball responsiveness on <strong>Tangent Ripple</strong> and <strong>Blackmagic Micro Color Panel</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3608">#3608</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3547">#3547</a>). Thanks Iain Anderson!</li>
+<li>Cached active <strong>Final Cut Pro Command Set</strong> lookup to eliminate rapid-trigger timeouts and preserve ordered trigger bursts (<a href="https://github.com/CommandPost/CommandPost/issues/3611">#3611</a>). Thanks Iain Anderson!</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed <strong>Korg nanoKONTROL2</strong> <code>CTRL</code> port matching and generic MIDI CC button learning (<a href="https://github.com/CommandPost/CommandPost/issues/3609">#3609</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3613">#3613</a>). Thanks Iain Anderson!</li>
+</ul>
+<p>However, this build is a few behind... our TestFlight users have already tested...</p>
+<p><strong>CommandPost v3.1.4 (Build 8188)</strong>:</p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added deep <strong>Adobe Audition 2027</strong>, <strong>Adobe Lightroom (Desktop)</strong> and <strong>Adobe Animate 2027</strong> support with native typed actions, shortcuts, menus, state feedback and starter control surface layouts for all three applications, keeping Lightroom desktop separate from Lightroom Classic.</li>
+<li>Added <strong>Canon <code>.rmf</code> Cinema RAW Controls</strong> in Final Cut Pro with clean-room Media Extension RAW processing (10 parameters, 7 output colour spaces and persistent sidecars).</li>
+<li>Added <strong>Automations Duplication &amp; Inline Creation</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3614">#3614</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3615">#3615</a>) to duplicate whole automations and individual steps (including nested steps), and create a new automation seeded with the selected action directly from the binding editor. Thanks Iain Anderson!</li>
+<li>Added <strong>Multi-Mac Companion Pairing &amp; Vision Pro Control Access</strong> on iPhone, iPad and Apple Vision Pro so you can pair with another Mac or switch between paired Macs without forgetting existing pairings, follow the active paired Mac for Live A/V Output, and open Settings or Control Surface directly from the Vision Pro A/V Monitor bottom ornament and status overlay.</li>
+<li>Published all seven matching signed and notarised companion installers on the <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8188">3.1.4-build-8188 release</a>: <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Helper-3.1.4-8188.dmg">CommandPost Helper</a>, Apple Motion plug-ins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Resolve-3.1.4-8188.pkg">DaVinci Resolve</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Premiere-3.1.4-8188.pkg">Adobe Premiere Pro</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Avid-3.1.4-8188.pkg">Avid Media Composer</a>, plus External Action Plugins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-StreamDeck-Plugin-3.1.4-8188.pkg">Elgato Stream Deck</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Logitech-Plugin-3.1.4-8188.pkg">Logitech Options+ &amp; Loupedeck 6.x</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Raycast-Plugin-3.1.4-8188.pkg">Raycast</a>.</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Defaulted newly assigned <strong>Blackmagic Micro Color Panel</strong> relative controls to <code>0.1</code> sensitivity (<a href="https://github.com/CommandPost/CommandPost/issues/3616">#3616</a>). Thanks Iain Anderson!</li>
+<li>Hardened execution deadlines, cancellation, queues, host panels and error handling across Final Cut Pro, Adobe Creative Cloud, DaVinci Resolve, Avid Media Composer, Capture One, Toon Boom, Everyday Mac, Creator Studio and Core Bridges.</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed false host-language mismatch errors in <strong>Lightroom Classic</strong> and automatically resolved Library and Develop module <code>Settings</code> counterparts (such as <code>Paste Settings from Previous</code>) (<a href="https://github.com/CommandPost/CommandPost/issues/3616">#3616</a>). Thanks Iain Anderson!</li>
+<li>Resolved <strong>Apple Vision Pro A/V Output</strong> VideoToolbox encoder crashes, Vision Pro black-screen recovery, clean-feed IOSurface pool exhaustion, Final Cut Pro audio capture, unexpanded overlay fallback tokens and locale formatting on ports and process IDs.</li>
+<li>Fixed <strong>Apple Motion</strong> plug-in animated template parameter XML curve patching, Adobe Premiere Pro frame-0 scrubbing stalls and Dark Mode contrast in Edit Template Settings.</li>
+</ul>
+<p><strong>CommandPost v3.1.4 (Build 8189):</strong></p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added <strong>Multi-Display ProRes Screen Recording &amp; 5-Angle Final Cut Pro Multicam</strong> to record left and right 5K displays (plus optional bottom-right webcam picture-in-picture) alongside webcam video and Sound Devices MixPre audio to ProRes, then build a DTD-valid five-angle Final Cut Pro multicam timeline directly in a new or existing library.</li>
+<li>Added <strong>Universal Pasteboard &amp; Motion Template Relinker</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/47">#47</a>, <a href="https://github.com/CommandPost/CommandPost/issues/3049">#3049</a>, <a href="https://github.com/CommandPost/CommandPost/issues/2785">#2785</a>) to convert copied Final Cut Pro items for Apple Motion and Apple Motion <code>OZPasteListType</code> back to Final Cut Pro, convert Final Cut Pro clips and keyframes for Adobe Premiere Pro and After Effects, inspect active pasteboard formats and relink missing Motion Templates directly on the pasteboard.</li>
+<li>Added <strong>Copy Table Under Pointer</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/2448">#2448</a>) to copy any table or outline beneath the mouse cursor as TSV or RFC 4180 CSV via CommandPost Helper.</li>
+<li>Added <strong>Edit Clip in Adobe Audition</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/1891">#1891</a>) to resolve a selected Final Cut Pro timeline or browser clip's media file and open it directly in Adobe Audition.</li>
+<li>Added a <strong>Scan For Motion Templates</strong> button in Settings and an assignable <code>fcp.content.rescan</code> action so newly installed templates and presets can be rescanned on demand (<a href="https://github.com/CommandPost/CommandPost/issues/3618">#3618</a>). Thanks TechMixr!</li>
+<li>Published all seven matching signed and notarised companion installers on the <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8189">3.1.4-build-8189 release</a>: <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Helper-3.1.4-8189.dmg">CommandPost Helper</a>, Apple Motion plug-ins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Resolve-3.1.4-8189.pkg">DaVinci Resolve</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Premiere-3.1.4-8189.pkg">Adobe Premiere Pro</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Avid-3.1.4-8189.pkg">Avid Media Composer</a>, plus External Action Plugins for <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-StreamDeck-Plugin-3.1.4-8189.pkg">Elgato Stream Deck</a>, <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Logitech-Plugin-3.1.4-8189.pkg">Logitech Options+ &amp; Loupedeck 6.x</a> and <a href="https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Raycast-Plugin-3.1.4-8189.pkg">Raycast</a>.</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Sped up <strong>Blackmagic Micro Color Panel</strong> and <strong>Tangent Ripple</strong> colour wheel updates when no clip is selected (playhead target) via an anchored playhead fast path, and raised Tangent Ripple outer trackball normal sensitivity to match Midtones and Micro Color Panel (<a href="https://github.com/CommandPost/CommandPost/issues/3617">#3617</a>). Thanks Iain Anderson!</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed saved <code>.effectsPreset</code> items failing as unavailable in Final Cut Pro, traversed non-localised and symlinked Motion Template directories safely and improved preset category resolution (<a href="https://github.com/CommandPost/CommandPost/issues/3618">#3618</a>). Thanks TechMixr!</li>
+<li>Fixed inline <strong>Automation</strong> step and numeric parameter edits being lost on navigation or duplication by automatically debouncing and flushing live edits and adding <code>Cmd+S</code> save without affecting modal binding sheets (<a href="https://github.com/CommandPost/CommandPost/issues/3619">#3619</a>). Thanks TechMixr!</li>
+</ul>
+<p>...and the version currently sitting in Mac App Store Review, <strong>CommandPost v3.1.4 (Build 8190):</strong></p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added direct USB and Bluetooth support for the <strong>XPPen Pilot Pro Editing Console</strong> (<code>ACC02-A</code>), verified <strong>Ulanzi Deck Dock D200H</strong> support (<a href="https://github.com/CommandPost/CommandPost/issues/3520">#3520</a>), and added the <strong>Razer Stream Controller X</strong>. Thanks Scott Simmons and captvid-cmd!</li>
+<li>Added <strong>Multi-NLE Interactive Streaming &amp; Native Clean Feeds</strong> to stream interactive windows (with per-app audio, saved crop regions and View-Only click protection) from Final Cut Pro, Adobe Premiere Pro, DaVinci Resolve and Avid Media Composer to Apple Vision Pro, iPad and iPhone, plus native Clean Program / A/V Output feeds via the new <strong>Adobe Mercury Transmit</strong> plug-in (Premiere Pro, After Effects and Audition) and built-in <strong>Avid Media Composer SRT</strong> ingest with automatic NLE failover.</li>
+<li>Added <strong>Pro 2D Scopes &amp; Apple Vision Pro Volumetric 3D Scopes</strong> (including a dedicated Vision Pro Scopes window with 3D Colour Cube and 3D Hectorscope) alongside <strong>Customisable Companion Gestures</strong> across Apple Vision Pro (Shared Space &amp; dual-hand Full Space with safety clutch), iPad/iPhone multi-touch pads and Apple Watch (Digital Crown, Double-Tap and clutched wrist motion).</li>
+<li>Added deep <strong>Avid Pro Tools</strong> support with 178 direct actions (transport, edit modes, tools, zoom presets and custom commands), 543 menu actions, automation event triggers and tailored starter layouts.</li>
+<li>Added a companion <strong>Cinema Format Reader</strong> Media Extension supporting ARRI ARRIRAW (<code>.ari</code> and <code>.mxfcp</code>), Phantom (<code>.cine</code>), Magic Lantern (<code>.mlv</code>), Lossless JPEG CinemaDNG, Nikon N-RAW (<code>.nev</code>) and R3D NE (<code>.r3dcp</code>).</li>
+<li>Added a major <strong>Control Surface &amp; Loupedeck Pro Upgrade</strong>:
+<ul>
+<li><strong>Interactive Virtual Device Simulator</strong> across 40+ modelled surfaces, <strong>Settings Preview Mode</strong> (previewing the selected app layout on connected surfaces while editing in Settings), unified <strong>Device Doctor</strong>, and <strong>Control Surface Party Mode</strong> in Settings (festive lights, motorised faders and <em>Jingle Bells</em> across all connected surfaces).</li>
+<li><strong>Two-State Toggle</strong> keys, <strong>N-State</strong> buttons, <strong>Companion Device Groups</strong> (multi-deck sync), <strong>Loupedeck CT</strong> interactive 240×240 wheel widgets (2D colour wheel, live slider ring and haptic list scrub) and hardware <strong>Fn</strong> Hold/Latch shift layer, per-dial side <strong>Strip Tap</strong> zones with Bar/Arc gauges, <strong>Loupedeck Live S</strong> dial overlays, independent knob pages, <strong>Reusable Dial Presets</strong>, <strong>TogglePage / Select &amp; Last Profile</strong> actions, <strong>Dim mode</strong> and <strong>Console Sleep/Lock Blackout</strong> with self-healing wake recovery.</li>
+<li>Multi-layer <strong>Icon Designer</strong> templates and custom SVG/PNG <strong>Icon Packs</strong>, per-bank <strong>Page Wallpapers</strong>, cross-model <code>.cplayout</code> import, a checksum-verified <strong>Community Profiles</strong> browser, and expanded <code>.lp5</code> profile import.</li>
+</ul>
+</li>
+<li>Added a major <strong>Final Cut Pro &amp; Workflow Extension Suite</strong>:
+<ul>
+<li><strong>14 Editor Quick-Win Actions</strong> (including Match Frame Multicam to Source and Reverse Match Frame), opt-in <strong>Auto-Trim to Selected Clip</strong> on pasted items/titles/generators, a curated <strong>Final Cut Pro Advanced Preferences</strong> pane, <strong>Floating Timeline Quick-Toggle Strip</strong>, <strong>Live Timeline Minimap</strong>, <strong>Quick-Title &amp; Quick-Inspector HUDs</strong>, <strong>Bounce in Place</strong> and <strong>1-Click Save Video Thumbnail</strong>.</li>
+<li><strong>Workflow Extension</strong> upgrades adding a Master File Browser, opt-in Clipboard History Manager, Per-Library/Project Notes &amp; PDF HUD, and an Always-Visible Project Tabs Bar.</li>
+<li>Sandboxed <strong>Pro Media, Audio &amp; Post-Production Toolkits</strong>: Trimmed Media Manager, Offline Cross-Library Searchable Database, Complete Project Dependency Archiver, Force Relink &amp; Volume Path Remapper, Final Cut Pro Crash Report &amp; Plug-in Culprit Analyser, Offline Audio Ducker, MarkerToolbox exports (CSV/Markdown/YouTube/PDF and Gap Marker Track), Batch Multicam Flatten and 1-Click Send to Logic Pro.</li>
+</ul>
+</li>
+<li>Added <strong>Beat Grid Markers, Footage Sync, NLE Project Toolkits &amp; Media Integrity</strong> (all sandboxed): offline beat/downbeat markers and Cut-to-Beat QC, upgraded audio cross-correlation and clock-drift sync, offline <strong>Premiere Pro</strong> (<code>.prproj</code>/<code>.mogrt</code>/proxy) and read-only <strong>DaVinci Resolve</strong> (<code>.drp</code>/<code>.drt</code>/<code>.dra</code>) project toolkits, <strong>ASC MHL v2.0</strong> and legacy <code>.mhl</code> verification with MHL-safe Finder Batch Rename, a <strong>Camera Telemetry Inspector</strong>, dark/print HTML-to-PDF reports, cloud-evicted media and mount guards, and AI/MCP visual QC tools.</li>
+<li>Added native sandboxed <strong>Slack</strong>, <strong>Discord</strong>, <strong>OBS Studio</strong> (WebSocket 5), <strong>Elgato Key Light</strong>, <strong>Home Assistant</strong> and <strong>WLED</strong> actions, <strong>OffShoot Pro / EditReady Pro / LucidLink</strong> automations, <strong>Capture One</strong> custom shortcut sets, <strong>Lightroom Classic</strong> export presets and module-following banks, and <strong>Claude Code / Codex</strong> live status &amp; haptic keys.</li>
+<li>Added <strong>Live-Saving Automations</strong> (with context menu, search, filtering, sorting and <code>.cpautomation</code> import/export), <strong>Any SF Symbol / Emoji / Icon Designer</strong> profile icons, live <strong>Stopwatch</strong>, custom audio <strong>Soundboard</strong> toggle, <strong>Mac System Meters</strong> &amp; Clock/Date widgets, CoreAudio active-device lit keys, and an <strong>MCP Safety Net</strong> (pre-mutation backups, Undo and sensitive-action approvals).</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Added separate <strong>Turn Left / Turn Right</strong> dial actions in Settings so dials can trigger independent actions in each direction (<a href="https://github.com/CommandPost/CommandPost/issues/3624">#3624</a>). Thanks Jonathan Kesselman!</li>
+<li>Added smooth 2D and diagonal dragging on the <strong>Loupedeck CT</strong> wheel touchscreen (<a href="https://github.com/CommandPost/CommandPost/issues/3625">#3625</a>). Thanks Nariman Gafurov!</li>
+<li>Remembered each open and browse file dialog’s last folder independently, audited default control surface layouts across all models (including iPad starter banks), and added diagram zoom (50–300%) with hover tooltips, <strong>Try Action</strong>, Copy/Paste Bank, Duplicate Profile, live running/focused dots on App Launcher keys, RGB565 dithering, Loupedeck haptic safety guards and CT outer-rim ghost-touch filtering.</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed <strong>Adobe Audition</strong> editor focus detection and <strong>Yamaha CC1</strong> starter mappings (<a href="https://github.com/CommandPost/CommandPost/issues/3620">#3620</a>). Thanks E-nigma-77!</li>
+<li>Fixed <strong>Blackmagic Micro Color Panel</strong> and <strong>Tangent Ripple</strong> colour wheels slowing down with no timeline clip selected when Browser items are selected (<a href="https://github.com/CommandPost/CommandPost/issues/3621">#3621</a>). Thanks Iain Anderson!</li>
+<li>Fixed <strong>Final Cut Pro Audio Inspector</strong> volume actions failing under French and other non-English region settings (<a href="https://github.com/CommandPost/CommandPost/issues/3624">#3624</a>). Thanks Jonathan Kesselman!</li>
+<li>Fixed intermittent <strong>Final Cut Pro Adjust Custom Speed</strong> updates during rapid <strong>Loupedeck CT</strong> wheel turns (<a href="https://github.com/CommandPost/CommandPost/issues/3625">#3625</a>). Thanks Nariman Gafurov!</li>
+<li>Fixed <strong>Full Disk Access</strong> detection and recovery on macOS 26.7.3 / 27.3 and updated CommandPost to cleanly quit <strong>CommandPost Helper</strong> whenever CommandPost quits.</li>
+<li>Fixed a Settings window minimum-width overflow caused by the Final Cut Pro Advanced Preferences category picker.</li>
+</ul>
+<p>...and once that's reviewed and approved, the next update <strong>CommandPost v3.2.0 (Build 8191):</strong></p>
+<p><strong>🎉 New Features</strong></p>
+<ul>
+<li>Added <strong>Analysed Final Cut Pro Library Search</strong> so <strong>Master Library Search</strong> finds analysed transcripts, Find People results and visually similar clips across analysed Final Cut Pro 13.0 libraries, and imports matching clips, multicams and keywords (<a href="https://github.com/CommandPost/CommandPost/issues/3626">#3626</a>). Thanks FernKraft!</li>
+<li>Added native <strong>Mackie HUI</strong> support for the Mackie HUI, Baby HUI and controllers in HUI mode, with motorised faders, V-Pots, scribble strips, timecode and meters.</li>
+<li>Added <strong>Final Cut Pro Appearance, Marker &amp; Import Windows</strong> control, so the Timeline and Browser <strong>Clip Appearance</strong> popovers, the <strong>Marker Editor</strong>, the <strong>Transcode Media</strong> sheet and the <strong>Media Import</strong> window can be driven with the Window or Inspector actions. Marker and Transcode changes stay staged until you choose <strong>Done</strong> or <strong>OK</strong>.</li>
+<li>Added a <strong>Clear All</strong> button in Settings that clears every function of the selected control in one undoable step. Thanks Larrie X!</li>
+<li>Added <strong>After Effects</strong> animation preset, mask feather, opacity and expansion, <strong>Show Render Queue</strong> and <strong>Start Render</strong> actions, and <strong>Avid Pro Tools</strong> AudioSuite actions that follow the Flat List and Manufacturer layouts.</li>
+<li>Added <strong>Mercury Transmit Auto-Pairing</strong>: with CommandPost Helper installed, the Mercury Transmit plug-in in Adobe Premiere Pro, After Effects and Audition pairs automatically once CommandPost has verified Adobe's signature.</li>
+<li>Expanded control surface support with <strong>Sleep and Lock Blackout</strong> on the <strong>Ulanzi D200H</strong> and <strong>D200X</strong>, <strong>Logitech G13</strong>, <strong>Xencelabs Quick Keys</strong> and <strong>Avid MC Color</strong>, <strong>MIDI 2.0</strong> groups and per-note controls, and <strong>DualSense adaptive trigger</strong> actions.</li>
+</ul>
+<p><strong>🔨 Improvements</strong></p>
+<ul>
+<li>Kept fast <strong>Scale</strong> and <strong>Position X and Y</strong> dial turns in Final Cut Pro responsive: switching between axes no longer rebuilds the Inspector, and <strong>Scroll Mouse</strong> dials on TourBox, Loupedeck, Stream Deck +, MIDI and other surfaces no longer queue up and stall. Thanks Larrie X!</li>
+<li>Restored fast-turn joining for After Effects, Premiere Pro and held-drag dial turns on non-panel surfaces, and <strong>Tangent</strong> and <strong>Blackmagic Micro Color Panel</strong> trackballs now pair held drags on both axes.</li>
+<li>Added a revertible <strong>Loupedeck</strong> placeholder upgrade notice, Loupedeck CT 2D wheel drag in printed bank sheets and <strong>Work Louder</strong> status in Hardware Settings. Razer keypads now stay lit in Manual Off when a control is set to Run While Off.</li>
+<li>Listed the Duplicate Color Mask, Color Mask type and softness, single-view wheel and curve, and Match Color Apply and Cancel actions from Build 8181 in the Final Cut Pro action register.</li>
+<li>Made <strong>Rec. 601</strong> sources read the same in the 2D and 3D <strong>Pro Scopes</strong>, and Premiere Pro captions now read as plain text in project inspections.</li>
+<li>Container presets, effects and transitions, the dial turns and new Final Cut Pro windows, Mercury Transmit auto-pairing and the After Effects and Pro Tools actions need the updated <strong>CommandPost Helper</strong>.</li>
+</ul>
+<p><strong>🐞 Bug Fixes</strong></p>
+<ul>
+<li>Fixed effects, transitions, titles and generators not applying reliably from the <strong>Search Console</strong> and <strong>Loupedeck CT</strong> with large third-party plug-in libraries, including when Final Cut Pro is not in front (<a href="https://github.com/CommandPost/CommandPost/issues/3623">#3623</a>). Thanks Jonathan Kesselman and Nariman Gafurov!</li>
+<li>Fixed <strong>Final Cut Pro Creator Studio</strong> effects and colour presets saved in its container folder not appearing as actions (<a href="https://github.com/CommandPost/CommandPost/issues/3622">#3622</a>). Thanks TechMixr!</li>
+<li>Fixed a control that only inherits thresholds not being removable from All Applications. Thanks Larrie X!</li>
+</ul>
+<p><strong>HUGE THANK YOU</strong> to all our amazing TestFlight users who have been pushing CommandPost v3 to the max, and offering so many ideas and suggestions. It's been an epic adventure!</p>
+<p>So what's my favourite feature in CommandPost v3... it's gotta be party mode, haha:</p>
+<div style="position: relative; padding-top: 177.77777777777777%;">
+  <iframe
+    src="https://customer-2n8dqn7i3032pr6x.cloudflarestream.com/049d36ba7ef10047745504f6ac1861c0/iframe?poster=https%3A%2F%2Fcustomer-2n8dqn7i3032pr6x.cloudflarestream.com%2F049d36ba7ef10047745504f6ac1861c0%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+    loading="lazy"
+    style="border: none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;"
+    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+    allowfullscreen="true"
+  ></iframe>
+</div>
+<p>You can buy CommandPost on the Mac App Store today! You can learn more on the <a href="https://commandpost.fcp.cafe">CommandPost Website</a>.</p>
+<p>In other news...</p>
+<p>Ever got a title looking just right, then had to dig through an old timeline to use it again? <strong>Dylan Bates (The Final Cut Bro)</strong> has a free, pay-what-you-want <a href="https://fcbplugins.com/b/templatesaver/af6a17ab82b925e">Template Saver</a>. 🥳</p>
+<p>It saves customised titles, generators, clips and audio as reusable presets in a Final Cut workflow extension. Drag them straight back into another project when you need them.</p>
+<p><a href="https://help.frame.io/en/articles/17719235-upload-links">Frame.io Upload Links</a> are handy when you're chasing footage from someone outside your team. Choose a destination folder and send them the link. They verify their email with a one-time code, then they can send files or whole folders with the structure intact. No Frame.io account needed, and they can't see the rest of your project or anyone else's uploads.</p>
+<p>Over on <a href="https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override">Daring Fireball</a>, John Gruber looks at the menu-bar Live Activity in the <a href="https://developer.apple.com/news/releases/release-20261207e/">macOS 27.3 release candidate</a> that shows when apps use System &amp; App Protection Override privileges. The expanded view tells you which apps used those privileges and when. Gruber's point is if the indicator is always there because of utilities you trust, it's easy to stop noticing it.</p>
+<p>Two very different reads on AI: <a href="https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002">ABC News</a> reports that Microsoft president Brad Smith is calling for urgent safeguards, including mandatory safety testing for the most advanced models. Meanwhile, <a href="https://shopify.engineering/rust">Shopify Engineering</a> explains how its team used AI agents to rewrite its Storefront Renderer in Rust. The interesting bit is how they checked the new renderer against the old one and moved traffic over gradually. Shopify says the Rust renderer handled 80 billion requests on Black Friday.</p>
+<p>And a bit of Apple-adjacent news - <a href="https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html">The New York Times</a> reports that Lisa P. Jackson, formerly Apple's environmental policy executive, is joining Laurene Powell Jobs-backed Waverley Street Foundation. <a href="https://www.waverleystreet.org/news/waverley-street-foundation-announces-lisa-p-jackson-as-president-and-ceo">The foundation says</a> she'll start as president and CEO in April 2027. Finally, some good news for the world!</p>
+<p>It's been a MASSIVE day - I'm going to go and have a lie down, haha.</p>
+<p>Onwards &amp; Upwards! 🥳</p>
+]]></description>
+            <link>https://fcp.cafe/#10th-december-2026</link>
+            <guid isPermaLink="false">10th December 2026</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
