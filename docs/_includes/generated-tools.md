@@ -372,6 +372,10 @@
 
 ---
 
+{{ include "tools/srt-overlap-check" }}
+
+---
+
 {{ include "tools/srt2subtitles" }}
 
 ---
