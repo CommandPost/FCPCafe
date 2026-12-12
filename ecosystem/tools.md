@@ -1636,6 +1636,16 @@ Currently in free beta — new accounts get 10 hours of processing credit. Requi
 
 ---
 
+### SRT Overlap Check
+
+If one caption ends at `00:00:02,001` and the next starts at `00:00:02,000`, they overlap by one millisecond. SRT Overlap Check lists the cue numbers and duration of each adjacent overlap so you can find those pairs before importing captions into Final Cut Pro.
+
+The free, open-source scanner runs locally with Python 3.9 or later. It reads numbered UTF-8 SRT files and leaves the original untouched. The [Final Cut Pro guide](https://github.com/krisco65/srt-overlap-check/blob/main/FINAL-CUT-SRT-PARTIAL-IMPORT.md) explains how to check for missing captions separately.
+
+[!button text="Visit Website" target="blank" variant="info"](https://github.com/krisco65/srt-overlap-check)
+
+---
+
 ### srt2subtitles
 
 Imagine you are using Final Cut Pro to edit videos and want to add built-in subtitles. You may utilize AI audio transcription tools like [Whisper](https://openai.com/research/whisper), [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), [Aiko](https://sindresorhus.com/aiko) or any online audio transcription platform, you will get SRT files. **SRT files in [Final Cut Pro](https://www.apple.com/au/final-cut-pro/) cannot be edited** for subtitle text style and timing, unlike software such as [Premiere Pro](https://www.adobe.com/au/lead/creativecloud/premiere.html?), [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve), and [Sony Vegas](https://www.vegascreativesoftware.com/us/vegas-pro/). Final Cut Pro does not provide the capability to edit the style of subtitles within the software. Manually changing the text content and timing of SRT files can be time-consuming. To efficiently batch process AI subtitles and edit their style, such as font, size, position, borders, shadows, etc., the best approach is to make the changes within Final Cut Pro itself. **srt2subtitles** provides the quickest way to convert SRT files into fcpxml files that can be edited for subtitle style within Final Cut Pro. Simply run the command line and open the fcpxml file in Final Cut Pro.
