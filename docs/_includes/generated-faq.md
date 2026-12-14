@@ -37,6 +37,8 @@
 
 {{ include "faq/effects" }}
 
+{{ include "faq/export-display-sleep" }}
+
 {{ include "faq/export" }}
 
 
