@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 08:33:02 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 08:48:43 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 10 Dec 2026 08:33:02 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 08:48:43 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26192,6 +26192,113 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#10th-december-2026</link>
             <guid isPermaLink="false">10th December 2026</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[14th December 2026]]></title>
+            <description><![CDATA[<p>Happy Monday! 👋</p>
+<p>It's only Monday, but it's already a big day of updates for you all to check out! There's LOTS of goodies!</p>
+<p><strong>BRAW Toolbox v4.2.0 (Build 112)</strong> is out now on the Mac App Store! 🥳</p>
+<p>This is a big update that just focuses on <strong>PERFORMANCE</strong>.</p>
+<p>Now that Blackmagic has a free Media Extension, we want BRAW Toolbox to be better, faster, and more feature rich.</p>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>This update is all about PERFORMANCE. Woohoo!</li>
+<li>BRAW Toolbox v4.2.0 decodes 6K Blackmagic RAW footage faster and uses less memory when working at native resolution.</li>
+<li>In tests on an Apple M4 Max Mac Studio, native 6K decode throughput was up to 1.35× that of BRAW Toolbox v4.1.0. Even on a 47-minute, 197 GB clip, throughput increased by 35%. Single-frame seeks took up to 28% less time on 6K footage and 5–6% less time on 16K dual-eye immersive footage. At the end of native decoding, the RAW Processor used 52–55% less memory on the 6K clips and 44% less on the 16K stereo clip.</li>
+<li>Compared with Blackmagic RAW Player Media Extension v6.1 on the same 6K clips, decode throughput was 21–22% higher at native resolution (up to 1.22×) and 32–49% higher at half resolution (up to 1.49×). On the 47-minute clip, the first playback frame appeared about 10% sooner. Every pixel of the sampled native 6K frames matched both reference decoders bit for bit in 16-bit half-float output.</li>
+<li>BRAW Toolbox Player opens clips more reliably, including after a relaunch. In Final Cut Pro, the reader makes fewer file-length queries when opening long clips.</li>
+</ul>
+<p>You can download and learn more on the <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox website</a>.</p>
+<p><strong>Keyframe Toolbox v2.1.0 (Build 61)</strong> is out now on the Mac App Store! 🥳</p>
+<p>This release is all about incremental improvements and bug fixes for existing users.</p>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>You can now link all matching keyframes across multiple graphs in one go! Simply right-click in a graph, or open the graph menu, and choose <strong>Link All Synced Keyframes</strong>. Any keyframes at the same point in time across visible graphs will automatically be linked together.</li>
+<li>You can now repeatedly <code>Command-click (⌘)</code> or <code>Option-click (⌥)</code> on a keyframe to cycle through the available easing presets, without having to open a menu. This also works with multiple selected keyframes and linked keyframes.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li>Fixed an issue where settings saved using <strong>Save Current Settings as Default</strong> weren’t always applied correctly to new instances of Keyframe Toolbox.</li>
+<li>Fixed an issue where Motion Blur could appear incorrectly near the edges of the frame.</li>
+</ul>
+<p>You can download and learn more on the <a href="https://keyframetoolbox.fcp.cafe">Keyframe Toolbox website</a>.</p>
+<p>And the biggest update of all, <strong>CommandPost v3.2.1 (Build 8192)</strong> is out now! 🥳</p>
+<p>Whilst BRAW Toolbox was all about performance, Keyframe Toolbox was all about improvements, this release is all about better on-boarding and feature discovery.</p>
+<p>After a long, long, long chat with Iain Anderson, I went to work trying to improve the experience for new users installing CommandPost v3 for the first time.</p>
+<p><img src="/static/commandpost-v3-20261214-01.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-02.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-03.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-04.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-05.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-06.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-07.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-08.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-09.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-10.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-11.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-12.png" alt=""></p>
+<p><img src="/static/commandpost-v3-20261214-13.png" alt=""></p>
+<p>I suck at user interface design (see <strong>CommandPost v2</strong>, and well, all my apps) - but I feel like <strong>CommandPost v3</strong> is SLOWLY getting there.</p>
+<p>As usual with CommmandPost, there's a LOT of new stuff to dig into:</p>
+<p><strong>🎉 New Features:</strong></p>
+<ul>
+<li>Use the new sidebar in <strong>Settings</strong> to browse categories or search for a setting. Select a category to see its options on the right.</li>
+<li>Added <strong>Learn</strong> to <strong>Press Keyboard Shortcut</strong> and <strong>Hold Keyboard Shortcut</strong>. Click Learn and press a shortcut on your keyboard to fill in the key and its modifiers together. Thanks Scott Simmons!</li>
+<li>The new Welcome window opens with a Power On animation and chime, finds supported devices and apps, and helps you set up Apple companion surfaces and Custom Menus. When you update, Welcome opens once if you haven’t seen this tour. You can close it, revisit Welcome or replay the opening animation from Help. Special thanks to Iain Anderson for all his ideas and support!</li>
+<li>Type a timecode calculation such as <code>01:00:00:00 + 00:00:10:00</code> straight into <strong>Search Console</strong>. Choose the frame rate to see the result in timecode, frames and elapsed time. Press Return to copy the timecode. There’s also an assignable <strong>Timecode Calculator</strong> action and a read-only MCP tool (<code>timecode_calculate</code>).</li>
+<li>When <strong>Search Console</strong> finds no matching action, click <strong>Ask</strong> or press Return to ask a question about CommandPost. <strong>AI Help</strong> can use Apple Intelligence where available or a cloud provider you approve. Choose a provider or turn off AI Help in <strong>Settings › Menu Bar</strong>.</li>
+<li>Added native <strong>Behringer X-Touch One</strong> control surface support in <strong>MidiRel</strong> mode over USB, with an offline-editable panel diagram, a <strong>Final Cut Pro</strong> Editing starter bank, motorised fader feedback, 13-segment encoder ring, eight-position level meter, 12-cell segment display and two-line scribble strip (<a href="https://github.com/CommandPost/CommandPost/issues/3627">#3627</a>). Thanks CaptainNibbers!</li>
+<li>Added <strong>Blackmagic Design DeckLink</strong> and <strong>UltraStudio</strong> options to <strong>A/V Output</strong>. Choose a device and display mode in <strong>Settings › A/V Output</strong> or the <strong>A/V Output Monitor</strong> inspector. Four assignable actions control output, and MCP can read its status (<code>decklink_status_get</code>). This feature requires the optional <strong>CommandPost Helper</strong> and <strong>Blackmagic Desktop Video</strong>.</li>
+<li>Added 27 <strong>Final Cut Pro</strong> actions for use with <strong>CommandPost Helper</strong>. For example, you can select the active library, list <strong>Command Editor</strong> groups, use <strong>Replace All</strong> in just the selected title and read <strong>Timeline Duration</strong>. The new actions also cover Browser clips and columns, <strong>Photos, Videos, and Audio</strong>, <strong>Keyword Shortcuts</strong>, <strong>Timeline Solo</strong>, <strong>Project History</strong> and <strong>Inspector Full Height</strong>.</li>
+<li>Save the positions of your Mac displays and your choice of main display in named layouts. Seven assignable actions in <strong>Mac › Displays</strong> also work over MCP. You can inspect, list, save, restore or apply layouts and turn automatic recall on or off. Automatic recall by port is off by default. If a dock or adaptor hides the port, apply a named layout to the same compatible displays.</li>
+<li>Customise Tangent labels for a whole control, a single event such as Press or Turn, or a bank heading. The Set Tangent Display Text action lets you change or clear a label from a control or automation. Thanks Matt Cohen!</li>
+<li>With the CommandPost panel connected in Premiere Pro, <strong>Read Lumetri Colour State</strong> shows the selected video count and the first selected video’s settings. Apply Lumetri Colour to ungraded clips or adjust Exposure on selected video clips. If a clip has several Lumetri effects, adjustments target the last one.</li>
+<li>With CommandPost Helper, reset Capture One white balance to Shot, adjust Colour Balance hue and Keystone, or check the active layer.</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>In <strong>Search Console</strong>, start a search with the app’s full name to prioritise matching commands for that app. With <strong>Compressor</strong> frontmost, <code>final cut pro go to end</code> selects Final Cut Pro’s <strong>Go to End</strong>. Typing <code>go to end</code> selects the Compressor command.</li>
+<li>The <strong>action catalogue</strong> returns matches faster as you type.</li>
+<li><strong>Send FCPXML to Logic Pro</strong> and <strong>Send Current Project to Logic Pro</strong> can now open the exported AAF in <strong>Logic Pro Creator Studio</strong>. If both Logic Pro editions are running, CommandPost prefers the active one. The <strong>Mackie HUI</strong> port warning also recognises Creator Studio.</li>
+<li>Updated <strong>Logic Pro Creator Studio 13.0.1</strong> menu actions to recognise more titles in German, Spanish, French, Italian, Japanese, Korean, Portuguese, Simplified Chinese and Traditional Chinese. You can now assign <strong>Logic Pro › Intelligence Features › Reset Permissions</strong>. A saved <strong>File › Share › Song to iTunes…</strong> assignment also works when the menu shows <strong>Song to Music…</strong> with Tracks focused.</li>
+<li><strong>Settings › Software Updates</strong> now shows a green tick beside <strong>Installed Helper</strong> when it matches CommandPost. The Helper and virtual keyboard settings show less routine status text and still explain problems that need attention.</li>
+<li>Grouped related controls in <strong>Settings</strong> for <strong>Slack</strong>, <strong>Discord</strong>, <strong>OBS Studio</strong>, <strong>Studio Lighting &amp; Smart Home</strong> and other integrations so they’re easier to read in narrow windows. When a control can’t run an action, its message stays visible for the same length of time even if you switch windows. Where relevant, it links to <strong>CommandPost Helper</strong> setup.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li>Fixed a crash that could prevent CommandPost from opening on macOS 15 Sequoia (thanks for reporting Stig Håvard Dirdal!).</li>
+<li>Right-clicking or Control-clicking the <strong>CommandPost menu bar icon</strong> now opens its menu directly beneath the highlighted icon. A regular click still toggles the <strong>Search Console</strong>. Thanks Vigneswaran Rajkumar!</li>
+<li>Fixed full-screen image updates on the <strong>Elgato Stream Deck Neo Infobar</strong>, the small display between the two touch points.</li>
+<li>Improved automatic detection for <strong>Loupedeck CT Revision 2</strong> units where the upper screen stayed blank while the wheel updated. On the <strong>Loupedeck CT</strong> and <strong>CT Revision 2</strong>, choose <strong>Automatic</strong>, <strong>Original Loupedeck</strong> or <strong>Razer</strong> in <strong>Hardware Settings → Top Screen Method</strong>. CommandPost remembers your choice for each device. Thanks M. F. Ruckus!</li>
+<li>In the <strong>A/V Output Monitor</strong>, project and clip captions now follow the incoming picture when no timeline is selected. An Avid SRT picture shows <strong>Avid Media Composer (SRT)</strong>, including in Automatic mode. You can switch between clean and burned-in programme output without titles from the previous setting reappearing on the stream.</li>
+<li><strong>Settings › Avid Media Composer</strong> now recognises the released, unsigned 1.0.0 <code>CommandPost.avpi</code> panel after a manual install. Settings can update that copy when a replacement is available and leaves modified or unknown panel files in place.</li>
+<li>Fixed <strong>Tangent Element</strong> panels rejecting the first display command after connection. CommandPost can now write text or clear a line as soon as the panel is ready.</li>
+<li>Fixed <strong>Monogram Core</strong> failing to reconnect when part of an earlier USB reply was still in its buffer. The Core also stays connected when firmware 2.0.18 returns error 203 during a brightness change.</li>
+<li>Fixed the size of USB commands sent to the wired <strong>XPPen Pilot Pro (ACC02-A)</strong> during startup and when changing dial speed or haptic strength.</li>
+<li>Fixed <strong>Physical USB Keyboard</strong> failing to list assignable keys on the <strong>Work Louder Nomad [E]</strong> typing interface and the <strong>Logitech Unifying USB receiver</strong> with product ID <code>C52B</code>.</li>
+<li>Fixed an intermittent problem in Final Cut Pro where choosing a sound effects source immediately after listing the sources could leave the previous source selected.</li>
+<li>Fixed a problem where pressing Return in Search Console could run an earlier search result after you changed the search or closed the window.</li>
+<li>In Final Cut Pro, CommandPost Helper checks the selected Browser clip again when reading RAW settings.</li>
+<li>Fixed a problem adjusting <strong>Reorient 360</strong> Convergence on a stereo clip in Final Cut Pro Creator Studio.</li>
+</ul>
+<p>You can buy <strong>CommandPost v3</strong> on the Mac App Store today! You can learn more on the <a href="https://commandpost.fcp.cafe">CommandPost Website</a>.</p>
+<p>In other news from around the web...</p>
+<p><a href="https://apps.apple.com/au/app/captionmaster/id1101502006"><strong>CaptionMaster v4.0.4</strong></a> fixes two crashes - one when deleting the first speaker range, and another when signing in with Google. If the name doesn’t ring a bell, it’s <strong>SpeedScriber</strong> with a new name.</p>
+<p>There’s also a smaller but useful <a href="https://apps.apple.com/au/app/simon-says-transcription/id1441555493"><strong>Simon Says v3.9.93</strong></a> update that fixes a crash when selecting an export format and a pause when signing in on Mac or in the Final Cut Pro extension. It also improves media import, password resets and transcript navigation near the end of a clip.</p>
+<p><a href="https://fxfactory.com/info/glasscraft/"><strong>Glass Craft</strong></a> is a new FxFactory plug-in for Final Cut Pro and Motion, among other hosts. Instead of just blurring what’s behind a shape, it bends and magnifies the footage underneath and can split the edges into colours. There’s a Final Cut tutorial on the product page if you want to see what that looks like on moving footage.</p>
+<p>If you're working with Canon Cinema RAW, <a href="https://app.ssw.imaging-saas.canon/app/en/rpf.html"><strong>Canon's RAW Plugin for Final Cut Pro</strong></a> is worth bookmarking. It lets you import and edit <code>.crm</code> clips from supported cameras, including the EOS C50, C80, C400 and R5 C. Canon lists the full set of supported bodies on the download page.</p>
+<p>Still got a stack of old <strong>Digital Juice</strong> discs? Michael Jennings-Offen’s <a href="https://github.com/rampantoctopus/ReJuicer"><strong>ReJuicer</strong></a> can browse supported discs and folder copies and recover the original media without the old Juicer app. It’s free, open source and runs offline on Apple silicon Macs with macOS 14 or later. The <a href="https://github.com/rampantoctopus/ReJuicer/releases/tag/v0.2.1">v0.2.1 release</a> is up on GitHub.</p>
+<p>For a coffee break... In <a href="https://ssg.dev/the-swamp-of-brilliant-ideas/"><strong>The swamp of brilliant ideas</strong></a>, Sedat makes a case for building something people can try instead of adding to the ideas pile. The editing equivalent: give someone a rough cut they can watch. You’ll learn more from where they lean in or get lost than from another page of notes about what the cut could be.</p>
+<p>And for a very different kind of prototype, CodingWalaXD’s <a href="https://www.youtube.com/watch?v=SgHKrR-PfFY"><strong>I Simulated a Flat Earth in C++ With Real Gravity</strong></a> takes a ridiculous premise and makes it something you can actually see. What happens if you give a flat map as much rock and iron as Earth, then switch gravity on?</p>
+<p><a href="https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/">CineD's write-up on <strong>GPT-6.3 Astra</strong></a> is worth a look from an editor's point of view. The bit that caught our eye in <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI's announcement</a> is that the model can reason about motion and sound together.</p>
+<p>A transcript can tell you what someone said - the timing of a look or a sound can change how the whole cut reads. OpenAI also shows storyboard-led video examples.</p>
+<p>And, in a rather different corner of AI, The VOD Remembers has put together <a href="https://www.youtube.com/watch?v=sOTJA_XfWUA"><strong>7 Minutes of xQc’s Most Unhinged Vibe Coding</strong></a>. What a fricken crazy world we live in.</p>
+<p>I've already got some exciting CommandPost v3 features in the works for tomorrow's release - stay tuned!</p>
+<p>Onwards &amp; Upwards! 🚀</p>
+]]></description>
+            <link>https://fcp.cafe/#14th-december-2026</link>
+            <guid isPermaLink="false">14th December 2026</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
