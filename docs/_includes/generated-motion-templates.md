@@ -44,6 +44,12 @@
 
 ---
 
+## I
+
+{{ include "motion-templates/iamkoltunov" }}
+
+---
+
 ## L
 
 {{ include "motion-templates/lenofx" }}
