@@ -9,7 +9,7 @@ MediaFlowSwift offloads the footage from a shoot and keeps track of every clip. 
 - **Search by what was said:** transcribes your clips on your own Mac, so you can search a line of dialogue and jump the preview to it.
 - **Hand-off:** FCPXML export, plus PDF, HTML and CSV reports for an editor or your records.
 
-14-day free trial, no card. Studio is $4.99 a month, Studio Pro (adds YouTube publishing) is $9.99. Requires macOS 13 or later, on Apple silicon or Intel.
+14-day free trial. Studio is $4.99 a month, Studio Pro (adds YouTube publishing) is $9.99. Requires macOS 13 or later, on Apple silicon or Intel.
 
 Made by Mike Williams at Long Road Software.
 
