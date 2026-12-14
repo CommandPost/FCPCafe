@@ -24,7 +24,7 @@ For example, our debut free and open-source application **CommandPost**, has bee
 
 It's been used for projects at **Netflix**, **Pixar** and the **BBC**. People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
 
-All of the 2024 and 2025 **Apple WWDC** videos were graded using [Tangent panels](https://www.tangentwave.co.uk) in Final Cut Pro controlled by [CommandPost](https://commandpost.fcp.cafe). 🥳
+All of the 2021 to 2026 **Apple WWDC** videos were graded using [Tangent panels](https://www.tangentwave.co.uk) in Final Cut Pro controlled by [CommandPost](https://commandpost.fcp.cafe). 🥳
 
 This page showcases all the stuff we've build, throw together and collaborated on. Enjoy!
 
@@ -41,6 +41,18 @@ He was previously the Post Production Supervisor at Melbourne's award winning ed
 He has an incredibly strong and varied technical and business background, ensuring that each production makes use of the best and most relevant technology and workflows.
 
 He is the creator of [CommandPost](https://commandpost.fcp.cafe), which has been downloaded well over 277K times - as well as a suite of Final Cut Pro tools on the Mac App Store.
+
+He has an unhealthy collection of buttons...
+
+<div style="position: relative; padding-top: 177.77777777777777%;">
+  <iframe
+    src="https://customer-2n8dqn7i3032pr6x.cloudflarestream.com/049d36ba7ef10047745504f6ac1861c0/iframe?poster=https%3A%2F%2Fcustomer-2n8dqn7i3032pr6x.cloudflarestream.com%2F049d36ba7ef10047745504f6ac1861c0%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+    loading="lazy"
+    style="border: none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;"
+    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+    allowfullscreen="true"
+  ></iframe>
+</div>
 
 His producing credits include the SBS2 series [The Wizards of Aus](https://latenitefilms.com/live-action/the-wizards-of-aus/), the Fairy Tale unit on Foxtel mini series [Lambs of God](https://latenitefilms.com/collaborations/lambs-of-god/), and the ABC ME project [The Legend of Burnout Barry](https://latenitefilms.com/live-action/the-legend-of-burnout-barry/).
 
@@ -67,7 +79,7 @@ You can watch it on [YouTube](https://www.youtube.com/watch?v=WLByY6z1cR4):
 
 Or you can also listen to it on [Spotify](https://open.spotify.com/episode/0LdfHsWbaec7WAst52PsOe) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/31-chris-hocking-saying-yes-solving-problems-and/id1866513082?i=1000758937097).
 
-You can also watch Chris on the December 2026, Final Cut Grill on [YouTube](https://www.youtube.com/watch?v=21LyfvTCEUY):
+You can also watch Chris on the **December 2026**, Final Cut Grill on [YouTube](https://www.youtube.com/watch?v=21LyfvTCEUY):
 
 [![](/static/chris-on-fcp-grill-2026.jpg)](https://www.youtube.com/watch?v=21LyfvTCEUY)
 
