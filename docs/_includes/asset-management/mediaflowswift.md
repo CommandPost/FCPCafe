@@ -13,4 +13,4 @@ MediaFlowSwift offloads the footage from a shoot and keeps track of every clip. 
 
 Made by Mike Williams at Long Road Software.
 
-[!button text="Visit Website" target="blank" variant="info"](https://mediaflowswift.com/?src=fcpcafe&med=directory)
+[!button text="Visit Website" target="blank" variant="info"](https://mediaflowswift.com/?utm_source=fcpcafe&utm_medium=directory)
