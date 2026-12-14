@@ -2,7 +2,7 @@
 
 **Every clip from the card to the archive, accounted for.**
 
-MediaFlowSwift offloads the footage from a shoot and keeps track of every clip. Import from cards, phones and folders, then sort, rate and review. It copies everything into a tidy folder structure ready for editing, and only frees up space once each copy is proved against the original, byte for byte.
+MediaFlowSwift offloads the footage from a shoot and keeps track of every clip. Import from cards, phones and folders, then sort, rate and review. It copies everything into a tidy folder structure ready for editing, and only frees up space once each copy is proved against the original. By default the whole copy is read back and compared by SHA-256.
 
 - **Proved copies:** nothing is removed until the copy that replaces it is checked and matches.
 - **Always tracked:** every project remembers where its footage is, on the card, in a working copy, at the destination or archived.
