@@ -1,5 +1,3 @@
-<p align="right"><img src="https://raw.githubusercontent.com/CommandPost/FinalCutPro/master/docs/static/fcpcafe.png" width="150" alt="FCPCafe Logo" /></p>
-
 # FCP Cafe
 
 This repository contains the source code for the [fcp.cafe](https://fcp.cafe) website.
