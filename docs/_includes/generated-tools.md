@@ -198,6 +198,10 @@
 
 ---
 
+{{ include "tools/frameboard" }}
+
+---
+
 {{ include "tools/fxfactory" }}
 
 ---
