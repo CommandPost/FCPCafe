@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 08:48:43 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 07:55:03 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 14 Dec 2026 08:48:43 GMT</pubDate>
+        <pubDate>Tue, 15 Dec 2026 07:55:03 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26299,6 +26299,158 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#14th-december-2026</link>
             <guid isPermaLink="false">14th December 2026</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[15th December 2026]]></title>
+            <description><![CDATA[<p>Happy Tuesday! 👋</p>
+<p><strong>Final Cut Pro v13.0.1</strong> is out for Mac! 🥳</p>
+<p>Apple lists four fixes, and two are particularly useful if you cut multicam.</p>
+<p><strong>Sync Selection to Monitoring Angle</strong> now aligns clips as intended, and the progress bar is back when you create a multicam clip.</p>
+<p>The update also fixes a bug that could stop short Browser selections from dragging into the timeline, and restores the <strong>Content Created</strong> field for multicam, compound and synced clips.</p>
+<p>If you’re halfway through a job, now’s a good time to revisit our <a href="/update-guide/">update guide</a> before installing.</p>
+<p><strong>Dylan Bates (The Final Cut Bro)</strong> has a timely companion to the update notes:</p>
+<p><a href="https://www.youtube.com/watch?v=__u_01Mm8go"><img src="/static/fcbro-fcp13-0-1.jpg" alt=""></a></p>
+<p>Before we get too geeky, in other news...</p>
+<p>Yesterday we mentioned the SpeedScriber rename. With Digital Heaven’s formal <a href="https://captionmaster.video/"><strong>CaptionMaster</strong> launch</a>, here’s the bit worth a closer look...</p>
+<p>You can use the same transcript to make animated captions that sit over a vertical edit and closed captions for delivery.</p>
+<p>The timeline gives words, lines and captions their own layers, with shot changes visible when you’re tidying a break.</p>
+<p>You can check reading speed for closed captions, or bring styled open captions back into the edit as ProRes or PNG sequences with transparency. The Final Cut Pro integration is still there.</p>
+<p>Digital Heaven says there’s no subscription, new users get 15 transcription minutes free, and purchased minutes don’t expire. The introductory rate is <strong>US$0.25 per minute through 31 December</strong>.</p>
+<p>You can find CaptionMaster on the <a href="https://apps.apple.com/app/captionmaster-video-captions/id1101502006">Mac App Store</a>.</p>
+<p>And for a coffee break, <a href="https://www.youtube.com/watch?v=BReFVnC-aOc"><strong>Mark Spencer’s year-end AI workflow update</strong></a> goes through how he uses AI agents across two Macs, from morning briefings to client projects.</p>
+<p>If you’re short on time, skip to <a href="https://www.youtube.com/watch?v=BReFVnC-aOc&amp;t=418s"><strong>6:58 for the tools he built for editors</strong></a>.</p>
+<p>Ok, now for the geeky deep-dive...</p>
+<p>Let's have a look under the hood of <strong>Final Cut Pro v13.0.1</strong>! 🤓</p>
+<p>For the curious (and for third-party developers), we compared the <strong>13.0</strong> and <strong>13.0.1</strong> application bundles for both <strong>Final Cut Pro</strong> and <strong>Final Cut Pro Creator Studio</strong>, file by file.</p>
+<p>The short version - this is a very surgical update.</p>
+<ul>
+<li><strong>No files were added or removed.</strong> Each bundle grew by only ~1.4 KB uncompressed (<code>+1,442</code> bytes for Standard, <code>+1,446</code> bytes for Creator Studio).</li>
+<li><strong>All of the real code changes are in <code>Flexo.framework</code></strong> (<code>+1,964</code> bytes of arm64 code), with an identical patch in both editions.</li>
+<li><strong>No external symbols changed</strong> in any executable. Almost everything else that changed is code signatures, version plists, build stamps and recompiled <code>.nib</code> files.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Standard</th>
+<th>Creator Studio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bundle ID</td>
+<td><code>com.apple.FinalCut</code></td>
+<td><code>com.apple.FinalCutApp</code></td>
+</tr>
+<tr>
+<td>Build</td>
+<td><code>460023</code> → <code>461052</code></td>
+<td><code>460023</code> → <code>461052</code></td>
+</tr>
+<tr>
+<td><code>ProductBuildVersion</code></td>
+<td><code>4E127a</code> → <code>4E1003</code></td>
+<td>not present</td>
+</tr>
+<tr>
+<td>Minimum macOS</td>
+<td><code>26.6</code></td>
+<td><code>26.6</code></td>
+</tr>
+</tbody>
+</table>
+<p>Fun fact - if you query Apple's iTunes Lookup API for Creator Studio (<code>com.apple.FinalCutApp</code>), it still says version <strong>4.0</strong>, because it's a shared multi-platform listing. The Mac App Store page (<code>?platform=mac</code>) correctly shows <strong>13.0.1</strong>, released 14 December 2026, with the same four fixes as Standard.</p>
+<p><strong>Apple's Four Fixes, Mapped to Flexo:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Apple's fix</th>
+<th>What changed inside <code>Flexo.framework</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Short Browser selections could fail to drag</td>
+<td>New selection-edge hit-testing on <code>FFFilmstripSelectionLayer</code> (<code>leftSelectionEdge</code>, <code>rightSelectionEdge</code>, <code>visibleSelectionWidth</code>, <code>touchHitRectForSelectionEdge:…</code>), and both handle hit-rect methods shrink from 324 to 184 bytes</td>
+</tr>
+<tr>
+<td>Sync Selection to Monitoring Angle could misalign clips</td>
+<td><code>operationAudioSyncMultiAngleItems:rootItem:error:</code> grows from 556 to 580 bytes, and <code>FFMultiAngleManager</code> drops its <code>allItemsSyncedByAudio</code> getter and two stored flags</td>
+</tr>
+<tr>
+<td>Missing progress bar when creating a multicam clip</td>
+<td><code>FFMultiAngleManager</code> initialisers and <code>progressController</code> accessors changed</td>
+</tr>
+<tr>
+<td>Empty Content Created field for multicam, compound and synced clips</td>
+<td><code>FFAnchoredCollection</code> gains <code>metadataContentCreated</code> and <code>setMetadataContentCreated:</code></td>
+</tr>
+</tbody>
+</table>
+<p>There's also one change Apple didn't mention - the <strong>Viewer's transport controls</strong> gained an auto-hide flag. <code>FFTransportViewController</code> adds <code>_autohideEnabled</code> with <code>isAutohideEnabled</code> and <code>setAutohideEnabled:</code>, <code>showControlsWithAnimation:autohide:</code> and <code>startAutohideTimer</code> grow slightly, and <code>FFTransportControlsOSC</code>'s <code>mouseDown:</code> (+84 bytes) and <code>mouseExited:</code> (+100 bytes) handlers changed. Two rarely-used error paths in the Browser filmstrip's synthetic accessibility code (<code>syntheticUIElement:setValue:forAttribute:</code>) also changed, although the accessibility labels themselves are the same.</p>
+<p><strong>What Didn't Change:</strong></p>
+<ul>
+<li>All <strong>577</strong> commands and all <strong>10</strong> default Command Sets.</li>
+<li>The <strong>MainMenu</strong>, and every <code>.strings</code> and <code>.stringsdict</code> localisation file, in every language.</li>
+<li>All <strong>16</strong> FCPXML DTDs (<code>1.0</code> to <code>1.15</code>), the Core Data models, and all <code>com.apple.flexo.*</code> pasteboard types.</li>
+<li><code>fcptool</code> (only its embedded version numbers changed).</li>
+<li>Every built-in Motion effect, title, transition and generator, the Compressor settings, themes and colour presets.</li>
+<li>All <strong>34</strong> Core ML models. No model weights changed, only metadata field ordering.</li>
+<li>Document types, UTIs, the URL scheme and every sandbox entitlement.</li>
+</ul>
+<p>The <strong>50</strong> (Standard) and <strong>49</strong> (Creator Studio) changed <code>.nib</code> files decode to the same classes, labels, menus and accessibility fields. They were just recompiled, with different object ordering and encoding.</p>
+<p><strong>Developers:</strong> if your plugin, workflow extension, script or utility checks for exact build numbers, or verifies <code>.nib</code> checksums, you'll want to re-validate against build <code>461052</code>.</p>
+<p><strong>Standard vs Creator Studio in v13.0.1:</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Standard</th>
+<th>Creator Studio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uncompressed size</td>
+<td>~7.77 GB</td>
+<td>~8.92 GB (~1.16 GB more)</td>
+</tr>
+<tr>
+<td>Compressed size</td>
+<td>~6.53 GB</td>
+<td>~7.18 GB (~651 MB more)</td>
+</tr>
+<tr>
+<td>Sandbox container</td>
+<td><code>com.apple.FinalCut</code></td>
+<td><code>com.apple.FinalCutApp</code></td>
+</tr>
+<tr>
+<td>MotionVFX</td>
+<td>—</td>
+<td>11 XPC services, <code>mExtension Studio</code>, Tooltip, 2,053 extra fonts and 292 extra presets</td>
+</tr>
+<tr>
+<td>Extra frameworks</td>
+<td><code>ProOnboardingFlowModelOne</code></td>
+<td>Content Hub, image generation, subscriptions, messaging, <code>ProOnboardingFlow</code></td>
+</tr>
+<tr>
+<td>Extra entitlements</td>
+<td>—</td>
+<td><code>group.com.apple.creatorstudio</code>, subscription, CloudKit and account services</td>
+</tr>
+</tbody>
+</table>
+<p>The MotionVFX fonts (~542 MB), mFilmLook (~227 MB) and mFlare 2 (~118 MB) alone make up about 77% of the uncompressed gap.</p>
+<p>Importantly, <strong>13.0.1 doesn't introduce any new split between the two editions</strong>. Both got the same Flexo patch.</p>
+<p>The only paths that newly differ or converge between editions are two helper tools with different code signatures and twelve <code>.nib</code> files with different encoding.</p>
+<p>That's it for today. I'm VERY CLOSE to having a new <strong>CommandPost v3</strong> update, but that'll have to wait until tomorrow's news.</p>
+<p>Onwards &amp; Upwards! 🚀</p>
+]]></description>
+            <link>https://fcp.cafe/#15th-december-2026</link>
+            <guid isPermaLink="false">15th December 2026</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
