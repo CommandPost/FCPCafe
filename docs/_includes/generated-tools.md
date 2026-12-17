@@ -376,6 +376,10 @@
 
 ---
 
+{{ include "tools/spokesx-audio-loudness-lufs-calculator" }}
+
+---
+
 {{ include "tools/srt-overlap-check" }}
 
 ---
