@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 07:55:03 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 19:22:11 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 15 Dec 2026 07:55:03 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 19:22:11 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26312,9 +26312,8 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
 <p><a href="https://www.youtube.com/watch?v=__u_01Mm8go"><img src="/static/fcbro-fcp13-0-1.jpg" alt=""></a></p>
 <p>Before we get too geeky, in other news...</p>
 <p>Yesterday we mentioned the SpeedScriber rename. With Digital Heaven’s formal <a href="https://captionmaster.video/"><strong>CaptionMaster</strong> launch</a>, here’s the bit worth a closer look...</p>
-<p>You can use the same transcript to make animated captions that sit over a vertical edit and closed captions for delivery.</p>
-<p>The timeline gives words, lines and captions their own layers, with shot changes visible when you’re tidying a break.</p>
-<p>You can check reading speed for closed captions, or bring styled open captions back into the edit as ProRes or PNG sequences with transparency. The Final Cut Pro integration is still there.</p>
+<p>The app creates either animated open (burned-in) captions or closed captions. Both types use a transcript view and timeline with words, lines and captions on their own layers. Shot change detection is built in and shown as dashed lines.</p>
+<p>You can check reading speed for closed captions, or bring styled open captions back into the edit as ProRes or PNG sequences with transparency. The drag and drop Final Cut Pro integration for clip transcripts is still there.</p>
 <p>Digital Heaven says there’s no subscription, new users get 15 transcription minutes free, and purchased minutes don’t expire. The introductory rate is <strong>US$0.25 per minute through 31 December</strong>.</p>
 <p>You can find CaptionMaster on the <a href="https://apps.apple.com/app/captionmaster-video-captions/id1101502006">Mac App Store</a>.</p>
 <p>And for a coffee break, <a href="https://www.youtube.com/watch?v=BReFVnC-aOc"><strong>Mark Spencer’s year-end AI workflow update</strong></a> goes through how he uses AI agents across two Macs, from morning briefings to client projects.</p>
