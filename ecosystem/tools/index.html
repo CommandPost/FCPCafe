@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850850874446">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850866307150">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -47,11 +47,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.850850874446" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850866307150" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850850874446" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850866307150" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850850874446" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850866307150" data-turbo-eval="false" defer></script>
 
     <link rel="alternate" type="application/rss+xml" title="RSS Feed for FCP Cafe" href="https://fcp.cafe/rss.xml" />
     <link rel="apple-touch-icon" href="https://fcp.cafe/static/fcpcafe.png">
@@ -1769,6 +1769,14 @@ The suite contains tools for editing QuickTime movie metadata, watching render f
 <p>You review the cut word-by-word on a transcript, then export straight to Final Cut Pro: media auto-relinks, and everything Snitt removed rides along as disabled connected clips anchored where they were lifted from — drag one back down to restore exactly that material. An MP4 render is optional.</p>
 <p>Currently in free beta — new accounts get 10 hours of processing credit. Requires macOS 15 or later.</p>
 <p><a href="https://snitt.ai" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
+    <span>Visit Website</span>
+</a></p>
+<hr>
+<h3 id="spokesx-audio-loudness--ducking-calculator">SpokesX Audio Loudness &amp; Ducking Calculator</h3>
+<p>Summing a <code translate="no" v-pre>-16.0 LUFS</code> dialogue role, a <code translate="no" v-pre>-36.0 LUFS</code> music bed and a <code translate="no" v-pre>-24.0 LUFS</code> SFX stem (<code translate="no" v-pre>15%</code> duty cycle) produces <code translate="no" v-pre>-15.9 LUFS</code> integrated loudness with <code translate="no" v-pre>20.0 dB</code> dialogue-to-music separation. SpokesX Audio Loudness &amp; Ducking Calculator checks summed loudness, <strong>WCAG 1.4.7</strong> (<code translate="no" v-pre>20 dB</code>) background separation and lossy <code translate="no" v-pre>AAC-LC</code> / <code translate="no" v-pre>Opus</code> inter-sample True-Peak overshoot (<code translate="no" v-pre>+0.3</code> to <code translate="no" v-pre>+0.8 dB</code>) against YouTube, TikTok/Reels (<code translate="no" v-pre>-14 LUFS</code>, <code translate="no" v-pre>-1.5 dBTP</code>), Video Podcast (<code translate="no" v-pre>-16 LUFS</code>) and Broadcast EBU R128 (<code translate="no" v-pre>-23 LUFS</code>) delivery targets before or after exporting a master from Final Cut Pro.</p>
+<p>You can also copy local <code translate="no" v-pre>ffmpeg loudnorm</code> and <code translate="no" v-pre>sidechaincompress</code> commands or export <code translate="no" v-pre>.csv</code>, <code translate="no" v-pre>.json</code> and <code translate="no" v-pre>.md</code> audio spec sheets for client delivery handoff.</p>
+<p>The free calculator runs in the browser with no login or media upload, outside Final Cut Pro. It computes deterministic loudness and ducking math from entered role levels rather than reading <code translate="no" v-pre>.fcpxbundle</code> libraries or audio files directly (SpokesX&#x27;s main AI video workspace is a separate paid service).</p>
+<p><a href="https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
     <span>Visit Website</span>
 </a></p>
 <hr>
