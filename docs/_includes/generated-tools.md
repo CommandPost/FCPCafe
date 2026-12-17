@@ -426,6 +426,12 @@
 
 ---
 
+## W
+
+{{ include "tools/wordcut" }}
+
+---
+
 ## X
 
 {{ include "tools/x2pro" }}
