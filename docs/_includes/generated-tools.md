@@ -384,6 +384,10 @@
 
 ---
 
+{{ include "tools/spokesx-video-transcript-srt-vtt-converter" }}
+
+---
+
 {{ include "tools/srt-overlap-check" }}
 
 ---
