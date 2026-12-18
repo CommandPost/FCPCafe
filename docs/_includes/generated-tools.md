@@ -380,6 +380,10 @@
 
 ---
 
+{{ include "tools/spokesx-video-bitrate-file-size-calculator" }}
+
+---
+
 {{ include "tools/srt-overlap-check" }}
 
 ---
