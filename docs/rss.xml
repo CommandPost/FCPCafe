@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 19:22:11 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 21:41:35 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 19:22:11 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 21:41:35 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26450,6 +26450,129 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#15th-december-2026</link>
             <guid isPermaLink="false">15th December 2026</guid>
             <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[19th December 2026]]></title>
+            <description><![CDATA[<p>Happy Saturday! 👋</p>
+<p>It's holiday time! Yay! 🥳</p>
+<p>Yesterday was my last official work day of the year (although I still need to do accounting/payruns on Monday) - so I'm officially on holidays! Yippee!</p>
+<p>There's been two CommandPost releases since my last post. I've mainly been concentrating on user feedback, bug fixes and user interface improvements.</p>
+<p><strong>CommandPost v3.2.2 (8193)</strong> contains the following changes:</p>
+<p><strong>🎉 New Features:</strong></p>
+<ul>
+<li>Added an opt-in, App Sandbox-safe <strong>Virtual Mackie Control</strong> (<code>CommandPost MCU</code>) CoreMIDI <strong>DAW Bridge</strong> in <strong>Settings › Control Surfaces › DAW Bridge</strong> (off by default), letting control surfaces and companion devices drive DAWs with a <strong>Logic Pro</strong> MCU starter layout, interactive <strong>Self-Test</strong>, port conflict checks, diagnostics and read-only MCP status.</li>
+<li>Added <strong>Virtual HUI</strong> (<code>CommandPost HUI</code>) surface mode to the <strong>DAW Bridge</strong> with <strong>Generic HUI</strong>, <strong>Pro Tools</strong> and <strong>Cubase or Nuendo</strong> host mappings, 14-bit motorised faders with reflection quarantine and volume guards, scoped automation controls with local confirmation in Settings, a <strong>Pro Tools</strong> HUI + PTSL starter layout, interactive HUI <strong>Self-Test</strong>, diagnostics and redacted MCP status.</li>
+<li>Added <strong>Gemini Image Studio</strong> (generate, edit, outpaint and split layers using your Gemini API key with opt-in cloud consent) alongside <strong>Prompt-to-Icon</strong> in the Icon Designer and <strong>Prompt-to-Wallpaper</strong> in the Page Wallpaper editor, layered <strong>Final Cut Pro</strong> (<code>.fcpxmld</code>) and <strong>Apple Motion</strong> (<code>.motn</code>) subject cutout exports, an <strong>AI Still</strong> proxy in the Final Cut Pro Workflow Extension, <strong>Cross-NLE Clean-Feed Capture</strong> directly into Gemini Image Studio, optional <strong>DaVinci Resolve Media Pool</strong> sRGB still import via CommandPost Helper, and approval-gated actions and MCP tools.</li>
+<li>Added a native <strong>USB-C &amp; Hardware Port Inspector</strong> for Apple Silicon Macs displaying cable e-marker ratings, USB Power Delivery, Thunderbolt and DisplayPort link speeds, and port health counters, with custom port labels, health warning alerts (cable limits, overcurrent events and rapid reconnects), automation triggers, live surface feedback, actions and MCP tools.</li>
+<li>Added a custom <strong>Final Cut Pro</strong> <strong>Clip Export</strong> share destination and <strong>ProRes Extraction</strong> window for lossless ProRes clip extraction from timelines and standalone movies, complete with clip filters, job review, assignable actions and MCP tools.</li>
+<li>Added native sandboxed <strong>Dyson Purifier</strong> (<code>HP09</code> Hot+Cool and <code>TP09</code> Cool) local-network MQTT control and Bonjour discovery in <strong>Settings › Studio Lighting &amp; Smart Home</strong>, with 33 assignable actions, coalesced dials, live button labels, Keychain password storage and MCP tools.</li>
+<li>Added an optional one-time <strong>Import from MyDyson…</strong> sheet in <strong>Settings › Studio Lighting &amp; Smart Home</strong> using email, password and verification-code sign-in to fetch local MQTT credentials for Dyson purifiers without a Wi-Fi password sticker; account details live only in memory for the sheet and are never stored or logged.</li>
+<li>Added <strong>Semantic Button Lights</strong> with live state and role-based colour feedback across supported control surfaces (including Yamaha CC1, Loupedeck, X-Touch One, nanoKONTROL2, Mackie HUI, Command|8 and BCF2000), plus the read-only <code>button_lights_get</code> MCP tool.</li>
+<li>Added a pure-Swift <strong>EDL Engine</strong> with multi-event match preflight review and verified cuts-only outbound EDL export (<strong>CMX 3600</strong>, <strong>File32</strong> and <strong>File129</strong>).</li>
+<li>Added an <strong>Avid EDL to Final Cut Pro</strong> conform engine that conforms resolved EDL reviews into browser-linked <strong>FCPXML</strong> Sync Clips and Multicam Clips, preserving J/L split edits, retimes and sound-only edits with sandboxed preview and publication.</li>
+<li>Added the <strong>Pro Tools EDL Bridge</strong> with upgraded EDL preflight, media-free <strong>Offline Guide AAF</strong> export, <strong>Reconform Change Markers</strong> and live Pro Tools session and marker handoff (Pro Tools 2025.06 or later for live actions; offline guide AAF export works without Pro Tools).</li>
+<li>Added <strong>Compressor</strong> CLI MXF proxy preparation with reel metadata annotations, MobID-clean naming and post-render verification of reel, filename, duration and timecode.</li>
+<li>Added an assignable and MCP-callable <strong>Final Cut Pro</strong> pasteboard action that wraps copied clips in an alternate-size, DTD-valid <strong>Sync Clip</strong>, leaving non-XML clipboard contents untouched.</li>
+<li>Added <strong>Play Trackpad Haptic Tap</strong> (<code>mac.haptic.perform</code> under <strong>Mac › Sound</strong>) using public macOS Force Touch trackpad haptics (Generic, Alignment and Level Change), opt-in <strong>AI Coding Agents</strong> trackpad haptic cues in Settings with matching MCP tools, and a shared <code>HapticRateGovernor</code> rate cap covering both Force Touch trackpad and Loupedeck vibration calls.</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Added an always-visible <strong>Source</strong>, <strong>Category</strong>, <strong>Subcategory</strong> and <strong>Clear</strong> filter bar directly underneath the <strong>Search Console</strong> search field (<a href="https://github.com/CommandPost/CommandPost/issues/3633">#3633</a>). Thanks Matthieu Laclau!</li>
+<li><strong>Search Console</strong> now saves your active drill-down filter, hidden sources and an opt-in <strong>Hide Uninstalled Apps</strong> toggle across relaunches strictly as global preferences on your Mac, with new controls in <strong>Settings › Menu Bar</strong>, a <strong>Sources Shown</strong> menu, five setting actions and optional MCP preference fields (<a href="https://github.com/CommandPost/CommandPost/issues/3630">#3630</a>). Thanks freppair!</li>
+<li>Expanded native <strong>Elgato Key Light</strong> support across <strong>Key Light</strong>, <strong>Key Light Air</strong>, <strong>Key Light Mini</strong>, <strong>Key Light Neo</strong>, <strong>Key Light Pro</strong>, <strong>Ring Light</strong> and <strong>Light Strip</strong> with full HSB colour, brightness and temperature control (21 actions), live semantic feedback and four dedicated MCP tools.</li>
+<li>Expanded <strong>Footage Sync</strong> with dynamic continuity metadata passthrough and matching Final Cut Pro Metadata View export, multi-event bin planning and writing (matching Avid MobID names and duplicate sound files), tab-delimited <strong>ALE</strong> export, and opt-in offline audio enhancements (<strong>Voice Isolation</strong> and <strong>Loudness</strong> on external sound).</li>
+<li>Added offline <strong>FCPXML</strong> pre-parse DTD validation covering Apple’s official FCPXML 1.0–1.15 DTDs (<code>fcp.xml.validate-dtd</code>) and a direct <strong>FCPXML 1.13</strong> OpenTimelineIO-to-FCPXML writer gated by DTD, semantic and readback verification, with full action and MCP parity.</li>
+<li>Improved <strong>Yamaha CC1</strong> support with companion software conflict diagnosis, sleep and lock blackout power policy, updated setup documentation and a <strong>Logic Pro</strong> starter bank.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li>Fixed <strong>Final Cut Pro</strong> Effects and Transitions panes staying visible after running <strong>Search Console</strong> Apply commands by restoring pane visibility reliably even after slow timeline re-reads or project changes (<a href="https://github.com/CommandPost/CommandPost/issues/3629">#3629</a>). Thanks freppair!</li>
+<li>Prevented Camera Extension update status text from truncating in <strong>Settings › A/V Output</strong> (<a href="https://github.com/CommandPost/CommandPost/issues/3631">#3631</a>).</li>
+<li>Protected <strong>Final Cut Pro</strong> Inspector and menu edits in <strong>CommandPost Helper</strong> so adjustments stop safely instead of targeting the wrong control when the selected clip or Inspector controls change mid-edit.</li>
+<li>Restored <strong>Final Cut Pro</strong> Reorient 360 <strong>Convergence</strong> adjustments when both a slider and a numeric field appear together in the Video Inspector.</li>
+<li>Fixed <strong>Adobe Audition 2027</strong> workspace focus detection blocking <code>audition.key.*</code> shortcut actions and eliminated a <strong>CommandPost Helper</strong> shortcut XML polling spike by caching unchanged shortcut presets (<a href="https://github.com/CommandPost/CommandPost/issues/3632">#3632</a>). Thanks Juox Aeon!</li>
+</ul>
+<p><strong>CommandPost v3.2.3 (8194)</strong> contains the following changes:</p>
+<p><strong>🎉 New Features:</strong></p>
+<ul>
+<li>Added an expanded <strong>A/V Output Monitor</strong> QC and colour-inspection suite featuring an <strong>HDR Nit Inspector</strong>, <strong>Clip Check Zebras</strong>, <strong>Rec. 709</strong> and <strong>Display P3</strong> gamut warnings, live <strong>Peak / Avg / MaxCLL / MaxFALL</strong> telemetry with clickable telemetry pills, a <strong>Hover Pixel Probe</strong> and persistent <strong>Colour Pins</strong>, <strong>A/B Difference QC</strong>, GPU 3D <code>.cube</code> <strong>Viewing LUTs</strong> with camera log presets, single-key <strong>Raw Bypass</strong> and <strong>LUT Split Wipe</strong>, an <strong>8× Detail Loupe</strong>, <strong>Multi-View Monitor Windows</strong>, <strong>Golden Ratio</strong>, <strong>Golden Spiral</strong>, <strong>Diagonal</strong> and <strong>Symmetry</strong> framing guides, and frame and scope reuse when paused to reduce GPU work.</li>
+<li>Added a summonable <strong>Radial Shuttle &amp; Jog Wheel HUD</strong> across <strong>Final Cut Pro</strong>, <strong>Adobe Premiere Pro</strong>, <strong>DaVinci Resolve</strong>, <strong>Avid Media Composer</strong> and <strong>Logic Pro</strong>, with Force Touch trackpad haptics.</li>
+<li>Added <strong>Companion Review</strong> with live GPU <strong>Ink</strong> and ephemeral <strong>Laser</strong> draw-over across <strong>iPad</strong>, <strong>iPhone</strong>, <strong>Apple Vision Pro</strong> and <strong>Mac</strong>, timecode-pinned <strong>Frame Notes</strong> and a view-only <strong>NDA Watermark</strong> preset.</li>
+<li>Added a sandboxed <strong>Zero-Compression ZIP64 Packager</strong> available in the Everyday Mac UI, via <strong>Finder Selection</strong> and <strong>Watch Folders</strong>, and through assignable actions and MCP.</li>
+<li>Added an <strong>A/V Output Monitor</strong> GPU <strong>Blanking QC</strong> overlay and <strong>SDR / HDR Calibration Test Patterns</strong>, with optional Clean Feed and <strong>Blackmagic Design DeckLink</strong> routing.</li>
+<li>Added 9 cross-NLE <strong>Timeline Playhead Bookmarks</strong> across <strong>DaVinci Resolve</strong>, <strong>Final Cut Pro</strong>, <strong>Adobe Premiere Pro</strong> and <strong>Avid Media Composer</strong> with live control surface feedback, plus a <strong>Baked-Master Notcher</strong> for XML, EDL, FCP 7 XML and OpenTimelineIO (OTIO) with DTD-validated <strong>FCPXML</strong> export.</li>
+<li>Expanded the <strong>DaVinci Resolve Toolkit</strong> with one-tap <strong>Clip Property Cycling</strong>, quick timeline and database project utilities, a searchable parametric <strong>Timeline Index</strong> with <strong>Autocolour</strong>, <strong>Autogroup</strong> and <strong>Autoflag</strong>, a <strong>Clip &amp; Media Pool Metadata Inspector</strong>, <strong>Marker Toolbox</strong> sync with filtered batch editing, CSV and HTML colour swatch reports and <strong>Batch Render from Markers</strong>, local on-device Vision visual clip clustering to copy grades and Fusion compositions between timelines or apply grades from Gallery stills, and an opt-in read-only local-LAN <strong>Web Companion</strong> dashboard.</li>
+<li>Added a sandboxed <strong>Dolby Vision XML QC Inspector</strong> (CM 2.9, 4.0 and 5.1.0) with an <strong>L1 Peak-Luminance Heatmap</strong>, custom deliverable validation presets, trimmed subclip XML and <strong>CMX 3600 EDL</strong> export, batch folder processing and optional <strong>DaVinci Resolve</strong> playhead sync.</li>
+<li>Added <strong>Push-to-Talk Voice Commands</strong> and <strong>Instant Action Grammar</strong> with on-device speech recognition, a non-focus-stealing HUD, contextual repeat phrases, an optional local loopback Whisper server (127.0.0.1 / [::1]) and opt-in Search Console AI Help fallback.</li>
+<li>Added <strong>Guide Mode</strong> and a click-through visual overlay anchored to application windows, including <strong>Show Me</strong> directly from <strong>Search Console</strong>.</li>
+<li>Added <strong>CommandPost Helper</strong> UI element inspection and precision actions, automation execution modes (<strong>Dry Run</strong>, <strong>Background</strong> and <strong>Drive</strong>) with window-occlusion safety checks, a <strong>Double-Escape Kill Switch</strong> (working in CommandPost, or in any app when CommandPost Helper's global kill switch is armed) with <strong>User-Input-Wins</strong> priority for input-posting automations, a <strong>Floating Safety Confirmation Pill</strong>, <strong>Private Single-App Capture</strong> and <strong>Screen Change Triggers</strong>, <strong>Per-App Automation Notes</strong>, automatic secret redaction, a live <strong>What Leaves Your Mac</strong> privacy disclosure, <strong>Diagnostics Doctor</strong> and a 6-stage <strong>Action Latency Profiler</strong>.</li>
+</ul>
+<p>The feedback from <strong>CommandPost v3</strong> has been AMAZING! I'm absolutely blown away by what people are doing with it.</p>
+<p>You can buy <strong>CommandPost v3</strong> on the Mac App Store today! You can learn more on the <a href="https://commandpost.fcp.cafe">CommandPost Website</a>.</p>
+<p><strong>SpliceKit v4.0.1 (Build 2)</strong> is also out now.</p>
+<p>It includes the following changes:</p>
+<p><strong>🔨 Improvement:s</strong></p>
+<ul>
+<li><strong>Localized Final Cut Pro menus.</strong> SpliceKit now finds menu commands across supported interface languages, including the View menu for the frame rate meter. Thanks to <a href="https://github.com/p0page">p0page</a> for <a href="https://github.com/latenitefilms/SpliceKit/pull/4">#4</a>.</li>
+<li><strong>Roles Based Mixer.</strong> Mix audio on role, subrole and master busses without creating compound clips. Thanks to <a href="https://github.com/bcassin">bcassin</a> / InnerParakeet for <a href="https://github.com/latenitefilms/SpliceKit/pull/5">#5</a>. Two rounds of follow-up fixes improved security, thread safety and stability. The <a href="https://github.com/latenitefilms/SpliceKit/tree/4.0.1-build-2/Plugins/RolesBasedMixer">optional plug-in and installation instructions</a> are available separately for Mac computers with M-series chips running macOS 14 or later.</li>
+<li><strong>SpliceKit Patcher 4.0.1 (Build 2).</strong> Developer ID release builds now sign bundled hardened-runtime executables with secure timestamps.</li>
+</ul>
+<p>You can learn more on the <a href="https://splicekit.fcp.cafe">SpliceKit website</a>.</p>
+<p><strong>A roles-based mixer for Final Cut Pro:</strong></p>
+<p>Inner Parakeet built a roles-based mixer for Final Cut Pro as a free SpliceKit plug-in. The creator calls it alpha software, so try it on a test project before relying on it for a job.</p>
+<p><a href="https://www.youtube.com/watch?v=PciJj14XmCA"><img src="/static/youtube-PciJj14XmCA.jpg" alt="I Built Final Cut Pro's Missing Roles-Based Mixer"></a></p>
+<p>In other news from around the web (just quickly as I need to run!)...</p>
+<p><strong>Media Sync Tool, Simon Says and fcp2aaf:</strong></p>
+<p><a href="https://apps.apple.com/au/app/media-sync-tool/id1559556642">Media Sync Tool 2.1.1</a> adds Final Cut Pro 13 and FCPXML v1.15 support. If several shoot days live in one folder, you can now use date keywords to keep them separate. The update also warns about mixed shoot days and mismatched frame rates before you hand the sync off.</p>
+<p><a href="https://apps.apple.com/au/app/simon-says-transcription/id1441555493">Simon Says 3.9.94</a> fixes an awkward spot in the transcription workflow: if a job doesn't start after checkout, you can retry from the same window without going through checkout again. That applies in both the Mac app and the Final Cut Pro extension.</p>
+<p>For sound turnovers, <a href="https://fcp2aaf.com/changelog/">fcp2aaf 26.12.02</a> adds a French interface and manual, lets you enter a start timecode for 29.97 and 59.94 drop-frame sessions, and lets you export just markers as MIDI or CSV from projects with no audio to deliver.</p>
+<p><strong>Blackmagic Camera v3.6 and Resolve v21.2.2:</strong></p>
+<p><a href="https://apps.apple.com/au/app/blackmagic-camera/id6449580241">Blackmagic Camera v3.6</a> adds support for Cinematic clip metadata on iPhone 18 Pro, along with a separate depth-of-field slider and search in camera settings. If you plan to adjust focus in post, it’s worth testing a short clip in your edit before the shoot.</p>
+<p><a href="https://apps.apple.com/au/app/davinci-resolve/id571213070">DaVinci Resolve v21.2.2</a> has also reached the Mac App Store with Blackmagic RAW 6.1 support. That’s useful if you cut in Final Cut Pro but also open newer BRAW footage in Resolve for colour or finishing.</p>
+<p><strong>UniFi Remote:</strong></p>
+<p>If you look after edit suites across more than one site, <a href="https://blog.ui.com/article/introducing-unifi-remote">Ubiquiti’s UniFi Remote</a> brings screen sharing and remote desktop for Macs and Windows PCs into UniFi Site Manager, with no software licence fee. There’s also a separate 4K hardware KVM for getting eyes on a machine that won’t boot far enough for remote desktop.</p>
+<p><strong>Pro Zooms 5.0:</strong></p>
+<p>Dylan Bates (The Final Cut Bro) has released <a href="https://fcbplugins.com/b/prozooms">Pro Zooms v5.0</a> for Final Cut Pro. The plug-in puts zoom, focus and tracking controls in the viewer, so you can set up a punch-in or reframe a moving subject without building the move from scratch with keyframes.</p>
+<p><strong>FinalStack extensions for Final Cut Pro</strong></p>
+<p><strong>Constellations</strong> is a freeform board built during the edit of its creator’s first feature. Drag clips from the Final Cut Pro Browser onto the board, play one take while the alternatives stay in view, then drag just the range you want into the timeline. <a href="https://video.wixstatic.com/video/75d607_2017657189d54597b64ffe9c59a4b68e/1080p/mp4/file.mp4">Watch the 85-second demo</a>.</p>
+<p><a href="https://www.andandandfilms.art/extensions-fcp">And And And Films’ FinalStack extensions</a> also include <strong>Audio Suite</strong> for mixing by role, recording ADR, performing Foley and designing sound, <strong>Notebook</strong> for searchable, timecoded notes, and <strong>Loudness Monitor</strong> for checking LUFS and true peak. Constellations and these three extensions each offer a 14-day trial.</p>
+<p><strong>Timeline Compare</strong> shows moved or trimmed clips, speed and effect changes, and individual volume keyframes. You can search by source or timeline timecode and export a PDF, CSV or EDL. The separate <a href="https://apps.apple.com/au/app/finalstack-audio-remote/id6845007608">FinalStack Audio Remote</a> lets you ride faders and draw fades from an iPad or iPhone paired with the Mac extension.</p>
+<p>DaVinci Conform, Pro Tools Conform, VFX Bridge and Logic Link are listed as coming soon.</p>
+<p><strong>Halate Pro brings colour grading tools to Final Cut Pro:</strong></p>
+<p><a href="https://halatepro.com/">Halate Pro</a> is a colour grading app for Apple silicon Macs that connects to Final Cut Pro through an FxPlug 4 plug-in.</p>
+<p>If you’re cutting footage from several cameras, you can use Clip Groups to apply a shared colour conversion to shots from the same camera. Open Flow to organise individual corrections, then use an HSL or shape mask to isolate part of a shot.</p>
+<p><a href="https://halatepro.com/assets/halate-pro-motion-v5.mp4"><img src="/static/halate-pro-flow.jpg" alt="Halate Pro’s Flow interface"></a></p>
+<p><a href="https://halatepro.com/assets/halate-pro-motion-v5.mp4">Watch the demo</a> or <a href="https://halatepro.com/pricing/">try all the tools free for 60 days</a>. The developer says no credit card is required.</p>
+<p><strong>MotionPrep:</strong></p>
+<p>If you build Final Cut Pro templates in Motion, Century Creatives’ <a href="https://fxfactory.com/info/motionprep/">MotionPrep</a> is an FxFactory app that docks beside your project to publish, organise and rename parameters in bulk. Nine Smart Commands handle toggles, in and out animations, staggered timing and on-screen controls, and the app stays in sync with Motion without writing changes until you click Apply Changes. MotionPrep requires Apple silicon and FxFactory, is currently US$49 (regularly US$59), and has a demo and tutorial on the product page.</p>
+<p><strong>PostWatch 5:</strong></p>
+<p>San Francisco editor and developer Chris Roy has released <a href="https://chrisroyfilms.com/postwatch/">PostWatch 5</a>. It sends a Pushover alert to your phone when a watched export or encode finishes or fails. Handy if you’ve stepped away from a long export in Final Cut Pro, Premiere Pro, Resolve, Compressor, Media Encoder or HandBrake. Version 5 is a major rebuild with a refreshed interface, simpler setup and macOS Golden Gate support. Chris also makes <a href="https://chrisroyfilms.com/postsync/">PostSync</a> for syncing settings and presets across edit machines.</p>
+<p><strong>Apple’s Creators Call tutorials:</strong></p>
+<p>Apple has posted four new Creator Studio tutorials, <a href="https://www.macrumors.com/2026/12/15/apple-creator-studio-tutorial-videos/">as spotted by MacRumors</a>. Filmmaker Samba walks through <a href="https://www.youtube.com/watch?v=kdpmdDd4WlE">starting your first Final Cut Pro edit</a> and <a href="https://www.youtube.com/watch?v=_QqU9Z6N7ag">editing faster in Final Cut Pro</a>. The other two videos cover Logic Pro with musician Ellie Dixon.</p>
+<p><a href="https://www.youtube.com/watch?v=kdpmdDd4WlE"><img src="/static/youtube-kdpmdDd4WlE.jpg" alt="Starting your first Final Cut Pro edit"></a></p>
+<p><a href="https://www.youtube.com/watch?v=_QqU9Z6N7ag"><img src="/static/youtube-_QqU9Z6N7ag.jpg" alt="Editing faster in Final Cut Pro"></a></p>
+<p><strong>Three generations of trailer editors:</strong></p>
+<p>In <a href="https://www.youtube.com/watch?v=lrnuhs3o2uE">3 Generations of Video Editors Create the Same Trailer</a>, the Windows YouTube channel gives three editors the same brief and has them tackle it with tools from different eras, from physically cutting tape to adding visual effects digitally.</p>
+<p><a href="https://www.youtube.com/watch?v=lrnuhs3o2uE"><img src="/static/youtube-lrnuhs3o2uE.jpg" alt="3 Generations of Video Editors Create the Same Trailer"></a></p>
+<p><strong>AI and the editor’s job, with Philip Hodgetts:</strong></p>
+<p>Digital CONNtent Creators’ second episode of <em>CONNected</em> talks with Philip Hodgetts about what AI means for the editor’s job.</p>
+<p><a href="https://www.youtube.com/watch?v=N4g5OpOh1TM"><img src="/static/youtube-N4g5OpOh1TM.jpg" alt="CONNected Episode 02: AI and the Editor's Job, with Philip Hodgetts"></a></p>
+<p><strong>Two free apps from Ripple Training:</strong></p>
+<p><a href="https://www.rippletraining.com/apps/">Ripple Training’s apps page</a> brings together two free tools from Mark Spencer. <strong>3D to Timeline</strong> turns USDZ models into animated Final Cut Pro titles, one at a time or in batches, without needing Motion installed. <a href="https://apps.apple.com/au/app/ripple-tips/id6822088256">Ripple Tips</a> puts a short Final Cut Pro or Motion tip in a daily widget on your Mac or iPad, with searchable past tips and favourites.</p>
+<p><strong>nablet Winter Deal:</strong></p>
+<p>nablet is offering <strong>33% off all products in its <a href="https://nablet.com/shop/">online shop</a></strong> with the code <code>nablet-Winter-Deal</code> at checkout. The offer covers its Avid Media Composer AMA plug-ins, n.Player, Video Search, mediaEngine Express and MXF, MP4 and TS utilities. The December newsletter doesn’t specify an end date.</p>
+<p><strong>Waves Audio warns customers about a third-party breach:</strong></p>
+<p>In an email to customers, Waves Audio said a vendor that handles product reviews and ratings for its website reported a data breach. Waves says its own systems were not breached. The affected data may include names, email addresses, order numbers and dates, and products purchased. Waves says payment card details, bank details and Waves account passwords were not included.</p>
+<p>If you get an unexpected email about a Waves order or refund, don’t click through, even if it names a plug-in you bought. Go directly to <a href="https://www.waves.com/contact-us">Waves customer support</a> if you need to check it.</p>
+<p><strong>A clearance lesson from <em>6 Underground</em>:</strong></p>
+<p><a href="https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke">The Guardian reports</a> that a Florence appeals court ordered Netflix Italy and two production companies to pay €420,000 and remove the image of Michelangelo’s <em>David</em> from a car-chase scene in Michael Bay’s <em>6 Underground</em>. The ruling concerned both the lack of authorisation to use the image and how the film depicted the sculpture. Netflix Italy said it intended to appeal. One for the clearance checklist: even a digital depiction of a centuries-old artwork can raise issues beyond copyright.</p>
+<p><strong>Which <em>Thunderbirds</em> episodes should get a 4K restoration?</strong></p>
+<p>Back in April we <a href="/news/20260430">covered a separate <em>Thunderbirds</em> film rescue</a>. Now Anderson Entertainment is <a href="https://gerryanderson.com/en-sc/pages/thunderbirds-4k-vote">asking fans to pick two of the 28 original episodes</a> still awaiting a 4K restoration. Voting is open through Monday 21 December, and the team intends to restore the winners if the film elements, rights and production work allow it.</p>
+<p>Thanks team! 👋</p>
+]]></description>
+            <link>https://fcp.cafe/#19th-december-2026</link>
+            <guid isPermaLink="false">19th December 2026</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
