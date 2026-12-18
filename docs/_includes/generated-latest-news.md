@@ -67,7 +67,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -77,7 +77,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -87,7 +87,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -97,7 +97,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -109,7 +109,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -119,7 +119,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -129,7 +129,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -139,7 +139,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -149,7 +149,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -159,7 +159,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -169,7 +169,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -179,7 +179,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -189,7 +189,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -199,7 +199,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -209,7 +209,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -219,7 +219,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -229,7 +229,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -239,7 +239,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -249,7 +249,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -259,7 +259,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -269,7 +269,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -281,7 +281,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -293,7 +293,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -303,7 +303,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -315,7 +315,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -327,7 +327,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -339,7 +339,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -349,7 +349,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -359,7 +359,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -369,7 +369,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -431,7 +431,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -441,7 +441,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -451,7 +451,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -461,7 +461,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -471,7 +471,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -481,7 +481,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -491,7 +491,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -501,7 +501,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -511,7 +511,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
