@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 21:41:35 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:26:46 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 21:41:35 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 21:26:46 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26539,10 +26539,11 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
 <p><strong>Timeline Compare</strong> shows moved or trimmed clips, speed and effect changes, and individual volume keyframes. You can search by source or timeline timecode and export a PDF, CSV or EDL. The separate <a href="https://apps.apple.com/au/app/finalstack-audio-remote/id6845007608">FinalStack Audio Remote</a> lets you ride faders and draw fades from an iPad or iPhone paired with the Mac extension.</p>
 <p>DaVinci Conform, Pro Tools Conform, VFX Bridge and Logic Link are listed as coming soon.</p>
 <p><strong>Halate Pro brings colour grading tools to Final Cut Pro:</strong></p>
-<p><a href="https://halatepro.com/">Halate Pro</a> is a colour grading app for Apple silicon Macs that connects to Final Cut Pro through an FxPlug 4 plug-in.</p>
-<p>If you’re cutting footage from several cameras, you can use Clip Groups to apply a shared colour conversion to shots from the same camera. Open Flow to organise individual corrections, then use an HSL or shape mask to isolate part of a shot.</p>
-<p><a href="https://halatepro.com/assets/halate-pro-motion-v5.mp4"><img src="/static/halate-pro-flow.jpg" alt="Halate Pro’s Flow interface"></a></p>
-<p><a href="https://halatepro.com/assets/halate-pro-motion-v5.mp4">Watch the demo</a> or <a href="https://halatepro.com/pricing/">try all the tools free for 60 days</a>. The developer says no credit card is required.</p>
+<p>Matching Log footage from different cameras usually means a round-trip to another app. <a href="https://halatepro.com/">Halate Pro</a> keeps that work inside Final Cut Pro: it's a colour grading app for Apple silicon Macs that connects through an FxPlug 4 plug-in.</p>
+<p>Colour Space Transformation brings each camera into a common working space, with tone mapping and saturation compression to keep highlights and strong colours under control before delivering in Rec.709. Clip Groups share that conversion across shots from the same camera, and Flow shows the order of every correction, so you can move a curve before or after a LUT, or bypass one step to see what it adds.</p>
+<p>There are also Primary and Log wheels, curves, HSL and shape masks, LUTs with adjustable intensity, Waveform, RGB Parade and Vectorscope, False Color and Skin False Color, Stills and Wipe comparisons, noise reduction, and detachable panels for multi-display setups.</p>
+<p><a href="https://halatepro.com/assets/halate-pro-motion-v5.mp4"><img src="/static/halate-pro-false-color.jpg" alt="Halate Pro’s Skin False Color and Flow"></a></p>
+<p><a href="https://halatepro.com/assets/halate-pro-motion-v5.mp4">Watch the demo</a> or <a href="https://halatepro.com/pricing/">try all the tools free for 60 days</a>. The developer says no credit card is required. There's also <a href="https://halatepro.com/docs/">documentation</a> and a playlist of <a href="https://www.youtube.com/playlist?list=PLX2uIypX6XWo">quick tutorials</a> on YouTube.</p>
 <p><strong>MotionPrep:</strong></p>
 <p>If you build Final Cut Pro templates in Motion, Century Creatives’ <a href="https://fxfactory.com/info/motionprep/">MotionPrep</a> is an FxFactory app that docks beside your project to publish, organise and rename parameters in bulk. Nine Smart Commands handle toggles, in and out animations, staggered timing and on-screen controls, and the app stays in sync with Motion without writing changes until you click Apply Changes. MotionPrep requires Apple silicon and FxFactory, is currently US$49 (regularly US$59), and has a demo and tutorial on the product page.</p>
 <p><strong>PostWatch 5:</strong></p>
