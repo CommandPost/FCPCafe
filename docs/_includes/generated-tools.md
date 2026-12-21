@@ -414,6 +414,10 @@
 
 ## T
 
+{{ include "tools/takelint" }}
+
+---
+
 {{ include "tools/talking-assembly" }}
 
 ---
