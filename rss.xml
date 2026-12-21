@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 21:26:46 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 22:32:35 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 21:26:46 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 22:32:35 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26574,6 +26574,77 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#19th-december-2026</link>
             <guid isPermaLink="false">19th December 2026</guid>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[22nd December 2026]]></title>
+            <description><![CDATA[<p>Happy Tuesday! 👋</p>
+<p>Lots of updates today! 🥳</p>
+<p>I'm also still working on a massive <strong>CommandPost v3</strong> update, major <strong>Marker Toolbox</strong> update, and a new <strong>LateNite Animator</strong> product for Mac and iPad! 🤯</p>
+<p><strong>Transfer Toolbox v2.1.1</strong> is out now!</p>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Added support for converting Final Cut Pro v13.0.1 (for Mac) and Final Cut Pro Creator Studio v13.0.1 (for Mac) libraries to Final Cut Pro Creator Studio v4.0 (for iPad).</li>
+</ul>
+<p>You can learn more and download on the <a href="https://transfertoolbox.fcp.cafe">Transfer Toolbox website</a>.</p>
+<p><strong>Jumper v2026.12.20</strong> is out now! 🥳</p>
+<p><strong>🥳 New Features:</strong></p>
+<ul>
+<li>DaVinci Resolve: multicam clips are finally supported in Resolve!</li>
+<li>People: select one or many faces from a face group and move them to another named person.</li>
+<li>Face grouping: a new strictness slider lets you pick a point between the presets when regrouping. Thanks &lt;@1324332815210512385&gt;!</li>
+<li>AI agents can read your tag collections, create new ones and save moments to them.</li>
+<li>Filter the media table by Summary Analysis. Thanks &lt;@1324332815210512385&gt;!</li>
+<li>A snazzier redesigned Jumper launcher app for macOS.</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Premiere Pro: Match frame now searches exactly what the Program Monitor shows, titles, effects and speed changes included. Thanks &lt;@1475445497073238158&gt;!</li>
+<li>When a Jumper search result's file isn't in your project, the warning message now offers to add it.</li>
+<li>Avid: speech results in sync clips with pre-roll land where they're heard, also when the master clips' bin isn't loaded. Thanks Pablo R!</li>
+<li>Avid: timelines written by AI agents give each audio track its own channel of the clip. Thanks Pablo R!</li>
+<li>Jumper's media table reliably shows file durations, not just after a file is analyzed.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li>Visual results from 23.976, 29.97 and 59.94 fps clips land on the exact frame Jumper shows, instead of up to 3.6 seconds early an hour into a clip. This fix affects Jumper in Premiere Pro, DaVinci Resolve and using Jumper via AI agents.</li>
+<li>Drag-and-dropped items from a Jumper search result to the timeline now behave the same as Jumper's &quot;Add to timeline&quot; button.</li>
+<li>Final Cut Pro: jumps to frames in phone clips with odd frame rates (e.g. 30.02 fps) land on the right frame, and so do results in 23.976, 29.97, 59.94 and drop-frame clips after Jumper restarts.</li>
+<li>Premiere Pro: fix an issue where multicam clips would not be detected/usable in Jumper when they were in a bin (not root of project).</li>
+<li>Regrouping more than 100,000 faces at Loose no longer puts everyone in one group. Thanks for reporting &lt;@1091378537166020648&gt;!</li>
+<li>Summary Analysis (macOS for now, Windows in the next update): summaries that follow the transcript's language now come out in Russian, Cantonese, Thai, Hindi, Malay, Filipino, Persian and Darija (written in Arabic), not English. The same goes for Chinese, Japanese, Korean, Vietnamese and Arabic transcripts made before the December 13 update.</li>
+<li>Settings are no longer lost when the disk is full, or on Windows while antivirus reads the file.</li>
+<li>Plus many other small improvements and bug fixes!</li>
+</ul>
+<p>You can download and learn more <a href="https://getjumper.io/?ref=fcpcafe">here</a>.</p>
+<p><strong>SpliceKit v4.1.0 (Build 3)</strong> is out now!</p>
+<p>Whilst <strong>CommandPost v3</strong> is now closed source (and heavily tested), SpliceKit is now our open source community driven experiment.</p>
+<p>Most of the changes below were submitted by the SpliceKit Community, and pretty much all generated by LLMs. 🤯</p>
+<p><strong>⚠️ Before You Update:</strong></p>
+<ul>
+<li>Move any copy of the 4.0.1 audio ducking example out of <code>~/Library/Application Support/SpliceKit/lua/auto/</code> before launching the enhanced editor. It can run at startup and silence an entire clip. Updates preserve your existing scripts. Use the patcher’s <strong>Migration Guide…</strong> to <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#updating-lua-examples">switch to the versioned example and helper together</a>.</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li><strong>Installation and recovery</strong>. New installations and rebuilds require internet access and <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#apple-command-line-tools">Apple’s Command Line Tools or Xcode</a> to build a verified setup helper, with guided installer prompts and recovery instructions. Update, Repair and Restore work without a compiler. Keep any recovery folder shown after an interrupted replacement; Uninstall moves only the selected enhanced editor to the Trash. See <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#updating-or-removing-splicekit">Setup and recovery</a>.</li>
+<li><strong>Roles Based Mixer 1.1</strong>. Turning the mixer off now saves and hides verified mixes as projects open, and turning it on restores them; a pending restore keeps its saved mute and shows <strong>M!</strong> on the strip. Convert to Native Mix works on a confirmed duplicate, places subroles inside the compound and roles outside, and stops before any compound edit if it cannot read a connected clip or a subrole’s parent role. This <a href="https://github.com/latenitefilms/SpliceKit/tree/4.1.0-build-3/Plugins/RolesBasedMixer">optional plug-in</a> installs separately on Macs with Apple silicon; keep the original project, review the conversion report and listen to exports. Thanks to <a href="https://github.com/bcassin">Brian Cassin (bcassin)</a> of InnerParakeet for <a href="https://github.com/latenitefilms/SpliceKit/pull/6">PR #6</a>.</li>
+<li><strong>Audio automation</strong>. Both MCP servers can write a linear volume keyframe at the playhead and verify the stored key and curve, stopping on an unconfirmed write instead of falling back to a constant volume. The standalone mixer requires a compatible bridge and disables stale controls after a lost connection.</li>
+<li><strong>Transcripts</strong>. Format 4 transcripts remain readable. <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#text-based-editor">Transcribe the current timeline again</a> before deleting or moving words or removing pauses; untranscribed speech stays protected through later edits.</li>
+<li><strong>Editing safeguards</strong>. Preview Command Palette requests with Tab and confirm with Return. Timeline ranges are marked like Final Cut Pro In/Out and verified on read-back, preserving snapping and empty-selection state. Batches and deferred edits stay bound to the project and selection they were submitted for and report progress for each action. SpliceKit leaves insufficient-media transition prompts to you. Transcript and scene edits require precise change timestamps on local APFS for the original media. See <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#before-applying-an-edit">Before applying an edit</a>.</li>
+<li><strong>Interchange</strong>. FCPXML and OpenTimelineIO imports distinguish acceptance from confirmed import. Exports create a new file by default; replacing an existing file requires explicit permission, and the <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#recovering-a-replaced-export">replaced file is kept</a> in a hidden folder beside the output.</li>
+<li><strong>Preferences</strong>. Setup and startup leave Final Cut Pro’s Cloud Content preferences unchanged.</li>
+<li><strong>SpliceKit Patcher 4.1.0 (Build 3)</strong>. The patcher and developer commands coordinate changes across editions and verify each replacement before retiring the previous files. See <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#developer-deployment-and-recovery">Developer deployment and recovery</a> and the full <a href="https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/CHANGELOG.md">changelog</a>.</li>
+</ul>
+<p>You can download and learn more on the <a href="https://splicekit.fcp.cafe">SpliceKit Website</a>.</p>
+<p>In other news...</p>
+<p><a href="https://apps.apple.com/au/app/atem-to-fcp/id6760610577">ATEM TO FCP 2.0</a> reworks how an ATEM ISO recording becomes an editable Final Cut timeline. You can now assign several camera-original clips to each ATEM input and sync them by waveform or timecode, including when a camera stops and starts. If you cut a show live but recorded better-quality originals in the cameras, you can keep the live cuts and swap in that footage for the edit. <a href="https://www.marcobucci.eu/atem-to-fcp.html">Marco Bucci’s workflow guide</a> shows how it fits together.</p>
+<p><a href="https://apps.apple.com/au/app/reference-x/id1291743117">Reference X 1.9.2</a> can now play Blackmagic RAW clips if you have Blackmagic RAW 6.1 or later installed. Handy if you’re checking source footage alongside a Final Cut project. This is playback in Reference X, not a change to how Final Cut imports BRAW.</p>
+<p><a href="https://x.com/chefbrent/status/2134098397699231957?s=20">Brent Schooley shared a walkthrough of Cutroom</a>, an internal video review tool he built at OpenAI. Reviewers leave timecoded notes and mark the batch as ready. His dot then sends those notes back to the original Codex editing session to make a revision. Brent says he edited the walkthrough with the same workflow. The clever bit is that the reviewer decides when the notes are ready, rather than kicking off a new cut with every comment.</p>
+<p>For a longer read, there’s Elad Gil’s <a href="https://blog.eladgil.com/p/ai-10x-in-2027">AI 10X in 2027</a>. The headline is a prediction. The part that feels more immediately useful to a post team is his point that tools can improve much faster than people change how they work. A better tool doesn’t, on its own, make for a better handoff.</p>
+<p>Thanks team! 👋</p>
+]]></description>
+            <link>https://fcp.cafe/#22nd-december-2026</link>
+            <guid isPermaLink="false">22nd December 2026</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
