@@ -218,6 +218,10 @@
 
 ## H
 
+{{ include "tools/halate-pro" }}
+
+---
+
 {{ include "tools/how-to-convert" }}
 
 ---
