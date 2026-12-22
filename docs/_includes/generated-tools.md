@@ -238,6 +238,10 @@
 
 ---
 
+{{ include "tools/kinoq" }}
+
+---
+
 {{ include "tools/kredi-gyro" }}
 
 ---
@@ -389,6 +393,10 @@
 ---
 
 {{ include "tools/spokesx-video-bitrate-file-size-calculator" }}
+
+---
+
+{{ include "tools/spokesx-video-thumbnail-poster-contrast-checker" }}
 
 ---
 
