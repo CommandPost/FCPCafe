@@ -1,7 +1,5 @@
 ### Halate Pro
 
-![Halate Pro with Skin False Color in split view, Flow, colour wheels and Waveform](/static/halate-pro-false-color.jpg)
-
 **Halate Pro** solves one of the biggest problems in Final Cut Pro: handling a colour workflow across different cameras. Transform each camera's colour space into a common working space, make all your colour adjustments there and create camera groups. It's fast, with powerful, professional colour grading tools built in.
 
 **Best features**
