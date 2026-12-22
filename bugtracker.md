@@ -39,6 +39,8 @@ The **Final Cut Bro's Pro Zooms 5** completely changes the way you zoom in Final
 
 Here's a list of the **30 most recently added** Final Cut Pro bug reports:
 
+- [Stale warning icon prevents project snapshots; temporary gap clip fixes both issues (December 21, 2026)](https://github.com/CommandPost/FCPCafe/issues/641)
+- [Effects and transition tab (December 17, 2026)](https://github.com/CommandPost/FCPCafe/issues/630)
 - [Quick Look in Finder spins forever on a QuickTime reference movie whose media is on an SMB volume (December 3, 2026)](https://github.com/CommandPost/FCPCafe/issues/594)
 - [Final Cut Pro doesn't treat Blackmagic HyperDeck / Cloud Store recordings as growing files (December 2, 2026)](https://github.com/CommandPost/FCPCafe/issues/592)
 - [Show/Hide state of duplicate effects instances gets mixed up (November 23, 2026)](https://github.com/CommandPost/FCPCafe/issues/580)
@@ -67,8 +69,6 @@ Here's a list of the **30 most recently added** Final Cut Pro bug reports:
 - [Hard Crash when opening a Project with a complex Audition (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/448)
 - [Audition Audio loses non-FCP Audio Effects when changing Clips (eg macOS AU or Logic AU) (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/447)
 - ["Allow export segmentation" option during export, doesn't export chapter information (February 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/446)
-- [Downscaling within FCPX leaves edge bleed from clips below top one (January 10, 2025)](https://github.com/CommandPost/FCPCafe/issues/443)
-- [Bug with timeline mouse overlay  (January 2, 2025)](https://github.com/CommandPost/FCPCafe/issues/442)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/FCPCafe/issues).
 
@@ -80,6 +80,8 @@ Here's a list of the **30 most popular** Final Cut Pro bug reports:
 
 - [FCP Browser Project Creation Date Sort Order Incorrect in Filmstrip Mode (May 2, 2025)](https://github.com/CommandPost/FCPCafe/issues/459)
 - [FCP shows FFmpeg-generated ProRes 4444 alpha as opaque on Sonoma 14.4.1 Apple Silicon; Prores decode errors in log (May 12, 2024)](https://github.com/CommandPost/FCPCafe/issues/359)
+- [Stale warning icon prevents project snapshots; temporary gap clip fixes both issues (December 21, 2026)](https://github.com/CommandPost/FCPCafe/issues/641)
+- [Effects and transition tab (December 17, 2026)](https://github.com/CommandPost/FCPCafe/issues/630)
 - [Quick Look in Finder spins forever on a QuickTime reference movie whose media is on an SMB volume (December 3, 2026)](https://github.com/CommandPost/FCPCafe/issues/594)
 - [Final Cut Pro doesn't treat Blackmagic HyperDeck / Cloud Store recordings as growing files (December 2, 2026)](https://github.com/CommandPost/FCPCafe/issues/592)
 - [Show/Hide state of duplicate effects instances gets mixed up (November 23, 2026)](https://github.com/CommandPost/FCPCafe/issues/580)
@@ -106,8 +108,6 @@ Here's a list of the **30 most popular** Final Cut Pro bug reports:
 - [4k 50p XAVC-L Footage imports as Black (April 7, 2025)](https://github.com/CommandPost/FCPCafe/issues/449)
 - [Hard Crash when opening a Project with a complex Audition (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/448)
 - [Audition Audio loses non-FCP Audio Effects when changing Clips (eg macOS AU or Logic AU) (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/447)
-- ["Allow export segmentation" option during export, doesn't export chapter information (February 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/446)
-- [Downscaling within FCPX leaves edge bleed from clips below top one (January 10, 2025)](https://github.com/CommandPost/FCPCafe/issues/443)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/FCPCafe/issues).
 
