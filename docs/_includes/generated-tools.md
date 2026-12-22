@@ -50,6 +50,10 @@
 
 ---
 
+{{ include "tools/bitmatch" }}
+
+---
+
 {{ include "tools/builder-nle" }}
 
 ---

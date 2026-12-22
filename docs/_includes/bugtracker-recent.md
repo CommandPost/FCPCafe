@@ -1,3 +1,5 @@
+- [Stale warning icon prevents project snapshots; temporary gap clip fixes both issues (December 21, 2026)](https://github.com/CommandPost/FCPCafe/issues/641)
+- [Effects and transition tab (December 17, 2026)](https://github.com/CommandPost/FCPCafe/issues/630)
 - [Quick Look in Finder spins forever on a QuickTime reference movie whose media is on an SMB volume (December 3, 2026)](https://github.com/CommandPost/FCPCafe/issues/594)
 - [Final Cut Pro doesn't treat Blackmagic HyperDeck / Cloud Store recordings as growing files (December 2, 2026)](https://github.com/CommandPost/FCPCafe/issues/592)
 - [Show/Hide state of duplicate effects instances gets mixed up (November 23, 2026)](https://github.com/CommandPost/FCPCafe/issues/580)
@@ -26,5 +28,3 @@
 - [Hard Crash when opening a Project with a complex Audition (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/448)
 - [Audition Audio loses non-FCP Audio Effects when changing Clips (eg macOS AU or Logic AU) (March 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/447)
 - ["Allow export segmentation" option during export, doesn't export chapter information (February 18, 2025)](https://github.com/CommandPost/FCPCafe/issues/446)
-- [Downscaling within FCPX leaves edge bleed from clips below top one (January 10, 2025)](https://github.com/CommandPost/FCPCafe/issues/443)
-- [Bug with timeline mouse overlay  (January 2, 2025)](https://github.com/CommandPost/FCPCafe/issues/442)
