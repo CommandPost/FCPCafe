@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 05:33:46 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 22:31:30 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 05:33:46 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 22:31:30 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26645,6 +26645,54 @@ FB13477747: [Motion 5.7/Final Cut Pro 10.7] FxPlug Parameter with an parameterID
             <link>https://fcp.cafe/#22nd-december-2026</link>
             <guid isPermaLink="false">22nd December 2026</guid>
             <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[23rd December 2026]]></title>
+            <description><![CDATA[<p>Happy Wednesday! 👋</p>
+<p>It's super interesting... whilst LLMs never really benefited <strong>CommandPost v2</strong>, since LLMs have become mainstream we're now seeing a lot more pull requests to FCP Cafe!</p>
+<p>FCP Cafe now has <a href="https://github.com/CommandPost/FCPCafe/graphs/contributors">62 contributors</a>! 🥳</p>
+<p>Thanks to EVERYONE who's added stuff to FCP Cafe!</p>
+<p>My original intention for FCP Cafe was to just build a platform that everyone else ran and did all the hard work, haha.</p>
+<p>Alas, it never really became that, and FCP Cafe really just became &quot;my voice&quot; - but it's still awesome to see people contributing apps, updating FAQ items, and correcting things in my news posts.</p>
+<p>I can't wait to see how FCP Cafe evolves in 2027!</p>
+<p>There's a few exciting things happening the Final Cut Pro land in this lazy holiday week!</p>
+<p>First up... <strong>Time in Pixels</strong> has some exciting news...</p>
+<blockquote>
+<p><strong>Final Cut Pro meets OmniScope 🫶</strong></p>
+<p>Want to monitor your edit with professional video scopes directly alongside Final Cut Pro? With Nobe OmniScope A/V Output, you can connect Final Cut Pro to OmniScope and follow your timeline in real time.
+Merry Christmas from all of us at Time in Pixels! Wishing you a wonderful holiday season.</p>
+</blockquote>
+<p><img src="/static/time-in-pixels-scopes-fcp-1.jpg" alt=""></p>
+<p><img src="/static/time-in-pixels-scopes-fcp-2.jpg" alt=""></p>
+<p><img src="/static/time-in-pixels-scopes-fcp-3.jpg" alt=""></p>
+<p><img src="/static/time-in-pixels-scopes-fcp-4.jpg" alt=""></p>
+<p><img src="/static/time-in-pixels-scopes-fcp-5.jpg" alt=""></p>
+<p><img src="/static/time-in-pixels-scopes-fcp-6.jpg" alt=""></p>
+<p>You can download and learn more on the <a href="https://timeinpixels.com">Time in Pixels website</a>.</p>
+<p>Whilst <strong>CommandPost v3</strong> also has scopes built-in, <strong>Tomasz (Tom) Huczek</strong> is an absolute genius in this department, so I would absolutely try out this solution first!</p>
+<p>There's a new audio mixer for Final Cut Pro! 🥳</p>
+<p><strong>Russ Hughes</strong> from <strong>Production Expert</strong> has released <a href="https://www.production-expert.com/fcp-mixer-pro">FCP Mixer Pro</a>, a free public beta that gives you channel faders, automation, Audio Unit inserts and sidechain ducking. Assign clips to a mixer channel and control them together rather than adjusting each clip individually.</p>
+<p><strong>Beta 142</strong> adds a dedicated loudness panel. Its <strong>Hit Target</strong> finishing tool uses a master effect on a compound clip, while <strong>Check Export</strong> measures the actual exported file and can save a corrected copy without changing the picture or original export. The live meter is an approximation, so the developer recommends measuring the finished deliverable before QC.</p>
+<p>It's been tested by the developer with Final Cut Pro 13 on Apple silicon and macOS 27. This is still a beta with no formal support, so try it on a spare project first.</p>
+<p>You can learn more on the <a href="https://www.production-expert.com/fcp-mixer-pro">FCP Mixer Pro website</a>.</p>
+<p>Funnily enough, whilst Russ Hughes has been working on this, and Brian Cassin has been working on adding a mixer to SpliceKit, I've also been working on a CommandPost v3 update with an audio mixer.</p>
+<p>This is actually something I've been tinkering with for years, and was originally going to be released as a standalone product (it even had it's own channel on the FCP Cafe Discord) - but before LLMs, Audio Units were HARD. Audio development was this black box, that very few understood - myself included.</p>
+<p>However, now with Claude, Codex, Gemini and Grok - you can basically build anything - so I've been doing just that with CommandPost v3's audio mixer. I'm still working on it as I write this post, but it's scheduled for the next <strong>CommandPost v3.3.0</strong> release.</p>
+<p>I've also been working on a major <strong>Marker Toolbox v2</strong> update, which is currently awaiting App Review approval.</p>
+<p>I'm also working on a new <strong>LateNite Animator v1</strong> product, which is NEARLY ready for TestFlight testing.</p>
+<p>In other news...</p>
+<p>Here's a handy FREE and open source tool from Mike Cerisano: <a href="https://bitmatchapp.github.io/">BitMatch</a>.</p>
+<p>It lets you offload a camera card to multiple physical drives at once, so you can make a working copy and a separate backup before you start editing. You can queue the next card while the first one copies, too.</p>
+<p>BitMatch has four verification modes. The <strong>Standard</strong> mode reads each copy back and checks its SHA-256 checksum against the card, whereas <strong>Quick</strong> checks file sizes only. You can export PDF, CSV or JSON reports and keep ASC MHL records alongside the footage for the handover to post.</p>
+<p>The Mac app requires macOS 15.5 or later. There's also an iPhone and iPad <strong>TestFlight alpha</strong>, which can copy directly to connected drives or remotely control the Mac app.</p>
+<p>Another handy addition to the <a href="/ecosystem/tools/#kinoq">FCP Cafe Tools directory</a> is <strong>KINOQ</strong>, a standalone Mac app by Daisuke Odawara for keeping track of productions. One particularly useful idea: record which SSD and folder each project lives on, so when a client comes back for another version months later, you know which drive to get off the shelf. It also tracks shoot prep, missing edit assets, deadlines and who needs to act next. It's a planner, not a backup or relinking tool.</p>
+<p>Apple has also released <strong>macOS Golden Gate 27.3.1</strong>, <strong>Tahoe 26.7.5</strong>, <strong>Sequoia 15.8.5</strong> and <strong>Sonoma 14.8.10</strong>, along with Safari 27.3.1 for Tahoe and Sequoia. These are security updates rather than Final Cut Pro updates. If you're doing maintenance over the holidays, you can install the relevant patch without jumping to a new major version of macOS. See <a href="https://support.apple.com/en-au/100100">Apple's security release notes</a>.</p>
+<p>And for an interesting post-production read, <a href="https://au.variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-43911/">Variety Australia</a> reports that Ben Affleck was asked to remove AI work from <em>Animals</em> while Netflix was negotiating to buy InterPositive, then asked to restore some of it just two weeks before the film came out. Affleck recounts this in <a href="https://www.iheart.com/podcast/1333-the-most-interesting-thin-245468708/episode/ben-affleck-on-how-ai-will-change-movies-352364964/">a conversation with Nicholas Thompson</a>. It's an interesting reminder that deciding whether and how to use new tools on a film can be as much a creative and production decision as a technical one.</p>
+<p>Thanks team! 👋</p>
+]]></description>
+            <link>https://fcp.cafe/#23rd-december-2026</link>
+            <guid isPermaLink="false">23rd December 2026</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
