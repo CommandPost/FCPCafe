@@ -10,11 +10,49 @@ You can learn more about [backing up Final Cut Pro on Apple's site](https://supp
 
 You can read our current recommendations below...
 
-**Last Updated:** 20th November 2026
+---
+
+**Last Updated:** 23rd December 2026
 
 ---
 
 {{ include "hero-sponsor" }}
+
+---
+
+## Production Expert Recommendations
+
+The Production Expert website has a [great compatibility website](https://www.production-expert.com/macos-audio-compatibility), focussed on audio professionals.
+
+---
+
+## Final Cut Pro 13.0.1
+
+**Final Cut Pro v13.0.1** fixes a bunch of annoying bugs introduced in Final Cut Pro v13.
+
+If you've already upgraded to v13, definitely get this point update.
+
+{.compact}
+| Plugin                   | Known Issues                                                                                            |
+|--------------------------|---------------------------------------------------------------------------------------------------------|
+| BRAW Toolbox             | No Known Issues                                                                                         |
+| Capacitor                | No Known Issues                                                                                         |
+| Color Finale             | No Known Issues                                                                                         |
+| CommandPost              | No Known Issues                                                                                         |
+| CoreMelt                 | No Known Issues                                                                                         |
+| evrExpanse               | No Known Issues                                                                                         |
+| Fast Collections         | No Known Issues                                                                                         |
+| FxFactory                | No Known Issues                                                                                         |
+| Generic Motion Templates | No Known Issues                                                                                         |
+| Gyroflow Toolbox         | No Known Issues                                                                                         |
+| Hedge Arctic             | No Known Issues                                                                                         |
+| Jumper                   | No Known Issues                                                                                         |
+| LUT Robot                | No Known Issues                                                                                         |
+| Marker Toolbox           | No Known Issues                                                                                         |
+| MotionVFX                | No Known Issues                                                                                         |
+| Recall Toolbox           | No Known Issues                                                                                         |
+| ScriptStar               | No Known Issues                                                                                         |
+| Transfer Toolbox         | **Requires Transfer Toolbox v2.1.1 or later**                                                           |
 
 ---
 
