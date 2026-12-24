@@ -260,6 +260,10 @@
 
 ---
 
+{{ include "tools/lutloom" }}
+
+---
+
 ## M
 
 {{ include "tools/marker-data" }}
