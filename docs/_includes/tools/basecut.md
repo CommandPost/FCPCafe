@@ -1,7 +1,7 @@
 ### Basecut
 
-Sorts a whole shoot before you open Final Cut Pro.
+Auto edit your own footage. Say what the film is, get an edit you can change.
 
-Basecut is a desktop app that rates every clip from your cards as a hero, keeper, maybe or skip, tags what happens in each shot, and works out a log to Rec.709 correction per camera. On a Mac it opens the result in Final Cut Pro with keyword collections, ratings and markers, and each clip comes with a color file ready to apply. Analysis runs on your computer. No native ARRIRAW or REDCODE R3D yet. 14-day free trial with 5 exports, then paid.
+Basecut is a desktop app. Say in your own words what the film is and how it should feel, and you get a first edit to change shot by shot. On a Mac you can send it to Final Cut Pro. It also sorts every clip as a hero, keeper, maybe or skip and matches your cameras. Sorting and color run on your computer by default. No native ARRIRAW or REDCODE R3D yet. 14-day free trial with 5 exports, then paid.
 
 [!button text="Visit Website" target="blank" variant="info"](https://basecut.app)
