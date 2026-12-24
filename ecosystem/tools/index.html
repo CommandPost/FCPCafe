@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851432436410">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851462984267">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -47,11 +47,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.851432436410" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.851462984267" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851432436410" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851462984267" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851432436410" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851462984267" data-turbo-eval="false" defer></script>
 
     <link rel="alternate" type="application/rss+xml" title="RSS Feed for FCP Cafe" href="https://fcp.cafe/rss.xml" />
     <link rel="apple-touch-icon" href="https://fcp.cafe/static/fcpcafe.png">
@@ -519,8 +519,8 @@ You can read their blog post: <a href="https://blog.hedge.video/a-new-home-for-f
 </a></p>
 <hr>
 <h3 id="basecut">Basecut</h3>
-<p>Sorts a whole shoot before you open Final Cut Pro.</p>
-<p>Basecut is a desktop app that rates every clip from your cards as a hero, keeper, maybe or skip, tags what happens in each shot, and works out a log to Rec.709 correction per camera. On a Mac it opens the result in Final Cut Pro with keyword collections, ratings and markers, and each clip comes with a color file ready to apply. Analysis runs on your computer. No native ARRIRAW or REDCODE R3D yet. 14-day free trial with 5 exports, then paid.</p>
+<p>Auto edit your own footage. Say what the film is, get an edit you can change.</p>
+<p>Basecut is a desktop app. Say in your own words what the film is and how it should feel, and you get a first edit to change shot by shot. On a Mac you can send it to Final Cut Pro. It also sorts every clip as a hero, keeper, maybe or skip and matches your cameras. Sorting and color run on your computer by default. No native ARRIRAW or REDCODE R3D yet. 14-day free trial with 5 exports, then paid.</p>
 <p><a href="https://basecut.app" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
     <span>Visit Website</span>
 </a></p>
@@ -772,6 +772,13 @@ You can read their blog post: <a href="https://blog.hedge.video/a-new-home-for-f
     <span>Visit Website</span>
 </a></p>
 <hr>
+<h3 id="cueseoul-srt-checker">CueSeoul SRT Checker</h3>
+<p>Before importing a translated SRT into Final Cut Pro, paste the text into CueSeoul or open a UTF-8 file. The free browser tool flags lines over 21 characters if they contain Hangul and over 42 otherwise. These thresholds are CueSeoul’s editing suggestions.</p>
+<p>Select <strong>Load example</strong> and then <strong>Check SRT</strong> to see a 200 ms overlap. The export preview shortens the first caption. If two speakers start together, the checker asks you to edit the timing before you can download a copy.</p>
+<p><a href="https://cueseoul.minihippo9.chatgpt.site/#check" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
+    <span>Visit Website</span>
+</a></p>
+<hr>
 <h3 id="cutler">Cutler</h3>
 <p>Claude or ChatGPT does the assistant editor&#x27;s work: syncs, logs, picks selects and builds a first cut, then hands Final Cut Pro a real project.</p>
 <figure class="content-center">
@@ -807,6 +814,14 @@ You can read their blog post: <a href="https://blog.hedge.video/a-new-home-for-f
 </a></p>
 <hr>
 <h2 id="d">D</h2>
+<h3 id="deliverycheck">DeliveryCheck</h3>
+<p>After exporting a batch of videos from Final Cut Pro, compare the files with a CSV of expected filenames, dimensions, frame rates and captions. For example, a vertical cut might have the right filename but the dimensions of the landscape master.</p>
+<p>DeliveryCheck flags missing files, byte-identical copies, technical mismatches and timing issues in SRT and WebVTT files. It exports an HTML report and a CSV inventory. It doesn&#x27;t read Final Cut Pro libraries or replace a playback check.</p>
+<p>The US$29 one-time download runs offline in desktop Chrome on macOS. It checks up to 250 files per batch, including captions, without uploading footage.</p>
+<p><a href="https://whop.com/deliverycheck/video-delivery-check/" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
+    <span>Visit Website</span>
+</a></p>
+<hr>
 <h3 id="detail-video-studio">Detail: Video Studio</h3>
 <p>Record, remix, and share inspiring video in minutes. Supports exporting to FCPXML.</p>
 <p>Detail turns your M1/M2 Mac into a powerful, all-in-one video production studio. Whether you’re creating an engaging online course, an immersive video podcast, or a polished product demo, Detail makes video production simple for everyone.</p>
@@ -978,6 +993,13 @@ How to do these things in an easy and smart way?</p>
 <p><strong>FCP Diet 2</strong> is the most innovative, powerful and effective solution for managing projects and save space with Final Cut Pro libraries.</p>
 <p><a href="https://ulti.media/fcp-diet-2/" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
     <span>Visit Website</span>
+</a></p>
+<hr>
+<h3 id="fcp-library-cleaner">FCP Library Cleaner</h3>
+<p><strong>FCP Library Cleaner</strong> is a free Mac app that frees up disk space by deleting render files, proxies, optimized media and optical flow files from your Final Cut Pro libraries. You can clean several libraries at once, without opening them in Final Cut Pro.</p>
+<p>Select a folder to find all the libraries inside it. You can also consolidate external media into a library, or archive a finished project as a copy that contains all its media, including external files.</p>
+<p><a href="https://apps.apple.com/app/fcp-library-cleaner/id6499542720" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
+    <span>View on Mac App Store</span>
 </a></p>
 <hr>
 <h3 id="fcp-srt-importer-2">FCP SRT Importer 2</h3>
@@ -1816,6 +1838,13 @@ The suite contains tools for editing QuickTime movie metadata, watching render f
 <p>Shutter Encoder makes use of FFmpeg to handle its encoding, allowing support for almost every codec you’ve ever heard of, and many more you haven’t.</p>
 <p>Don’t just take our word for it though, Avid themselves recommend Shutter Encoder as part of your Media Composer and ProTools ingesting workflow!</p>
 <p><a href="https://www.shutterencoder.com/en/" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
+    <span>Visit Website</span>
+</a></p>
+<hr>
+<h3 id="siu">Siu</h3>
+<p>Siu is a standalone macOS app for making a first cut from your own travel footage. Describe the film you want to make, then review the proposed story and selected shots. You can ask for changes to individual shots before exporting.</p>
+<p>The exported MP4 can be used as a reference clip for subsequent editing in Final Cut Pro. This is a flattened video, not an editable FCPXML timeline or a Final Cut Pro Workflow Extension.</p>
+<p><a href="https://siu.siuwork.com/" target="_blank" class="no-link inline-flex align-middle items-center justify-center font-medium leading-none cursor-pointer transition-colors duration-200 ease-out focus:outline-hidden bg-button-info hover:bg-button-info-hover text-button-info-text hover:text-button-info-text-hover border border-button-info-border hover:border-button-info-border-hover px-4 h-10 text-sm rounded-md">
     <span>Visit Website</span>
 </a></p>
 <hr>

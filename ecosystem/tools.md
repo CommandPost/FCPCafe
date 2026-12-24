@@ -214,9 +214,9 @@ Backups for Final Cut Pro is like Time Machine® for Final Cut Pro X®! It perfo
 
 ### Basecut
 
-Sorts a whole shoot before you open Final Cut Pro.
+Auto edit your own footage. Say what the film is, get an edit you can change.
 
-Basecut is a desktop app that rates every clip from your cards as a hero, keeper, maybe or skip, tags what happens in each shot, and works out a log to Rec.709 correction per camera. On a Mac it opens the result in Final Cut Pro with keyword collections, ratings and markers, and each clip comes with a color file ready to apply. Analysis runs on your computer. No native ARRIRAW or REDCODE R3D yet. 14-day free trial with 5 exports, then paid.
+Basecut is a desktop app. Say in your own words what the film is and how it should feel, and you get a first edit to change shot by shot. On a Mac you can send it to Final Cut Pro. It also sorts every clip as a hero, keeper, maybe or skip and matches your cameras. Sorting and color run on your computer by default. No native ARRIRAW or REDCODE R3D yet. 14-day free trial with 5 exports, then paid.
 
 [!button text="Visit Website" target="blank" variant="info"](https://basecut.app)
 
@@ -527,6 +527,16 @@ Input is taken from a CSV file, with all the names and info. Drop it on CSV to m
 
 ---
 
+### CueSeoul SRT Checker
+
+Before importing a translated SRT into Final Cut Pro, paste the text into CueSeoul or open a UTF-8 file. The free browser tool flags lines over 21 characters if they contain Hangul and over 42 otherwise. These thresholds are CueSeoul’s editing suggestions.
+
+Select **Load example** and then **Check SRT** to see a 200 ms overlap. The export preview shortens the first caption. If two speakers start together, the checker asks you to edit the timing before you can download a copy.
+
+[!button text="Visit Website" target="blank" variant="info"](https://cueseoul.minihippo9.chatgpt.site/#check)
+
+---
+
 ### Cutler
 
 Claude or ChatGPT does the assistant editor's work: syncs, logs, picks selects and builds a first cut, then hands Final Cut Pro a real project.
@@ -557,6 +567,18 @@ Made by Erik Lindgren, an editor in Cascais, Portugal, with over 20 years of cut
 ---
 
 ## D
+
+### DeliveryCheck
+
+After exporting a batch of videos from Final Cut Pro, compare the files with a CSV of expected filenames, dimensions, frame rates and captions. For example, a vertical cut might have the right filename but the dimensions of the landscape master.
+
+DeliveryCheck flags missing files, byte-identical copies, technical mismatches and timing issues in SRT and WebVTT files. It exports an HTML report and a CSV inventory. It doesn't read Final Cut Pro libraries or replace a playback check.
+
+The US$29 one-time download runs offline in desktop Chrome on macOS. It checks up to 250 files per batch, including captions, without uploading footage.
+
+[!button text="Visit Website" target="blank" variant="info"](https://whop.com/deliverycheck/video-delivery-check/)
+
+---
 
 ### Detail: Video Studio
 
@@ -750,6 +772,16 @@ evrX 2 makes camera metadata into macOS Finder Tags allowing you to import metad
 **FCP Diet 2** is the most innovative, powerful and effective solution for managing projects and save space with Final Cut Pro libraries.
 
 [!button text="Visit Website" target="blank" variant="info"](https://ulti.media/fcp-diet-2/)
+
+---
+
+### FCP Library Cleaner
+
+**FCP Library Cleaner** is a free Mac app that frees up disk space by deleting render files, proxies, optimized media and optical flow files from your Final Cut Pro libraries. You can clean several libraries at once, without opening them in Final Cut Pro.
+
+Select a folder to find all the libraries inside it. You can also consolidate external media into a library, or archive a finished project as a copy that contains all its media, including external files.
+
+[!button text="View on Mac App Store" target="blank" variant="info"](https://apps.apple.com/app/fcp-library-cleaner/id6499542720)
 
 ---
 
@@ -1702,6 +1734,16 @@ Shutter Encoder makes use of FFmpeg to handle its encoding, allowing support for
 Don’t just take our word for it though, Avid themselves recommend Shutter Encoder as part of your Media Composer and ProTools ingesting workflow!
 
 [!button text="Visit Website" target="blank" variant="info"](https://www.shutterencoder.com/en/)
+
+---
+
+### Siu
+
+Siu is a standalone macOS app for making a first cut from your own travel footage. Describe the film you want to make, then review the proposed story and selected shots. You can ask for changes to individual shots before exporting.
+
+The exported MP4 can be used as a reference clip for subsequent editing in Final Cut Pro. This is a flattened video, not an editable FCPXML timeline or a Final Cut Pro Workflow Extension.
+
+[!button text="Visit Website" target="blank" variant="info"](https://siu.siuwork.com/)
 
 ---
 
