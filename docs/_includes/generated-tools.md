@@ -112,11 +112,19 @@
 
 ---
 
+{{ include "tools/cueseoul-srt-checker" }}
+
+---
+
 {{ include "tools/cutler" }}
 
 ---
 
 ## D
+
+{{ include "tools/deliverycheck" }}
+
+---
 
 {{ include "tools/detail-video-studio" }}
 
@@ -159,6 +167,10 @@
 ---
 
 {{ include "tools/fcp-diet-2" }}
+
+---
+
+{{ include "tools/fcp-library-cleaner" }}
 
 ---
 
@@ -385,6 +397,10 @@
 ---
 
 {{ include "tools/shutter-encoder" }}
+
+---
+
+{{ include "tools/siu" }}
 
 ---
 
