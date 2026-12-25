@@ -15,8 +15,6 @@ $69 once with no subscription ($49 launch price until January 31, 2027, 23:59 UT
 
 **Requirements:** Final Cut Pro 13 or later, macOS 15 or later, Apple silicon. English, version 1.0.5.
 
-A street in Kyoto with the Mosaic look:
-
-[![](/static/passerblur-kyoto.jpg)](https://www.greedygoose.app/go/fcpcafe)
+[![A street in Kyoto, with faces covered by PasserBlur's Mosaic look](/static/passerblur-kyoto.jpg)](https://www.greedygoose.app/go/fcpcafe)
 
 [!button text="Visit Website" target="blank" variant="info"](https://www.greedygoose.app/go/fcpcafe)
