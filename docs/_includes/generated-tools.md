@@ -224,6 +224,10 @@
 
 ## G
 
+{{ include "tools/gizzmotion" }}
+
+---
+
 {{ include "tools/gps-to-fcp-converter" }}
 
 ---
@@ -463,6 +467,10 @@
 ---
 
 {{ include "tools/transfer-toolbox" }}
+
+---
+
+{{ include "tools/trusty-aspect-ratio-calculator" }}
 
 ---
 

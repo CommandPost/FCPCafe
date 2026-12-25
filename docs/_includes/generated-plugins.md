@@ -16,6 +16,12 @@
 
 ---
 
+## P
+
+{{ include "plugins/passerblur" }}
+
+---
+
 ## T
 
 {{ include "plugins/the-final-cut-bro" }}
