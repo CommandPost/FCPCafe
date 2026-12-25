@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 03:53:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 23:33:59 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 03:53:23 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 23:33:58 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26855,6 +26855,58 @@ Merry Christmas from all of us at Time in Pixels! Wishing you a wonderful holida
             <link>https://fcp.cafe/#25th-december-2026</link>
             <guid isPermaLink="false">25th December 2026</guid>
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[26th December 2026]]></title>
+            <description><![CDATA[<p>Happy Boxing Day! 👋</p>
+<p>I had an awesome Christmas day swimming our cousin's pool, eating delicious food and sleeping on the couch! Yay!</p>
+<p>However, because I have no self-control I also pushed out some CommandPost updates, haha.</p>
+<div style="position: relative; padding-top: 56.25%;">
+  <iframe
+    src="https://customer-2n8dqn7i3032pr6x.cloudflarestream.com/ae706653c5a42275a32b7fca0050dccc/iframe?poster=https%3A%2F%2Fcustomer-2n8dqn7i3032pr6x.cloudflarestream.com%2Fae706653c5a42275a32b7fca0050dccc%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+    loading="lazy"
+    style="border: none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;"
+    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+    allowfullscreen="true"
+  ></iframe>
+</div>
+<p><strong>CommandPost v3.5.0 (8197)</strong> includes:</p>
+<p><strong>🎉 New Features:</strong></p>
+<ul>
+<li>Added <strong>Zero-Render FCPXML Timeline Compare &amp; Change List</strong> (<code>fcp.timeline-compare.*</code> and <code>fcpxml_compare_*</code>) to compare cuts across exported Final Cut Pro timelines without rendering, review recut delta maps across primary and connected storylines, and export structured change lists.</li>
+<li>Added <strong>Conform Preflight &amp; Post-Conform Slip Verification</strong> (<code>fcp.conform.*</code> and <code>conform_*</code>), featuring <strong>DaVinci Resolve</strong> picture-only preparation and a 1-frame slip rebuild checker, <strong>Pro Tools</strong> and <strong>Logic Pro</strong> editable-versus-rebuild audio audits, a <strong>WAV</strong> and <strong>BWF</strong> sample-slip and drift verifier, and single-clip <strong>Final Cut Pro</strong> ↔ <strong>Logic Pro</strong> round-trip planning.</li>
+<li>Added the <strong>VFX Plate Round-Trip Bridge</strong> (<code>fcp.vfx.*</code> and <code>fcp_vfx_*</code>) with shot extraction using configurable frame handles, return specifications covering <strong>ProRes 4444</strong>, <strong>ProRes 4444 XQ</strong> and <strong>ProRes 422 HQ</strong> plus <strong>EXR</strong> naming, manifest and sequence-gap checks (not EXR image transcoding), <strong>Watch Folder</strong> return matching with settling verification, and non-destructive connected-lane DTD-validated <strong>FCPXML</strong> return.</li>
+<li>Added the <strong>Freeform Selects &amp; Storyboard Board</strong> (<code>selects-board.*</code> and <code>selects_board_*</code>), offering an infinite pan-and-zoom canvas stored in versioned <code>.cpboard</code> packages with clip and reference cards, colour-coded groups, labelled connections, <strong>Browser Sync</strong> from exported Browser XML that preserves your marks, notes and layout, preparation of <strong>Connect</strong>, <strong>Insert</strong>, <strong>Append</strong> and <strong>Overwrite</strong> timeline edits, DTD-valid string-out <strong>FCPXML</strong> export and AI/MCP auto-layout.</li>
+<li>Added <strong>Audio, Loudness, ADR &amp; Companion Upgrades</strong> (<code>audio-suite.*</code> and <code>audio_suite_*</code>), including a live read-only third-party <strong>Audio Unit</strong> meter host alongside <strong>Game Audio</strong> loudness presets, an <strong>ADR</strong> cue engine with visual countdown streamers, an <strong>iPad</strong> talent prompter and reviewed take comping, 4-corner <strong>Foley</strong> X/Y blending, a <strong>5.1 surround</strong> role panner with <strong>LFE</strong> gain preview and a 6-channel <strong>ITU-R BS.1770-4</strong> meter (positioning roles without reconfiguring hardware output or the Final Cut Pro mix), and a companion touch automation curve editor across paired <strong>iPhone</strong>, <strong>iPad</strong> and <strong>Apple Vision Pro</strong> devices.</li>
+<li>Added <strong>Final Cut Pro Notes HUD Upgrades</strong> (<code>fcp.notes.*</code> and <code>fcp_notes_*</code>) featuring timecode-pinned, Mac-only <strong>Voice Notes</strong>, a SHA-256 deduplicated shared media resource tray, and one-click <strong>ZIP</strong> plus <strong>HTML</strong> index handoff export.</li>
+<li>Added the clean-room <strong>Procedural Foley Studio</strong> (<code>foley_*</code>) synthesising vehicles (12 engine configurations), footsteps, whooshes, weather, impacts, cloth and room tone with live performance, seeded take replay and Broadcast Wave export, unified with the <strong>Audio Design Suite</strong> (<strong>DAW Sync Bridge</strong> with MTC, MMC and OSC, <strong>Sound Spotter</strong> with Sync-Point Triggers and Smart Replace, <strong>SnapCut</strong>, <strong>Cue Sheets</strong> and <strong>Auto-Level</strong>, 25 paired Audio Design actions and MCP tools, plus 76 Foley Studio assignable actions and 20 direct MCP tools, and a shared Mac and Final Cut Pro Workflow Extension panel). Thanks Justin Wilson!</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Added <strong>83 new assignable Actions</strong> across the <strong>Post Workflow Suite</strong>, each paired 1:1 with a matching MCP tool, spanning the Mac app, <strong>Final Cut Pro Workflow Extension</strong> and <strong>iPhone</strong>, <strong>iPad</strong> and <strong>Apple Vision Pro</strong> Companions, and expanded the Mac-only microphone purpose description to cover <strong>Voice Notes</strong> and <strong>ADR Cue Recording</strong> alongside Screen Recording and Push-to-Talk Voice Commands while keeping the <strong>Final Cut Pro Workflow Extension</strong> microphone-free.</li>
+<li>Added macOS 27.3 per-app <strong>System &amp; App Protection Override › Choose Apps</strong> support in <strong>CommandPost Helper</strong> so targeted keyboard shortcuts, text typing, paste actions, <strong>Final Cut Pro</strong> commands and installed content, supported host app shortcuts and MCP workflows (reporting <code>perTargetAccessActive: true</code> in <code>settings_get</code>, <code>commandpost://settings</code>, <code>helper_refresh</code> and <code>action_discover</code>, and accepting <code>targetApplicationID</code> in <code>action_execute</code>) run cleanly for apps authorised as <strong>Always</strong> without requiring unrestricted full-Mac override access, while clearly flagging and refusing unlisted or <strong>Ask First</strong> targets and actions that still require global Mac override access (<a href="https://github.com/CommandPost/CommandPost/issues/3669">#3669</a>). Thanks Mohamed Amine!</li>
+<li>Added adjustable <strong>Loupedeck CT</strong> and <strong>CT v2</strong> wheel and 12 touch-button indicator and label sizes (<code>wheelLabel</code>, <code>wheelIndicator</code>, <code>touchLabel</code> and <code>touchIndicator</code>) with clipping protection, <strong>Hardware Settings › Display Sizes</strong> sliders, a <strong>Reset Display Sizes</strong> button, live Mac app previews, four assignable actions (<code>commandpost.settings.loupedeck-ct-sizes-get</code>, <code>-set</code>, <code>-adjust</code> and <code>-reset</code>) and four direct MCP tools (<code>loupedeck_ct_sizes_get</code>, <code>_set</code>, <code>_adjust</code> and <code>_reset</code>) (<a href="https://github.com/CommandPost/CommandPost/issues/3646">#3646</a>). Thanks Nariman Gafurov!</li>
+<li>Added an optional <code>connectVideo</code> (<strong>Connect rendered video above original</strong>) mode to <strong>Final Cut Pro</strong> <strong>Bounce in Place (Render and Import)</strong> (<code>fcp.timeline.bounce-in-place</code> and <code>fcp_timeline_bounce_in_place</code>) that verifies timeline timing via <strong>CommandPost Helper</strong>, switches to Video Only, auto-connects the rendered video on lane 1 directly above the original clip at the matching timecode while keeping original audio intact, and attempts to restore your previous <strong>Edit › Source Media</strong> choice (warning if it cannot confirm restoration) (<a href="https://github.com/CommandPost/CommandPost/issues/3646">#3646</a>). Thanks Nariman Gafurov!</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li>Fixed <strong>Loupedeck CT</strong> and <strong>CT v2</strong> wheel artwork being covered by <code>&quot;Unreadable&quot;</code> overlays on value-less turns (such as <strong>Go Forward 10 Frames</strong>) and <strong>Shuttle Playback</strong> turns, fixed the greater-than-5-second post-turn shuttle restoration delay so artwork restores two seconds after the final rate result, and added a <strong>Show Wheel and Dial Values</strong> toggle in <strong>Hardware Settings</strong> (on by default, so you can turn it off whenever you want) with three assignable actions (<code>commandpost.settings.loupedeck-turn-values-get</code>, <code>-set</code> and <code>-toggle</code>) and three direct MCP tools (<code>loupedeck_turn_values_get</code>, <code>_set</code> and <code>_toggle</code>) (<a href="https://github.com/CommandPost/CommandPost/issues/3670">#3670</a>). Thanks lwflaxman!</li>
+</ul>
+<p>You can buy <strong>CommandPost v3</strong> on the Mac App Store today! You can learn more on the <a href="https://commandpost.fcp.cafe">CommandPost Website</a>.</p>
+<p>Based on user feedback, I'm also already working on <strong>CommandPost v3.6.0</strong> - stay tuned!</p>
+<p>In other news, <a href="https://nablet.com/media-extension-plugins/">nablet's free X-OCN Media Extension v1.3.1</a> is available. It's a particularly useful download if you're working with Sony FX5, BURANO or VENICE footage in Final Cut Pro, without having to transcode the camera originals before import. nablet lists macOS Tahoe 26 and Final Cut Pro 12.4 or later as the requirements for the current extension.</p>
+<p><strong>Important security update for CatDV Server users:</strong> Quantum has <a href="https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability">confirmed a security incident involving a customer running CatDV Server 10.8.0</a>. The two vulnerabilities were added to the US Cybersecurity and Infrastructure Security Agency's list of known exploited vulnerabilities on 23 December.</p>
+<p>If CatDV Server is part of your post-production workflow, please check your server version. Quantum recommends upgrading to <a href="https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/">CatDV Server 10.8.1</a> immediately, particularly for servers accessible from the internet. If you can't update yet, Quantum recommends taking the server offline until you can. It's also worth reviewing administrator accounts and server logs with your IT team. This advisory concerns CatDV Server, not Final Cut Pro itself.</p>
+<p>The developer of <strong>PasserBlur</strong> writes:</p>
+<blockquote>
+<p><strong>PasserBlur</strong> is a new Final Cut Pro plug-in for blurring the faces of passersby in long clips. It analyzes each clip once in the background inside the project, then lets editors click the people who should stay visible while the other faces it found stay covered with Blur, Mosaic, or Block. Once analysis finishes, timeline playback, editing, and export work as usual, and video stays on the Mac with no upload. PasserBlur 1.0.5 is in English and requires Apple silicon, macOS 15 or later, and Final Cut Pro 13 or later. It costs $69 once ($49 launch price until January 31, 2027, 23:59 UTC), with a free watermarked trial: <a href="https://www.greedygoose.app/go/fcpcafe">greedygoose.app</a></p>
+</blockquote>
+<p>Have a great Boxing Day!</p>
+<p>Onwards &amp; Upwards!</p>
+]]></description>
+            <link>https://fcp.cafe/#26th-december-2026</link>
+            <guid isPermaLink="false">26th December 2026</guid>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
