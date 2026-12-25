@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 22:00:40 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 03:53:23 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 22:00:40 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 03:53:23 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26848,6 +26848,7 @@ Merry Christmas from all of us at Time in Pixels! Wishing you a wonderful holida
 <p>There's a really handy new feature for anyone using AI tools to work with FCPXML. You can keep an approved cut as your reference and ask for a summary of what's changed in a later export, including edits to clip timing, markers, titles and roles.</p>
 <p>The tool can also produce an HTML report of an editing run, including what was done and how to undo each step. It's an open-source FCPXML tool, rather than a plug-in that controls the live Final Cut Pro timeline. It's an interesting approach to keeping track of the changes an agent makes to your edit.</p>
 <p>There's also a new addition to the <a href="https://fcp.cafe/ecosystem/tools/#lutloom">FCP Cafe Tools directory</a>: LUTloom, a free browser-based utility for creating a .cube LUT from a before-and-after pair of the same photo. The maker reports testing the LUTs in Resolve and FFmpeg, but not yet in Final Cut Pro. An interesting little tool to experiment with on a spare clip!</p>
+<p><strong>Developer-submitted workflow note (Qiming Wang, Siu):</strong> When starting with a folder of travel clips, describe the film you want to make, then review the proposed story and selected shots. The developer’s <a href="https://siu.siuwork.com/en/demo/australia/">76-second Australia demo</a> shows music alignment (00:16), a story revision (00:40), a single-shot replacement (00:56) and export (01:06). The exported MP4 can be brought into Final Cut Pro as a reference while editing the original clips. It is a flattened video, not an editable FCPXML timeline or a Final Cut Pro Workflow Extension. <a href="/ecosystem/tools/#siu">Siu is in the Tools directory</a>.</p>
 <p>Have a wonderful Christmas! 🎄</p>
 <p>Onwards &amp; Upwards!</p>
 ]]></description>
