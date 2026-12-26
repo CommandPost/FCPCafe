@@ -324,6 +324,10 @@
 
 ## P
 
+{{ include "tools/pausepen" }}
+
+---
+
 {{ include "tools/phosphene" }}
 
 ---
