@@ -272,6 +272,10 @@
 
 ## L
 
+{{ include "tools/logsortie" }}
+
+---
+
 {{ include "tools/lut-gallery" }}
 
 ---
@@ -405,6 +409,10 @@
 ---
 
 {{ include "tools/shutter-encoder" }}
+
+---
+
+{{ include "tools/siliconslap-mac-port-checker" }}
 
 ---
 
