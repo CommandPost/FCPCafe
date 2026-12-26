@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 23:33:59 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:49:54 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 23:33:58 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 23:49:53 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -26907,6 +26907,52 @@ Merry Christmas from all of us at Time in Pixels! Wishing you a wonderful holida
             <link>https://fcp.cafe/#26th-december-2026</link>
             <guid isPermaLink="false">26th December 2026</guid>
             <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[27th December 2026]]></title>
+            <description><![CDATA[<p>Happy Sunday! 👋</p>
+<p>Hope everyone had a fun and relaxing Boxing Day yesterday! 📦</p>
+<p><strong>BRAW Toolbox v4.3.0 (Build 115)</strong> is currently awaiting App Store review.</p>
+<p>It's a pretty big update, and contains the following changes:</p>
+<p><strong>🥳 New Features:</strong></p>
+<ul>
+<li>Added new <strong>Immersive Shot Effects</strong> for Final Cut Pro and Motion (with bundled Motion templates), including <strong>World Pose</strong>, stereo <strong>Flip</strong> and <strong>Flop</strong>, and a calibrated <strong>Immersive Edge Blend Mask</strong>. The Apple Vision Pro app can also design, preview, and share stereo edge blend masks.</li>
+<li>Added <strong>Lens Projection</strong> for Final Cut Pro and Motion, allowing you to project connected layers (such as titles and graphics) through calibrated camera lens profiles, with Choose and Paste profile buttons directly in the Inspector.</li>
+<li>Added the <strong>Immersive Backdrop</strong> generator for adding USDZ environments to your timeline, complete with a <code>Choose USDZ…</code> picker and preview thumbnails. <strong>Immersive Export</strong> embeds timed USDZ environments in both normal and foveated <code>.aivu</code> files, and the Apple Vision Pro app follows the Final Cut Pro playhead to project them live.</li>
+<li>Added native immersive side-by-side <strong>A/V Output</strong> resolutions up to <strong>16K (16320×7200)</strong> (alongside 7680×3840 VR180 and 8640×4320 Apple Immersive), plus up to <strong>8 custom named resolutions</strong> with a Match Project helper.</li>
+<li>Added <strong>2D and 3D (Side-by-Side / Over-Under) streaming</strong> from Final Cut Pro to Apple Vision Pro via a new <strong>Content</strong> setting, displaying rectilinear timelines in an aspect-matched Shared Space window.</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Major under-the-hood <strong>Media Extension</strong> pipeline improvements on Apple silicon for faster clip opening, improved read-ahead and multi-card handling, direct 24-bit and 32-bit PCM audio reading, smarter <code>.sidecar</code> checking, and improved decoder context reuse across cuts on 12K clips to reduce memory spikes. Special thanks to Anthony Joey L!</li>
+<li>Improved the <strong>Quick Look</strong> extension with live compact and full-size RAW parameter inspectors, LUT mode options matched to each clip's embedded or sidecar LUT, cleaner separation between RAW edits and media prefetch, and removal of the &quot;Open in BRAW Toolbox&quot; button.</li>
+<li>The <strong>Format Reader</strong> now exposes standard QuickTime metadata fields (<code>Keywords</code>, <code>Description</code>, <code>Director</code>, <code>Producer</code>, <code>Author</code>, <code>Comment</code>, <code>Software</code>, <code>Make</code>, <code>Model</code>, and <code>CreationDate</code>, plus <code>Immersive</code> and <code>Stereoscopic</code> keywords for stereoscopic clips).</li>
+<li>Improved <strong>A/V Output</strong> frame buffer sizing so 16K and custom rasters stay within a sensible memory budget.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li>Fixed a bug where the Format Reader reported audio track data rates 8× higher than the actual value (bits per second instead of bytes per second).</li>
+<li>Fixed an issue where live Custom grade edits in <code>.sidecar</code> files could get out of sync across exports while a project remained open.</li>
+<li>Improved Quick Look frame timeout handling so slow clip loads fail cleanly instead of stalling previews.</li>
+</ul>
+<p>Hopefully it will hit the Mac App Store soonish!</p>
+<p>You can learn more on the <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox website</a>.</p>
+<p>Sadly I'm still waiting on <strong>Marker Toolbox v2.0.0</strong> to be approved by Apple.</p>
+<p>The latest <strong>CommandPost v3</strong> and <strong>LateNite Animator</strong> builds are also waiting to be approved by Apple.</p>
+<p>In other news...</p>
+<p>A few more handy applications have been added to the <a href="/ecosystem/tools/">FCP Cafe Tools page</a> over the Christmas break. Thanks to everyone who's been contributing!</p>
+<p>First up, <strong><a href="https://en.wadadigitallab.com/qmark">PausePen</a></strong> is an iPhone and iPad app that lets you scribble on a paused video with your finger or Apple Pencil, add notes and mark ranges of time. It's a nice way of explaining a fiddly revision when words alone just don't cut it!</p>
+<p>The really useful bit for Final Cut Pro editors is the FCPXML export. It creates a separate reference project containing the reviewed video and markers for the notes. The drawings themselves are available as exported stills, rather than appearing as editable graphics in Final Cut Pro.</p>
+<p>Marking up videos is free. Exporting requires an in-app purchase.</p>
+<p><strong><a href="https://logsortie.com/">LogSortie</a></strong> is a Mac utility from Adrian Sava for sorting DJI footage before you import it. It reads the camera's embedded metadata and groups clips by camera, colour profile, resolution and frame rate, which is particularly handy if you've got a mixture of D-Log, D-Log 2 and D-Log M clips that need different LUTs.</p>
+<p>It moves files without transcoding them, so make sure you've backed up your card first and sort your footage BEFORE importing it into an edit. If you enable <strong>From folders</strong> under Keywords in Final Cut Pro's import window, those folders can become Keyword Collections.</p>
+<p>There's also a <a href="https://logsortie.com/check/">free browser-based clip checker</a> if you just want to identify a clip's colour profile. LogSortie itself is an independent, unsigned app for Apple silicon Macs.</p>
+<p>Another handy link is SiliconSlap's <a href="https://siliconslap.com/mac-ports">Mac Port Speed Checker</a>, which compares the ports on different Apple silicon Macs and estimates external drive copy times using published benchmarks. It's a useful reference when deciding where to plug in your editing SSD, but it doesn't measure the speed of your own drive or cable.</p>
+<p>That's all for today... hope you have a lazy Sunday!</p>
+]]></description>
+            <link>https://fcp.cafe/#27th-december-2026</link>
+            <guid isPermaLink="false">27th December 2026</guid>
+            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
