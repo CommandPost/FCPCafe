@@ -1839,6 +1839,20 @@ Currently in free beta — new accounts get 10 hours of processing credit. Requi
 
 ---
 
+### SpectrumMark
+
+If the director, producer and client each need a copy of the same cut with their name on it, export the timeline once from Final Cut Pro. Transfer the finished video to your iPhone and open it in **SpectrumMark**.
+
+Choose **Visible → Review Copies** and enter one name per line. The app makes up to 10 separate files in a batch, on your phone. You can show each name on screen, embed a different hidden ID in each copy, or do both.
+
+For hidden IDs, use an SDR video at least 72.4 seconds long. Keep the key. If a file comes back, open **Verify** with that key to check which copy it matches. Later edits can affect recovery. A match identifies the copy, not the person who shared it.
+
+This workflow uses the standalone iPhone app (iOS 17 or later). US$0.99 includes unlimited visible watermarks and 10 invisible watermark operations per device each calendar month. Protecting three copies uses three operations. Automatic checks are included. A separate successful verification uses another operation. Optional Pro removes the limit for US$1.99/month or US$19.99/year.
+
+[!button text="Visit Website" target="blank" variant="info"](https://inspirationlab.pengyifan-kiko.chatgpt.site/spectrummark)
+
+---
+
 ### SpokesX Audio Loudness & Ducking Calculator
 
 Summing a `-16.0 LUFS` dialogue role, a `-36.0 LUFS` music bed and a `-24.0 LUFS` SFX stem (`15%` duty cycle) produces `-15.9 LUFS` integrated loudness with `20.0 dB` dialogue-to-music separation. SpokesX Audio Loudness & Ducking Calculator checks summed loudness, **WCAG 1.4.7** (`20 dB`) background separation and lossy `AAC-LC` / `Opus` inter-sample True-Peak overshoot (`+0.3` to `+0.8 dB`) against YouTube, TikTok/Reels (`-14 LUFS`, `-1.5 dBTP`), Video Podcast (`-16 LUFS`) and Broadcast EBU R128 (`-23 LUFS`) delivery targets before or after exporting a master from Final Cut Pro.
