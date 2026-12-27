@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 23:49:54 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 22:50:41 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 23:49:53 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 22:50:41 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -25181,7 +25181,7 @@ This year I'm offering several
 bundle packs with an even
 BIGGER DISCOUNT - 40% OFF!</p>
 </blockquote>
-<p>You can learn more on <a href="https://fcbplugins.com">Dylan's website</a>.</p>
+<p>You can learn more on <a href="https://fcbplugins.com?af=af6b2441744bfbb">Dylan's website</a>.</p>
 <p><strong>Sebastian</strong> writes:</p>
 <blockquote>
 <p><strong>FidelityFuze v3.0</strong> is available today. I've been working on it since February, and it grew into the biggest release I've made so far.</p>
@@ -26953,6 +26953,43 @@ Merry Christmas from all of us at Time in Pixels! Wishing you a wonderful holida
             <link>https://fcp.cafe/#27th-december-2026</link>
             <guid isPermaLink="false">27th December 2026</guid>
             <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[28th December 2026]]></title>
+            <description><![CDATA[<p>Happy Boxing Day Public Holiday! 📦</p>
+<p>Unfortunately we're still waiting on the App Review gods for <strong>CommandPost v3.5.0</strong>, <strong>LateNite Animator v1.1.0</strong>, <strong>BRAW Toolbox v4.3.0</strong> and <strong>Marker Toolbox v2.0.0</strong> to be approved.</p>
+<p>However in the meantime, <strong>SpliceKit v4.2.1 (Build 5)</strong> is out now! 🥳</p>
+<p>It includes the following changes:</p>
+<p><strong>🎚️ Roles Based Mixer:</strong></p>
+<ul>
+<li><strong>Playback mute and undo fixes.</strong> The mixer refreshes playback when it detects a mute change, including after switching projects or showing hidden mixes. Undoing or redoing a mixer change keeps playback running.</li>
+<li><strong>Convert to Native Mix.</strong> Rechecks differences while Final Cut Pro finishes updating the copy, accounts for renumbered title styles, keyword capitalization changes, and reordered Audio Unit parameters with unique IDs, and verifies title and note text, clip placement and timing, connected storyline ordering, and whether a new compound clip moved, changed size, or faded. Listen to the copy before sharing it.</li>
+<li><strong>Faders and <a href="https://commandpost.fcp.cafe/">CommandPost 3</a>.</strong> Quiet levels are checked more precisely, switching projects clears queued strip controls, fader touches and releases take priority when the queue fills, and the display can show <strong>Mute?</strong> for an unconfirmed mute.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li><strong>Lua and the control server.</strong> The Lua panel recognizes bare expressions and incomplete multiline input and runs syntax checks and resets off the main thread. Nested Lua requests and failing result formatters return errors safely, invalid UTF-8 is handled cleanly, existing folder watches are preserved if a replacement fails to start, and each plug-in’s ID is cleared after loading. The local control server closes a connection if its first request is malformed.</li>
+<li><strong>Audio automation and timeline imports.</strong> The bridge rechecks clip and audio-channel ownership after writing a volume keyframe and reports when recovery cannot be confirmed. Both MCP servers match the native silence and low-level tolerances. OTIO imports keep each title’s text and styles separate, and lost or timed-out FCPXML imports are flagged as uncertain so you can inspect the project before retrying.</li>
+<li><strong>SpliceKit Patcher 4.2.1 (Build 5).</strong> Adds the local network usage description and Bonjour service for Vision Pro preview while preserving existing entries. Bridge builds treat compiler warnings as errors by default and check all linked architectures for unresolved <code>SpliceKit</code>, <code>SKEdit</code>, and <code>SKBatchSummary</code> helpers.</li>
+</ul>
+<p>Thanks to <a href="https://github.com/bcassin">Brian Cassin</a> of InnerParakeet for <a href="https://github.com/latenitefilms/SpliceKit/pull/8">PR #8</a>. Physical hardware faders remain unverified.</p>
+<p>You can download and learn more on the <a href="https://splicekit.fcp.cafe">SpliceKit Website</a>.</p>
+<p>We're also working on yet another MASSIVE update to <strong>CommandPost v3.6.0</strong> - stay tuned!</p>
+<p>In other news... Speaking of audio mixing, <strong><a href="https://www.production-expert.com/fcp-mixer-pro">FCP Mixer Pro</a></strong> is up to <strong>Beta 162</strong>.</p>
+<p>The latest update adds insert presets, so you can recall a chain of up to four audio plug-ins and their settings, and a polarity flip on each channel. An earlier Christmas Eve update also added the ability to monitor the same mix on two different audio outputs, which is particularly handy if you've got a control room and a voiceover booth.</p>
+<p>It's still a free public beta. If you're handing the project over to another editor, it's worth exporting a reference mix, particularly if they don't have the same audio plug-ins installed.</p>
+<p><strong><a href="https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.53.0">fcp-mcp-server v0.53.0</a></strong> adds some interesting multicam tools for interviews and podcasts.</p>
+<p>It can synchronise cameras and microphones using their audio, identify who's speaking and generate an editable Final Cut Pro multicam clip and edit, with the separate microphones retained across camera angle changes.</p>
+<p>The <a href="https://github.com/DareDev256/fcp-mcp-server/blob/v0.53.0/docs/multicam.md">multicam documentation</a> explains the current limitations, including one file per camera and no audio drift correction. The workflow has been tested with generated footage, so it's one to experiment with on a spare project rather than rely on for a deadline just yet!</p>
+<p>Finally, MASSIVE congratulations again to <strong>Dylan Bates</strong> (The Final Cut Bro) on reaching <strong>100,000 YouTube subscribers</strong>! 🥳</p>
+<p>Dylan has a <strong>27% off storewide</strong> end-of-year sale over at <a href="https://fcbplugins.com?af=af6b2441744bfbb">FCB Plugins</a>. Use the code <code>SaveOnTaxes27</code> at checkout.</p>
+<p>If you've been eyeing off <strong>Pro Zooms 5</strong>, there's a seven-day trial, and the update is free for existing Pro Zooms customers.</p>
+<p>That's all for today!</p>
+<p>Onwards &amp; Upwards! 👋</p>
+]]></description>
+            <link>https://fcp.cafe/#28th-december-2026</link>
+            <guid isPermaLink="false">28th December 2026</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
