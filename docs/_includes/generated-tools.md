@@ -420,6 +420,10 @@
 
 ---
 
+{{ include "tools/sift-clips" }}
+
+---
+
 {{ include "tools/siliconslap-mac-port-checker" }}
 
 ---
