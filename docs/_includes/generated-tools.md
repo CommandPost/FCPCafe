@@ -276,6 +276,10 @@
 
 ---
 
+{{ include "tools/look-ma-no-cloud" }}
+
+---
+
 {{ include "tools/lut-gallery" }}
 
 ---
