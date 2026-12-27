@@ -33,7 +33,7 @@ Here's some of the deals we know about in 2026:
 > bundle packs with an even
 > BIGGER DISCOUNT - 40% OFF!
 
-You can learn more on [Dylan's website](https://fcbplugins.com).
+You can learn more on [Dylan's website](https://fcbplugins.com?af=af6b2441744bfbb).
 
 ---
 
