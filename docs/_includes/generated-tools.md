@@ -218,6 +218,10 @@
 
 ---
 
+{{ include "tools/framepair-audit" }}
+
+---
+
 {{ include "tools/fxfactory" }}
 
 ---
