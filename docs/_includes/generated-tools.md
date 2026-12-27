@@ -428,6 +428,10 @@
 
 ---
 
+{{ include "tools/spectrummark" }}
+
+---
+
 {{ include "tools/spokesx-audio-loudness-lufs-calculator" }}
 
 ---
