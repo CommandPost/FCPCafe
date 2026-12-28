@@ -2,10 +2,10 @@
 
 Backing up your Final Cut Pro project files is crucial to prevent losing your work. Here are a few ways you can do this:
 
-1. **Library Backups:** Final Cut Pro automatically creates backups of your libraries. These backups are stored in a folder named **Final Cut Backups** in your Movies folder. You can adjust how often these backups are made using [CommandPost](/ecosystem/tools/#commandpost).
+1. **Library Backups:** Final Cut Pro’s [automatic backups](https://support.apple.com/guide/final-cut-pro/ver85d95b8a9/mac) save the library database only. You can reopen an edit and still have missing clips. Back up the original media separately. The default backup folder is **Movies/Final Cut Pro Backups**. You can adjust how often these backups are made using [CommandPost](/ecosystem/tools/#commandpost).
 2. **Duplicate Libraries:** To manually back up your work, you can duplicate your library in Finder and zip it. - as long as you store all Media outside the library.(see below) 
 3. **External Drive:** You can also manually copy the library to an external hard drive or another secure location. Simply drag the library file in Finder to your backup location.
-4. **Time Machine:** If you're using Apple's Time Machine backup system, make sure that your Final Cut Pro library is in a location that Time Machine backs up. Time Machine backs up your entire computer at regular intervals, so this provides a kind of automatic backup.
+4. **Time Machine:** Check that Time Machine backs up the library and any folders where you keep external media. For a spot check, open an external media folder in Finder, [browse a backup](https://support.apple.com/guide/mac-help/restore-files-mh11422/mac) made after the import and look for a known clip. You can check without clicking **Restore**.
 5. **Cloud Storage:** You can also use a cloud storage service like iCloud, Google Drive, or Dropbox for backups. Note that video files can be quite large, and you'll need enough storage space in your cloud service to accommodate them.
 6. **Use Third party tools** that provide different back-up features, for example:
     - Postlab for advanced Library Management and remote collaboration
@@ -26,4 +26,4 @@ keeping your Media outside the library:
 * route Media into a folder of your choice. This creates Final Cut Original, ...Optimized, and Proxy Media Folders eventually. Only the ...Original folder shouldn't be deleted in any situation to avoid media-loss.
 * leave Motion Content in Motion templates folder
 * route Cache into a folder of your choice. This folder can be deleted at any time to free up disk-space.
-* leave Backups in Final Cut Backups. That's in Movies/Final Cut Backups. If your Library file is on your desktop: route the Backups folder to external storage.
+* Check **Backups** in [Storage Locations](https://support.apple.com/guide/final-cut-pro/ver7db6ffe77/mac) to see where this library saves its database backups. If your library is on your desktop, consider keeping those backups on a separate drive.
