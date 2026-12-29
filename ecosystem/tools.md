@@ -1740,6 +1740,14 @@ All the audio & video scopes you'd expect from hardware, and many, many, more. A
 
 ---
 
+### ScriptCut
+
+ScriptCut is a browser tool for building a paper edit from interviews. Producers and editors can play a quote in context, arrange selects from different recordings, and send a timecoded cut sheet to the Final Cut Pro editor. The free plan supports manual selects. AI search and client review links require a paid plan.
+
+[!button text="Visit Website" target="blank" variant="info"](https://scriptcut.io/)
+
+---
+
 ### SendToX
 
 SendToX (previously called 7toX) brings your Premiere Pro or Final Cut Pro 7 or 6 XML into Final Cut Pro X so you can use Apple’s powerful new professional editing tools to update or finish your older projects. The lightweight application is simple to use, with drag-and-drop support and progress information. SendToX translates important metadata from your Project XML — including bins, clips, subclips and sequences — to a new Event in Final Cut Pro X with the highest fidelity of any translation application for Final Cut Pro. In addition, the application provides clear, detailed reporting after every translation.
