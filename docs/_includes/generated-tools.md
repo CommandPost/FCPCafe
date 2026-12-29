@@ -112,6 +112,10 @@
 
 ---
 
+{{ include "tools/cuefold-studio" }}
+
+---
+
 {{ include "tools/cueseoul-srt-checker" }}
 
 ---
