@@ -1,6 +1,6 @@
 ### Video Upscaler AI
 
-<img src="https://fcp.cafe/static/video-upscaler.png" align="right" style="height:100px !important; width:100px !important; " />
+<img src="https://fcp.cafe/static/video-upscaler.png" alt="" align="right" style="height:100px !important; width:100px !important; " />
 
 **Video Upscaler AI** is a native Apple Silicon FxPlug 4 + Metal effect for local, frame-by-frame AI video upscaling directly on your Final Cut Pro timeline.
 
