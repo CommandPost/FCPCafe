@@ -25,3 +25,9 @@
 ## T
 
 {{ include "plugins/the-final-cut-bro" }}
+
+---
+
+## V
+
+{{ include "plugins/video-upscaler-ai" }}
