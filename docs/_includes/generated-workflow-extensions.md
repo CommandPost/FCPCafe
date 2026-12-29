@@ -48,6 +48,10 @@
 
 ---
 
+{{ include "workflow-extensions/finalstack-logic-link" }}
+
+---
+
 {{ include "workflow-extensions/fontaudition-wfe" }}
 
 ---
