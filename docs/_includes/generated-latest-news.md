@@ -1,13 +1,23 @@
 # 2026
 ## December
 
+{{ include "news/20261230" }}
+
+[!button text="Discuss this news item" variant="info"](news/20261230/#discuss-this-page)
+
+---
+
+{{ include "sponsors/sponsor-01.md" }}
+
+---
+
 {{ include "news/20261228" }}
 
 [!button text="Discuss this news item" variant="info"](news/20261228/#discuss-this-page)
 
 ---
 
-{{ include "sponsors/sponsor-01.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -17,7 +27,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -27,7 +37,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -37,7 +47,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -47,7 +57,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -57,7 +67,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -67,7 +77,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-07.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -77,7 +87,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-08.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -87,7 +97,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -97,7 +107,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -107,7 +117,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -117,7 +127,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -127,7 +137,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -137,7 +147,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-07.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -147,7 +157,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-08.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -157,7 +167,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -167,7 +177,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -179,7 +189,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -189,7 +199,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -199,7 +209,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -209,7 +219,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-07.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -219,7 +229,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-08.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -229,7 +239,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -239,7 +249,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -249,7 +259,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -259,7 +269,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -269,7 +279,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -279,7 +289,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-07.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -289,7 +299,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-08.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -299,7 +309,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -309,7 +319,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -319,7 +329,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -329,7 +339,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -339,7 +349,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -351,7 +361,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-07.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -363,7 +373,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-08.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -373,7 +383,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -385,7 +395,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -397,7 +407,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -409,7 +419,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -419,7 +429,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
@@ -429,7 +439,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-07.md" }}
+{{ include "sponsors/sponsor-08.md" }}
 
 ---
 
@@ -439,7 +449,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-08.md" }}
+{{ include "sponsors/sponsor-02.md" }}
 
 ---
 
@@ -449,7 +459,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-02.md" }}
+{{ include "sponsors/sponsor-03.md" }}
 
 ---
 
@@ -459,7 +469,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-03.md" }}
+{{ include "sponsors/sponsor-04.md" }}
 
 ---
 
@@ -469,7 +479,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-04.md" }}
+{{ include "sponsors/sponsor-05.md" }}
 
 ---
 
@@ -481,7 +491,7 @@
 
 ---
 
-{{ include "sponsors/sponsor-05.md" }}
+{{ include "sponsors/sponsor-06.md" }}
 
 ---
 
@@ -491,23 +501,13 @@
 
 ---
 
-{{ include "sponsors/sponsor-06.md" }}
+{{ include "sponsors/sponsor-07.md" }}
 
 ---
 
 {{ include "news/20260428" }}
 
 [!button text="Discuss this news item" variant="info"](news/20260428/#discuss-this-page)
-
----
-
-{{ include "sponsors/sponsor-07.md" }}
-
----
-
-{{ include "news/20260426" }}
-
-[!button text="Discuss this news item" variant="info"](news/20260426/#discuss-this-page)
 
 ---
 
