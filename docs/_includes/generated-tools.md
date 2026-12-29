@@ -400,6 +400,10 @@
 
 ---
 
+{{ include "tools/scriptcut" }}
+
+---
+
 {{ include "tools/sendtox" }}
 
 ---
