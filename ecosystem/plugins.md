@@ -375,6 +375,8 @@ Apple MetalFX and Apple Super Resolution are free forever with no watermark. Pro
 
 **Requirements:** Final Cut Pro 10.6–13, macOS 15 or later (macOS 26+ for Apple Super Resolution), Apple Silicon. Version 1.0.0.
 
+[![Video Upscaler AI Split Vertical Before/After comparison in Final Cut Pro](/static/video-upscaler-fcp.jpg)](https://getvideoupscaler.com/#plugins)
+
 [!button text="Visit Website" target="blank" variant="info"](https://getvideoupscaler.com/#plugins)
 
 ---
