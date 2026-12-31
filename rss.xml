@@ -4,9 +4,9 @@
         <description><![CDATA[Latest News from FCP Cafe]]></description>
         <link>https://fcp.cafe</link>
         <generator>FCP Cafe</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 23:45:07 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 08:08:44 GMT</lastBuildDate>
         <atom:link href="https://fcp.cafe/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 29 Dec 2026 23:45:06 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 08:08:44 GMT</pubDate>
         <item>
             <title><![CDATA[23rd May 2023]]></title>
             <description><![CDATA[<p>Iain Anderson has written a very detailed <a href="https://www.provideocoalition.com/final-cut-pro-10-6-6-for-mac/">Final Cut Pro 10.6.6 blog post</a> over at Pro Video Coalition.</p>
@@ -27011,6 +27011,95 @@ Merry Christmas from all of us at Time in Pixels! Wishing you a wonderful holida
             <link>https://fcp.cafe/#30th-december-2026</link>
             <guid isPermaLink="false">30th December 2026</guid>
             <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[31st December 2026]]></title>
+            <description><![CDATA[<p>Happy New Year's Eve! 👋</p>
+<p>I've finally caught up on <a href="https://www.imdb.com/title/tt10166622/">The Dropout</a> and <a href="https://www.imdb.com/title/tt45368240/">You Can See Everything</a> - and they're both AMAZING! They're both so amazingly well crafted - loved them!</p>
+<p>Oh boy - what a wild ride 2026 has been. Looking back...</p>
+<p>Back in <strong>January</strong> I was helping <a href="https://hedge.co">Hedge</a> with <a href="https://hedge.co/products/editready">EditReady</a> - which was SUPER fun! I love the Hedge team.</p>
+<p><img src="/static/editready-about.png" alt=""></p>
+<p>Then in <strong>February</strong> I was up in Sydney for some fast turnaround edits at the Sydney Opera House - cutting in Final Cut Pro of course!</p>
+<p>I also drove up to South Australia for my &quot;little&quot; cousin's wedding.</p>
+<p><strong>March</strong> is always a pretty busy time of year, as we do a lot of work for the Melbourne International Comedy Festival - which is always super fun.</p>
+<p>I also celebrated my 10 year wedding anniversary! 🥳</p>
+<p>I was a special guest on <a href="https://www.samanthabell.com.au">Samantha Bell</a>'s <a href="https://naturalgenius.com.au/">Natural Genius</a> podcast.</p>
+<p>You can watch it on <a href="https://www.youtube.com/watch?v=WLByY6z1cR4">YouTube</a>:</p>
+<p><a href="https://www.youtube.com/watch?v=WLByY6z1cR4"><img src="/static/chris-on-natural-genius.jpg" alt=""></a></p>
+<p><strong>April</strong> I did a another talk at CocoaHeads. You can watch my presentation on <a href="https://www.youtube.com/watch?v=0TbMkst_9JI">YouTube</a>:</p>
+<p><a href="https://www.youtube.com/watch?v=0TbMkst_9JI"><img src="/static/cocoaheads-194-youtube.jpg" alt=""></a></p>
+<p>This was my third presentation for CocoaHeads - here's some older ones:</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=nm0dMV3HVO0">Melbourne CocoaHeads No. 170 — October 2023</a></li>
+<li><a href="https://www.youtube.com/watch?v=KYpYJHWbZUg">Melbourne CocoaHeads No. 162 - February 2023</a></li>
+</ul>
+<p><strong>May</strong> I was back up in Sydney for Australian Fashion Week - again, working in Final Cut Pro.</p>
+<p>Then up to Brisbane helping out the team at <a href="https://likeaphoton.com">Like a Photon Creative</a> and <a href="https://cosmicdinostudio.com">Cosmic Dino Studio</a>.</p>
+<p>I also got to hang out with two of my favourite nerdy Brisbane friends - Iain Anderson and David Peterson! My two coding collaborators!</p>
+<p><strong>June</strong> I was back to Sydney for the ARIA's Hall of Fame.</p>
+<p><strong>July</strong> I managed to stay in one place for a change, and spent a fair amount of time on <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox</a>.</p>
+<p><strong>August</strong> I was back to Sydney for a Canva edit (in Final Cut Pro of course!).</p>
+<p><strong>September</strong> I drove back to NSW, this time to Griffith for Triple J's One Night Stand.</p>
+<p><strong>October</strong> I managed to stay in Melbourne all month, working away on BRAW Toolbox.</p>
+<p>...because in <strong>November</strong> I was off to Cupertino for Apple's  <strong>Create immersive media experiences for spatial computing</strong> event, where <a href="/news/20261112">I launched BRAW Toolbox v4</a>.</p>
+<p><img src="/static/dashwood-immersive.jpg" alt=""></p>
+<p>I had such a fun week in the USA!</p>
+<p>Then it was back to Sydney for the ARIA Awards.</p>
+<p>Then <strong>December</strong> has just absolutely flown by - as we're currently gearing up to shoot a 6 x 10min series as part of the SBS Digital Original program early next year.</p>
+<p>2025 was a tough year, and I feel like 2026 was even tougher - but I got through, and I'm now in a really good place - and looking forward to what crazy things are in-store for 2027!</p>
+<p>Of course LLMs and &quot;AI&quot; has just had CRAZY growth this year. As I've documented on FCP Cafe over the last 12 months, I've had periods when I hate it, and periods where I've loved it.</p>
+<p>Currently I'm using Claude, Codex, Antigravity, Grok, Muse and Unsloth local LLMs to help experiment, test and improve CommandPost v3 - which has been SUPER fun and interesting.</p>
+<p>I've finally been able to tackle all the things I always wanted to do in CommandPost v2.</p>
+<p>It's absolutely wild how much I've been able to cram into CommandPost v3 in only a few months.</p>
+<p><strong>BRAW Toolbox v4.3.0 (Build 115)</strong> has finally been approved by Apple for release on Mac! 🥳</p>
+<p>It's a pretty massive update, and contains the following changes:</p>
+<p><strong>🥳 New Features:</strong></p>
+<ul>
+<li>Added new <strong>Immersive Shot Effects</strong> for Final Cut Pro and Motion (with bundled Motion templates), including <strong>World Pose</strong>, stereo <strong>Flip</strong> and <strong>Flop</strong>, and a calibrated <strong>Immersive Edge Blend Mask</strong>. The Apple Vision Pro app can also design, preview, and share stereo edge blend masks.</li>
+<li>Added <strong>Lens Projection</strong> for Final Cut Pro and Motion, allowing you to project connected layers (such as titles and graphics) through calibrated camera lens profiles, with Choose and Paste profile buttons directly in the Inspector.</li>
+<li>Added the <strong>Immersive Backdrop</strong> generator for adding USDZ environments to your timeline, complete with a <code>Choose USDZ…</code> picker and preview thumbnails. <strong>Immersive Export</strong> embeds timed USDZ environments in both normal and foveated <code>.aivu</code> files, and the Apple Vision Pro app follows the Final Cut Pro playhead to project them live.</li>
+<li>Added native immersive side-by-side <strong>A/V Output</strong> resolutions up to <strong>16K (16320×7200)</strong> (alongside 7680×3840 VR180 and 8640×4320 Apple Immersive), plus up to <strong>8 custom named resolutions</strong> with a Match Project helper.</li>
+<li>Added <strong>2D and 3D (Side-by-Side / Over-Under) streaming</strong> from Final Cut Pro to Apple Vision Pro via a new <strong>Content</strong> setting, displaying rectilinear timelines in an aspect-matched Shared Space window.</li>
+</ul>
+<p><strong>🔨 Improvements:</strong></p>
+<ul>
+<li>Major under-the-hood <strong>Media Extension</strong> pipeline improvements on Apple silicon for faster clip opening, improved read-ahead and multi-card handling, direct 24-bit and 32-bit PCM audio reading, smarter <code>.sidecar</code> checking, and improved decoder context reuse across cuts on 12K clips to reduce memory spikes. Special thanks to Anthony Joey L!</li>
+<li>Improved the <strong>Quick Look</strong> extension with live compact and full-size RAW parameter inspectors, LUT mode options matched to each clip's embedded or sidecar LUT, cleaner separation between RAW edits and media prefetch, and removal of the &quot;Open in BRAW Toolbox&quot; button.</li>
+<li>The <strong>Format Reader</strong> now exposes standard QuickTime metadata fields (<code>Keywords</code>, <code>Description</code>, <code>Director</code>, <code>Producer</code>, <code>Author</code>, <code>Comment</code>, <code>Software</code>, <code>Make</code>, <code>Model</code>, and <code>CreationDate</code>, plus <code>Immersive</code> and <code>Stereoscopic</code> keywords for stereoscopic clips).</li>
+<li>Improved <strong>A/V Output</strong> frame buffer sizing so 16K and custom rasters stay within a sensible memory budget.</li>
+</ul>
+<p><strong>🐞 Bug Fixes:</strong></p>
+<ul>
+<li>Fixed a bug where the Format Reader reported audio track data rates 8× higher than the actual value (bits per second instead of bytes per second).</li>
+<li>Fixed an issue where live Custom grade edits in <code>.sidecar</code> files could get out of sync across exports while a project remained open.</li>
+<li>Improved Quick Look frame timeout handling so slow clip loads fail cleanly instead of stalling previews.</li>
+</ul>
+<p>You can learn more on the <a href="https://brawtoolbox.fcp.cafe">BRAW Toolbox website</a>.</p>
+<p>I was REALLY hoping to get <strong>CommandPost v3.6.0</strong> released in 2026, but alas, I've still got a giant to-do list, so it'll have to wait until early 2027.</p>
+<p>The release notes are already MASSIVE though - this is going to be an EPIC update with a big focus on iCloud sharing, Collaboration and improving a bunch of stuff based on community feedback.</p>
+<p>I can't wait to share it with you... maybe even tomorrow!</p>
+<p><strong>Keyframe Toolbox v3.0.0 (Build 81)</strong> is also out now on TestFlight. Join the <a href="https://ltnt.tv/discord">FCP Cafe Discord</a> if you want to follow along!</p>
+<p>In other news...</p>
+<p>Moksh Siruvani has a fascinating little write-up from Christmas Day: <a href="https://mokshsiruvani.com/writing/macos-kernel-bug/">I found a bug in the macOS kernel</a>.</p>
+<p>He was running the same Python data analysis repeatedly when one run produced a different result without reporting an error. He eventually traced the disappearing data to a reported macOS memory-management problem affecting software running under Rosetta. The Polars library has since added a workaround, but the article doesn't establish that Apple has fixed the underlying issue.</p>
+<p>A particularly good reminder for those of us writing scripts and tools for our editing workflows to check that we're using native Apple silicon builds where available, and to verify the results of important automated jobs.</p>
+<p>Thanks to <a href="https://www.linkedin.com/pulse/media-industry-news-digest-dec-30-larry-jordan-lek6f/">Larry Jordan's Media Industry News Digest</a>, here are a few more things to check out before the year wraps up!</p>
+<p><strong>Depth Transitions</strong> from Century Creatives is now available via <a href="https://fxfactory.com/info/depthtransitions/">FxFactory</a>.</p>
+<p>It includes 20 transitions for Final Cut Pro that use AI depth maps to create parallax moves and reveals, with controls directly in the Viewer. There's also a collection of 42 sound effects.</p>
+<p><strong>SceneNova</strong> has a <a href="https://www.scenenova.com/final-cut-pro-ai-video-generator">Final Cut Pro Workflow Extension</a> for AI-generated media.</p>
+<p>The idea is that you can capture a frame from your timeline as a visual reference, work on generated shots in its Canvas, then send a chosen take back to an event or connect it at the playhead. It also supports opening a new cut via FCPXML.</p>
+<p>The developer says the extension requires macOS 13 or later, and selected assets are sent to cloud models when you use cloud generation. As always, check the permissions and your production's policy before sending any client footage.</p>
+<p>For anyone who jumps between editing applications, <strong>CrossFlow v1.3</strong> is out from Nablast.</p>
+<p>This isn't a Final Cut Pro utility, but it's an interesting approach to the problems of moving projects between Adobe Premiere Pro and DaVinci Resolve. It reads Premiere projects directly and creates a Resolve Studio project, rendering unsupported elements through Adobe Media Encoder and reporting what was converted. The new version adds editable Text+ titles in Resolve, as well as custom render presets.</p>
+<p>You can learn more in the <a href="https://nablast.com/release-notes/">CrossFlow release notes</a>.</p>
+<p>If you're leaving a big export running overnight, <strong>MacBaram</strong> has a <a href="https://www.macbaram.com/guides/keep-mac-awake-during-render/">handy guide to keeping your Mac awake whilst rendering</a>.</p>
+<p>A useful distinction is that the display can sleep whilst the Mac itself stays awake. The guide covers Final Cut Pro, Compressor and other renderers, and recommends checking your storage, power and actual export progress before leaving a big job unattended. Keeping a Mac awake doesn't guarantee that an export will finish successfully.</p>
+<p>Happy New Year Team!</p>
+<p>Onwards &amp; Upwards! 👋</p>
+]]></description>
+            <link>https://fcp.cafe/#31st-december-2026</link>
+            <guid isPermaLink="false">31st December 2026</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
