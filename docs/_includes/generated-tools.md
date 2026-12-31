@@ -16,6 +16,10 @@
 
 ---
 
+{{ include "tools/ai-video-production-toolkit" }}
+
+---
+
 {{ include "tools/arctic" }}
 
 ---
