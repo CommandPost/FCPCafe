@@ -22,7 +22,7 @@ Requirements
 
 - macOS 13 or later, Apple silicon
 
-First 30 clips free, then $7.99 one-time for 3 Macs. macOS asks you to confirm the first time you open it, and [here are the steps](https://logsortie.com/install/).
+First 30 clips free, then $9.99 one-time for 3 Macs. macOS asks you to confirm the first time you open it, and [here are the steps](https://logsortie.com/install/).
 
 If you only want to check one clip, there's a [free page](https://logsortie.com/check/) that reads it in the browser. Nothing gets uploaded.
 
